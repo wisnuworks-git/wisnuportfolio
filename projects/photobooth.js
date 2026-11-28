@@ -16,7 +16,7 @@ export const photobooth = {
   link: "project-detail.html?id=photobooth",
 
   goal:
-    "Make it easy for customers to choose a package and book a session, while giving studio administrators a clear way to manage reservations and operations.",
+    "The main objective of this project was to design a photo booth studio website. The project was designed to provide an easy and engaging photo booth experience for customers, while also providing an admin dashboard for managing operations across desktop and mobile devices.",
   howIDidIt:
     "I contributed as a UX researcher and UI designer on a team that created more than 25 responsive pages. We moved from business and user needs through sitemap planning, wireframing, and design system creation to high fidelity prototypes for the customer and admin experiences.",
 
@@ -100,13 +100,17 @@ export const photobooth = {
           type: "problemDef",
           layout: "split",
           heading: "Problem Statement & HMW",
+          intro:
+            "This step turns research findings into a focused design challenge. The problem statement aligns customer and admin needs, while the HMW questions invite possible solutions without prescribing a specific interface.",
           statement:
             "Photobooth customers need a fast, clear way to choose a package and reserve a time slot, because booking through chat is slow and can lead to errors. Studio admins need a single place to manage bookings, payments, and schedules.",
           hmw: [
             "How might we make choosing a package feel effortless?",
             "How might we reduce repeated messages when booking a time slot?",
             "How might we give admins a clear overview of today’s sessions?"
-          ]
+          ],
+          conclusion:
+            "The framing produced three priorities: make packages easier to compare, reduce repeated booking messages, and give admins a clear daily schedule. These priorities guided the customer and admin user flows that follow."
         },
         {
           type: "imageSlot",
@@ -128,7 +132,7 @@ export const photobooth = {
           images: [
             {
               label: "Customer Sitemap",
-              img: "assets/photobooth/ia_customer.webp",
+              img: "assets/photobooth/ia_cust.webp",
               placeholder: "Image Placeholder: Customer Information Architecture"
             },
             {
@@ -145,12 +149,12 @@ export const photobooth = {
           images: [
             {
               label: "Customer Booking Flow",
-              img: "", // Isi path gambar User Flow Customer
+              img: "assets/photobooth/user_flow_cust.webp",
               placeholder: "Image Placeholder: Customer Booking Flow"
             },
             {
               label: "Admin Management Flow",
-              img: "", // Isi path gambar User Flow Admin
+              img: "assets/photobooth/user_flow_admin.webp",
               placeholder: "Image Placeholder: Admin Management Flow"
             }
           ]

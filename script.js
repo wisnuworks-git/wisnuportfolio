@@ -3,7 +3,6 @@ import { projects } from "./projects/index.js";
 let currentFilter = "all";
 let showAll = false;
 const INITIAL_LIMIT = 4;
-const portfolioProjects = projects.filter(project => project.id !== "livinglab");
 
 const projectListEl = document.getElementById("projectList");
 const toggleBtn = document.getElementById("toggleProjectsBtn");
@@ -11,8 +10,8 @@ const filterBtns = document.querySelectorAll(".filter-btn");
 
 function renderProjects() {
   const filtered = currentFilter === "all"
-    ? portfolioProjects
-    : portfolioProjects.filter(p => p.categories.includes(currentFilter));
+    ? projects
+    : projects.filter(p => p.categories.includes(currentFilter));
 
   const visibleProjects = showAll ? filtered : filtered.slice(0, INITIAL_LIMIT);
 

@@ -397,6 +397,7 @@ body {
 
 /* Project Detail Page (Grouped Phases & Clean Placeholders) */
 .detail-wrap { padding: 48px 24px 32px; max-width: 960px; }
+#prototype { scroll-margin-top: 96px; }
 .detail-head { margin: 20px 0 28px; }
 .detail-head .project-detail-tags li {
   background: #EFEFEF;
@@ -501,6 +502,7 @@ body {
   flex-wrap: wrap;
   gap: 12px;
 }
+.detail-prototype-actions { margin-bottom: 24px; }
 .cs-slot-box { height: 280px; border: 1px dashed var(--border); }
 
 .detail-two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 32px; }
@@ -536,6 +538,7 @@ body {
 .cs-subblock:last-child { margin-bottom: 0; }
 .cs-subblock h4 { font-size: 1.15rem; font-weight: 700; margin-bottom: 8px; }
 .cs-subblock > .cs-lead { margin-top: 0; }
+.cs-subblock > .cs-lead.pdef-outcome { margin-top: 24px; }
 
 .cs-stat-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 24px; }
 .cs-stat { background: var(--accent); color: var(--accent-text, var(--surface)); padding: 20px; border-radius: 14px; }

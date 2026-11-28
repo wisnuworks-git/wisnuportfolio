@@ -36,6 +36,9 @@
     const params = new URLSearchParams(window.location.search);
     const id = params.get("id");
     const p = projects.find(item => item.id === id) || projects[0];
+    const hasPrototypeSection = Boolean(
+      p.prototypeCta || p.phases.some(phase => phase.title === "Prototype")
+    );
 
     document.documentElement.style.setProperty("--accent", p.accentColor || "#689F38");
     document.documentElement.style.setProperty("--accent-alt", p.secondaryColor || "#E65100");
@@ -139,6 +142,7 @@
           return `
             <div class="cs-subblock">
               <h4>${block.heading}</h4>
+              ${block.intro ? `<p class="cs-lead">${block.intro}</p>` : ""}
               <div class="pdef-split">
                 <div class="block-accent-primary">
                   <small class="statement-label">Problem statement</small>
@@ -153,6 +157,7 @@
                   `).join("")}
                 </div>
               </div>
+              ${block.conclusion ? `<p class="cs-lead pdef-outcome"><strong>Outcome:</strong> ${block.conclusion}</p>` : ""}
             </div>
           `;
         }
@@ -160,6 +165,7 @@
         return `
           <div class="cs-subblock">
             <h4>${block.heading}</h4>
+            ${block.intro ? `<p class="cs-lead">${block.intro}</p>` : ""}
             <div class="block-accent-primary statement-block">
               <small class="statement-label">Problem statement</small>
               <p class="statement-copy">${block.statement}</p>
@@ -172,6 +178,7 @@
                 </div>
               `).join("")}
             </div>
+            ${block.conclusion ? `<p class="cs-lead pdef-outcome"><strong>Outcome:</strong> ${block.conclusion}</p>` : ""}
           </div>
         `;
       }
@@ -312,11 +319,14 @@ if (block.type === "imageSlot") {
         </ul>
       </div>
 
-      ${p.liveUrl ? `
-        <div class="prototype-links">
-          <a href="${p.liveUrl.replace(/&/g, "&amp;").replace(/"/g, "&quot;")}" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-            Visit Live Website ↗
-          </a>
+      ${hasPrototypeSection || p.liveUrl ? `
+        <div class="prototype-links${p.id === "lokality" ? "" : " detail-prototype-actions"}">
+          ${hasPrototypeSection ? `<a href="#prototype" class="btn btn-primary">View Prototype ↓</a>` : ""}
+          ${p.liveUrl ? `
+            <a href="${p.liveUrl.replace(/&/g, "&amp;").replace(/"/g, "&quot;")}" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Visit Live Website ↗
+            </a>
+          ` : ""}
         </div>
       ` : ""}
 
@@ -407,7 +417,7 @@ if (block.type === "imageSlot") {
 
       <!-- Grouped Stages -->
       ${p.phases.map(phase => `
-        <section class="cs-section phase-group">
+        <section class="cs-section phase-group"${!p.prototypeCta && phase.title === "Prototype" ? ' id="prototype"' : ""}>
           <div class="phase-header${phase.subtitle ? " has-subtitle" : ""}">
             <span class="badge-accent">${phase.step}</span>
             <h2>${phase.title}</h2>
@@ -421,7 +431,7 @@ if (block.type === "imageSlot") {
 
       <!-- Bottom Prototype CTA Section -->
       ${p.prototypeCta ? `
-        <section class="cs-section proto-cta">
+        <section class="cs-section proto-cta" id="prototype">
           <span class="badge-accent">INTERACTIVE PROTOTYPE</span>
           <h2>${p.prototypeCta.heading}</h2>
           <p class="cs-lead">${p.prototypeCta.desc}</p>
