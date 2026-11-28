@@ -9,19 +9,19 @@ export const lapor = {
   secondaryColor: "#FF8144",
 
   summary:
-    "A maintenance management Android application for the computer laboratories of the Faculty of Economics and Business at Universitas Negeri Surabaya, streamlining issue reporting, monitoring, and follow-up workflows.",
+    "A maintenance management Android application for the computer laboratories of the Faculty of Economics and Business at Universitas Negeri Surabaya. It streamlines issue reporting, monitoring, and follow up workflows.",
   tags: ["UI/UX Design", "Mobile App Design", "Design System", "Prototyping"],
   image: "assets/lapor/lapor.png",
   previewLabel: "LAPOR App Cover",
   link: "project-detail.html?id=lapor",
 
   goal:
-    "The main objective of this project was to develop a maintenance management application for the computer laboratories at the Faculty of Economics and Business, Universitas Negeri Surabaya—simplifying how students, lab staff, and administrators report, monitor, and follow up on lab equipment issues.",
+    "The main objective was to develop a maintenance management application for the computer laboratories at the Faculty of Economics and Business, Universitas Negeri Surabaya. It simplifies how students, lab staff, and administrators report, monitor, and follow up on equipment issues.",
   howIDidIt:
     "In a collaborative team project for the Mobile Application Programming course (2024), I contributed as a UI/UX Designer and assisted with frontend implementation. I translated user needs across students, lab staff, and administrators into flowcharts, wireframes, a design system, and an interactive prototype before Android development.",
 
   aboutProject:
-    "LAPOR (Laboratory Monitoring & Records Operations) connects students, lab staff, and administrators through a shared reporting workflow—replacing scattered manual reports with structured issue tracking, equipment status visibility, and clear resolution actions.",
+    "LAPOR (Laboratory Monitoring & Records Operations) connects students, lab staff, and administrators through a shared reporting workflow. It replaces scattered manual reports with structured issue tracking, visible equipment status, and clear resolution actions.",
 
   details: {
     category: "UI/UX Design, Mobile App Design (Android)",
@@ -44,19 +44,19 @@ export const lapor = {
 
   challengeGoal: {
     challenge:
-      "Students, lab staff, and administrators all take part when a computer lab has an issue, yet reporting, equipment monitoring, and repair follow-up lacked a simple, shared digital channel.",
+      "Students, lab staff, and administrators all take part when a computer lab has an issue, yet reporting, equipment monitoring, and repair follow up lacked a simple, shared digital channel.",
     goals: [
       "Enable students to report broken lab equipment quickly with photo evidence",
       "Provide lab staff with an organized inbox to review, confirm, and resolve reports",
       "Give administrators clear visibility into lab conditions and ongoing maintenance",
-      "Deliver an intuitive, high-contrast Android interface ready for implementation"
+      "Deliver an intuitive, high contrast Android interface ready for implementation"
     ]
   },
 
   designFlow: {
     title: "Design Process",
     desc:
-      "The project followed a user-centered sequence from discovery across three campus user roles to problem definition, information architecture and reporting user flows, wireframes, a design system, high-fidelity prototyping, Android implementation, and usability test planning.",
+      "The project followed a user centered sequence, moving from discovery across three campus user roles to problem definition, information architecture, reporting user flows, wireframes, a design system, high fidelity prototyping, Android implementation, and usability test planning.",
     steps: [
       "Research",
       "Define",
@@ -79,7 +79,7 @@ export const lapor = {
           type: "research",
           heading: "Discovery & User Perspectives",
           intro:
-            "To understand how students, lab staff, and administrators report and track lab issues—and where communication breaks down when hardware fails—I structured discovery around user interviews, a review of the existing manual workflow, and direct lab walkthroughs:",
+            "To understand how students, lab staff, and administrators report and track lab issues, I focused on where communication breaks down when hardware fails. Discovery included user interviews, a review of the existing manual workflow, and direct lab walkthroughs:",
           findings: [
             {
               title: "The Student Reporter",
@@ -122,16 +122,16 @@ export const lapor = {
         {
           type: "imageSlot",
           heading: "Information Architecture",
-          desc: "Organized around four primary areas—Home (Report an issue, Find a lab, Account actions), Labs (List of labs, Equipment per lab, Maintenance list), Reports (Inbox, Report detail, Confirm or delete), and Equipment (Condition status, Edit or delete).",
+          desc: "Organized around four primary areas: Home (Report an issue, Find a lab, Account actions), Labs (List of labs, Equipment per lab, Maintenance list), Reports (Inbox, Report detail, Confirm or delete), and Equipment (Condition status, Edit or delete).",
           img: "assets/lapor/ia.png",
-          placeholder: "Image Placeholder — LAPOR Information Architecture"
+          placeholder: "Image Placeholder: LAPOR Information Architecture"
         },
         {
           type: "imageSlot",
-          heading: "Primary Report & Follow-Up Flow",
+          heading: "Primary Report and Follow Up Flow",
           desc: "Maps the core loop from reporting to resolution (Log in → Report an issue → Fill form with lab, complaint & photo → Submit → Staff review inbox → Confirm or delete), alongside a supporting Lab & Equipment lookup journey.",
           img: "assets/lapor/user_flow.png",
-          placeholder: "Image Placeholder — Primary Report Flow & Supporting Journey"
+          placeholder: "Image Placeholder: Primary Report Flow & Supporting Journey"
         }
       ]
     },
@@ -141,10 +141,10 @@ export const lapor = {
       blocks: [
         {
           type: "imageSlot",
-          heading: "Low-Fidelity Mobile Wireframes",
-          desc: "Four connected wireframes—Home, Report Form, Inbox, and Report Detail—emphasizing single-tap reporting access, scannable inbox entries, and clear confirm/delete actions at the end of each report.",
+          heading: "Low Fidelity Mobile Wireframes",
+          desc: "Four connected wireframes cover the Home, Report Form, Inbox, and Report Detail. They emphasize quick access to reporting, easy to scan inbox entries, and clear confirmation or deletion actions for each report.",
           img: "assets/lapor/lofi.png",
-          placeholder: "Image Placeholder — Low-Fidelity Wireframes (Home, Report Form, Inbox, Detail)"
+          placeholder: "Image Placeholder: Low Fidelity Wireframes (Home, Report Form, Inbox, Detail)"
         }
       ]
     },
@@ -155,9 +155,9 @@ export const lapor = {
         {
           type: "imageSlot",
           heading: "Typography, Color Palette & UI Components",
-          desc: "Pairs Neue Plak Wide display headlines with clean Poppins UI copy, anchored by Teal (#329999), Warm Orange (#FAA839), Coral (#FF8144), Off-White (#F5F5F5), and Ink (#232323)—including reusable action buttons, form inputs, and lab tiles.",
+          desc: "Pairs Neue Plak Wide display headlines with clean Poppins UI copy. The palette uses Teal (#329999), Warm Orange (#FAA839), Coral (#FF8144), Off White (#F5F5F5), and Ink (#232323), with reusable action buttons, form inputs, and lab tiles.",
           img: "assets/lapor/design_system.png",
-          placeholder: "Image Placeholder — LAPOR Design System (Typography, Colors & Components)"
+          placeholder: "Image Placeholder: LAPOR Design System (Typography, Colors & Components)"
         }
       ]
     },
@@ -167,10 +167,10 @@ export const lapor = {
       blocks: [
         {
           type: "imageSlot",
-          heading: "High-Fidelity UI & Prototype",
-          desc: "The high-fidelity screens connect one-tap reporting, inbox follow-up, and lab equipment tracking into the interactive Figma prototype.",
+          heading: "High Fidelity UI & Prototype",
+          desc: "The high fidelity screens connect one tap reporting, inbox follow up, and lab equipment tracking in the interactive Figma prototype.",
           img: "assets/lapor/hifi.png",
-          placeholder: "Image Placeholder — LAPOR High-Fidelity Mobile Screens"
+          placeholder: "Image Placeholder: LAPOR High Fidelity Mobile Screens"
         }
       ]
     },
@@ -182,7 +182,7 @@ export const lapor = {
           type: "imageSlot",
           desc: "The team implemented the LAPOR interface as a functional Android application, bringing the reporting, laboratory lookup, and maintenance workflows into the app.",
           img: "assets/lapor/implementation.png",
-          placeholder: "Image Placeholder — LAPOR Android Implementation",
+          placeholder: "Image Placeholder: LAPOR Android Implementation",
           alt: "LAPOR Android implementation screens shown in device mockups"
         }
       ]
@@ -201,11 +201,11 @@ export const lapor = {
   ],
 
   prototypeCta: {
-    heading: "Explore the Hi-Fi Prototype",
+    heading: "Explore the Interactive Prototype",
     desc: "Walk through the LAPOR reporting flow, lab equipment directory, and staff inbox in Figma.",
     prototypes: [
       {
-        label: "Open Hi-Fi Prototype in Figma",
+        label: "Open Interactive Prototype in Figma",
         url: "https://www.figma.com/proto/Qma6g9rlNw5q0mwqEM95wK/Wisnu-s-Portfolio?node-id=1462-159&viewport=-2258%2C91%2C0.38&t=5vcuWnDYxweklTTW-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=1462%3A150&page-id=160%3A201" // Ganti dengan link prototype Figma LAPOR kamu
       }
     ]

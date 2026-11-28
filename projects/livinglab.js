@@ -1,6 +1,6 @@
 export const livinglab = {
   id: "livinglab",
-  title: "Living Lab – Surabaya Smart City Web Design",
+  title: "Living Lab: Surabaya Smart City Web Design",
   categories: ["uiux", "web"],
   tint: "tint-blue",
 
@@ -12,16 +12,16 @@ export const livinglab = {
     "A responsive website prototype designed for Living Lab, a digital platform supporting Surabaya’s smart city program. The project consolidates digital services, public information, and city innovations into a single, accessible platform.",
   tags: ["UI/UX Design", "Website Design", "Wireframing", "Design System", "Prototyping"],
   image: "", // Isi path gambar cover utama nanti, misal: "assets/livinglab/cover.webp"
-  previewLabel: "Living Lab – Surabaya Smart City Website Preview",
+  previewLabel: "Living Lab: Surabaya Smart City Website Preview",
   link: "project-detail.html?id=livinglab",
 
   goal:
-    "The primary objective was to design a desktop website prototype for Living Lab – Surabaya Smart City, consolidating Surabaya’s digital ecosystem, public services, and smart city innovations into a clean and intuitive digital hub.",
+    "The primary objective was to design a desktop website prototype for Living Lab, the Surabaya Smart City project. It brings Surabaya’s digital ecosystem, public services, and smart city innovations together in a clear, intuitive digital hub.",
   howIDidIt:
-    "We worked collaboratively to analyze the requirements of Surabaya’s digital public services, organize the platform’s information architecture, and develop wireframes, a structured design system, and interactive high-fidelity prototypes.",
+    "We worked collaboratively to analyze the requirements of Surabaya’s digital public services, organize the platform’s information architecture, and develop wireframes, a structured design system, and interactive high fidelity prototypes.",
 
   aboutProject:
-    "Living Lab – Surabaya Smart City serves as a centralized digital platform for Surabaya residents and the general public. The website brings together public services, civic innovation programs, and city information into one structured and easy-to-navigate interface.",
+    "Living Lab, the Surabaya Smart City project, serves as a digital platform for residents and the general public. The website brings public services, civic innovation programs, and city information together in one structured interface that is easy to navigate.",
 
   details: {
     category: "UI/UX Design, Responsive Web Design",
@@ -106,16 +106,16 @@ export const livinglab = {
             },
             {
               title: "Unclear entry points",
-              desc: "First-time visitors lacked clear categorization between public services, innovation showcases, and city news."
+              desc: "First time visitors lacked clear categories for public services, innovation showcases, and city news."
             }
           ]
         },
         {
           type: "imageSlot",
           heading: "Information Architecture",
-          desc: "Reorganized Surabaya’s digital ecosystem into clear top-level categories—Home, Public Services, Smart City Innovations, News & Updates, and About Living Lab—so users can reach key services in fewer clicks.",
+          desc: "Reorganized Surabaya’s digital ecosystem into clear top level categories: Home, Public Services, Smart City Innovations, News & Updates, and About Living Lab. This helps users reach key services in fewer clicks.",
           img: "",
-          placeholder: "Image Placeholder — Information Architecture / Sitemap"
+          placeholder: "Image Placeholder: Information Architecture / Sitemap"
         }
       ]
     },
@@ -125,10 +125,10 @@ export const livinglab = {
       blocks: [
         {
           type: "imageSlot",
-          heading: "Low-Fidelity Wireframes",
-          desc: "Created low-fidelity wireframes to establish clear visual hierarchy for service cards, smart city program highlights, and accessible navigation across desktop layouts.",
+          heading: "Low Fidelity Wireframes",
+          desc: "Created low fidelity wireframes to establish a clear visual hierarchy for service cards, smart city program highlights, and accessible desktop navigation.",
           img: "",
-          placeholder: "Image Placeholder — Low-Fidelity Wireframes"
+          placeholder: "Image Placeholder: Low Fidelity Wireframes"
         }
       ]
     },
@@ -139,9 +139,9 @@ export const livinglab = {
         {
           type: "imageSlot",
           heading: "Typography, Color Tokens & Components",
-          desc: "Built around Poppins typography (Regular, Medium, SemiBold, Bold) paired with Navy Blue (#280099), soft lavender-blue (#EAE6F5), off-white (#F5F5F5), and dark grey (#212121) for strong readability and civic trust.",
+          desc: "Built around Poppins typography (Regular, Medium, SemiBold, Bold) and a palette of Navy Blue (#280099), soft lavender and blue (#EAE6F5), off white (#F5F5F5), and dark grey (#212121) for readability and civic trust.",
           img: "",
-          placeholder: "Image Placeholder — Design System (Poppins, Navy Blue Palette & Components)"
+          placeholder: "Image Placeholder: Design System (Poppins, Navy Blue Palette & Components)"
         }
       ]
     },
@@ -151,10 +151,10 @@ export const livinglab = {
       blocks: [
         {
           type: "imageSlot",
-          heading: "High-Fidelity UI & Interactive Prototype",
-          desc: "Connected the high-fidelity screens into an interactive prototype demonstrating service discovery, smart city innovation exploration, and public information browsing.",
+          heading: "High Fidelity UI & Interactive Prototype",
+          desc: "Connected the high fidelity screens into an interactive prototype for service discovery, smart city innovations, and public information.",
           img: "",
-          placeholder: "Image Placeholder — High-Fidelity Prototype Screens"
+          placeholder: "Image Placeholder: High Fidelity Prototype Screens"
         }
       ]
     }
@@ -162,7 +162,7 @@ export const livinglab = {
 
   prototypeCta: {
     heading: "Explore the Interactive Prototype",
-    desc: "Walk through the Living Lab – Surabaya Smart City desktop prototype directly in Figma.",
+    desc: "Explore the desktop prototype for Living Lab, the Surabaya Smart City project, directly in Figma.",
     figmaUrl: "https://www.figma.com/", // Ganti dengan link prototype Figma Living Lab
     buttonLabel: "Open Prototype in Figma"
   }

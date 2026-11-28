@@ -1,6 +1,6 @@
 export const festix = {
   id: "festix",
-  title: "Festix - Festival Ticketing Website Design",
+  title: "Festix: Festival Ticketing Website Design",
   categories: ["uiux", "web"],
   tint: "tint-yellow",
 
@@ -26,7 +26,7 @@ export const festix = {
   goal:
     "The objective was to design Festix, a ticketing and music event discovery website for events across Indonesia, alongside an admin dashboard for managing events and orders. The platform helps music enthusiasts find comprehensive event information, purchase tickets securely, and connect through their preferred music communities.",
   howIDidIt:
-    "As part of the team, I contributed to UI/UX design and web development. I followed the five Design Thinking stages—Empathize, Define, Ideate, Prototype, and Test—alongside user research, competitor analysis, flowcharts, user flows, wireframing, design system work, and high-fidelity prototyping. I also contributed to frontend development with HTML, CSS, and JavaScript, and backend development with Node.js and MySQL.",
+    "As part of the team, I contributed to UI/UX design and web development. I followed five Design Thinking stages: Empathize, Define, Ideate, Prototype, and Test. My work included user research, competitor analysis, flowcharts, user flows, wireframing, design system work, and high fidelity prototyping. I also contributed to frontend development with HTML, CSS, and JavaScript, and backend development with Node.js and MySQL.",
 
   aboutProject:
     "Festix is a festival ticketing website concept for discovering concerts and music festivals across Indonesia. It brings event details, venue and ticket options, informative content, and community features together in one experience.",
@@ -57,7 +57,7 @@ export const festix = {
     goals: [
       "Help users discover concerts and festivals across Indonesia",
       "Present event, venue, and ticket information clearly",
-      "Support a straightforward and secure ticket-booking journey",
+      "Support a straightforward and secure ticket booking journey",
       "Connect users through music communities and informative content"
     ]
   },
@@ -65,7 +65,7 @@ export const festix = {
   designFlow: {
     title: "Design Thinking Process",
     desc:
-      "Festix followed the five core Design Thinking stages: understanding festival-goers, defining the problem, exploring information architecture, user flows and wireframes, prototyping the design system and experience, then testing with users.",
+      "Festix followed five core Design Thinking stages: understanding festival fans, defining the problem, exploring information architecture, user flows and wireframes, prototyping the design system and experience, then testing with users.",
     steps: ["Empathize", "Define", "Ideate", "Prototype", "Test"]
   },
 
@@ -77,7 +77,7 @@ export const festix = {
       blocks: [
         {
           type: "research",
-          heading: "Understanding Festival-Goers",
+          heading: "Understanding Festival Fans",
           intro:
             "The Empathize stage explores how people find concerts and festivals, what information they need before buying tickets, and how they connect with other fans. User research and competitor analysis help surface needs across the event discovery and booking journey.",
           findings: [
@@ -149,7 +149,7 @@ export const festix = {
                 "Event discovery can be more engaging when it includes useful content and shared interests.",
               solutionTitle: "Community features",
               solutionDesc:
-                "Include music-focused content and community spaces alongside ticket discovery."
+                "Include music content and community spaces alongside ticket discovery."
             }
           ]
         },
@@ -158,27 +158,27 @@ export const festix = {
           heading: "Information Architecture",
           desc: "The sitemap organizes event discovery, ticketing, community, and account areas.",
           img: "assets/festix/ia.png",
-          placeholder: "Image Placeholder — Festix Information Architecture"
+          placeholder: "Image Placeholder: Festix Information Architecture"
         },
         {
           type: "imageSlot",
           heading: "User Flow",
-          placeholder: "Image Placeholder — Festix User Flow"
+          placeholder: "Image Placeholder: Festix User Flow"
         },
         {
           type: "imageSlot",
-          heading: "Low-Fidelity Wireframes",
+          heading: "Low Fidelity Wireframes",
           desc:
             "Early page layouts organize the event listing, event details, ticket selection, booking, and community views before visual styling. The wireframes focus on clear navigation, scannable event information, and a straightforward path to booking.",
           img: "assets/festix/wirefarme.png",
-          alt: "Festix low-fidelity website wireframes"
+          alt: "Festix low fidelity website wireframes"
         }
       ]
     },
     {
       step: "STAGE 04",
       title: "Prototype",
-      subtitle: "Bringing the event discovery and ticket-booking concept into a connected experience",
+      subtitle: "Bringing event discovery and ticket booking into a connected experience",
       blocks: [
         {
           type: "research",
@@ -192,7 +192,7 @@ export const festix = {
             },
             {
               title: "Typography",
-              desc: "Pair bold, expressive display headings with clear sans-serif text for event details and booking information."
+              desc: "Pair bold, expressive display headings with clear sans serif text for event details and booking information."
             },
             {
               title: "Reusable components",
@@ -202,19 +202,19 @@ export const festix = {
         },
         {
           type: "imageSlot",
-          heading: "High-Fidelity Website UI",
+          heading: "High Fidelity Website UI",
           desc:
-            "The high-fidelity designs cover the customer event discovery experience and the admin dashboard for managing events and orders.",
+            "The high fidelity designs cover the customer event discovery experience and the admin dashboard for managing events and orders.",
           images: [
             {
               label: "Customer Website UI",
               img: "assets/festix/cust_hifi.png",
-              placeholder: "Image Placeholder — Festix Customer Website UI"
+              placeholder: "Image Placeholder: Festix Customer Website UI"
             },
             {
               label: "Admin Dashboard UI",
               img: "assets/festix/admin_hifi.png",
-              placeholder: "Image Placeholder — Festix Admin Dashboard UI"
+              placeholder: "Image Placeholder: Festix Admin Dashboard UI"
             }
           ]
         },
@@ -236,7 +236,7 @@ export const festix = {
           type: "research",
           heading: "Usability Testing Focus",
           intro:
-            "Testing evaluates the prototype with representative music fans. Observations can be used to identify friction and refine the event discovery and ticket-booking experience.",
+            "Testing evaluates the prototype with representative music fans. Observations can identify friction and guide improvements to event discovery and ticket booking.",
           findings: [
             {
               title: "Find an event",

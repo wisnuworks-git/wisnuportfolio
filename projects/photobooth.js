@@ -18,7 +18,7 @@ export const photobooth = {
   goal:
     "Make it easy for customers to choose a package and book a session, while giving studio administrators a clear way to manage reservations and operations.",
   howIDidIt:
-    "I contributed as a UX researcher and UI designer on a team that created more than 25 responsive pages. We moved from business and user needs through sitemap planning, wireframing, and design system creation to high-fidelity prototypes for the customer and admin experiences.",
+    "I contributed as a UX researcher and UI designer on a team that created more than 25 responsive pages. We moved from business and user needs through sitemap planning, wireframing, and design system creation to high fidelity prototypes for the customer and admin experiences.",
 
   aboutProject:
     "This team project explores two connected interfaces: a booking experience for photobooth customers and an admin dashboard for studio operations. Both were designed for desktop and mobile.",
@@ -53,7 +53,7 @@ export const photobooth = {
   designFlow: {
     title: "Design Process",
     desc:
-      "Research findings shaped the information architecture for the customer booking site and admin dashboard, then informed customer and admin user flows. These foundations guided the wireframes, design system, and high-fidelity prototypes.",
+      "Research findings shaped the information architecture for the customer booking site and admin dashboard, then informed customer and admin user flows. These foundations guided the wireframes, design system, and high fidelity prototypes.",
     steps: [
       "Research",
       "Problem Definition",
@@ -78,7 +78,7 @@ export const photobooth = {
           findings: [
             {
               title: "Booking happens in chat",
-              desc: "Confirming schedules through messages creates lengthy back-and-forth and can lead to double bookings."
+              desc: "Confirming schedules through messages creates repeated exchanges and can lead to double bookings."
             },
             {
               title: "Packages feel unclear",
@@ -101,10 +101,10 @@ export const photobooth = {
           layout: "split",
           heading: "Problem Statement & HMW",
           statement:
-            "Photobooth customers need a fast, clear way to choose a package and reserve a time slot, because booking through chat is slow and error-prone. Studio admins need a single place to manage bookings, payments, and schedules.",
+            "Photobooth customers need a fast, clear way to choose a package and reserve a time slot, because booking through chat is slow and can lead to errors. Studio admins need a single place to manage bookings, payments, and schedules.",
           hmw: [
             "How might we make choosing a package feel effortless?",
-            "How might we cut the back-and-forth when booking a time slot?",
+            "How might we reduce repeated messages when booking a time slot?",
             "How might we give admins a clear overview of today’s sessions?"
           ]
         },
@@ -113,7 +113,7 @@ export const photobooth = {
           heading: "User Personas",
           desc: "Nadia (22), a university student and customer, wants to book independently. Rendra (31), a studio owner and admin, needs a centralized view of the schedule.",
           img: "assets/photobooth/persona.webp",
-          placeholder: "Image Placeholder — User Personas (Nadia & Rendra)"
+          placeholder: "Image Placeholder: User Personas (Nadia & Rendra)"
         }
       ]
     },
@@ -129,12 +129,12 @@ export const photobooth = {
             {
               label: "Customer Sitemap",
               img: "assets/photobooth/ia_customer.webp",
-              placeholder: "Image Placeholder — Customer Information Architecture"
+              placeholder: "Image Placeholder: Customer Information Architecture"
             },
             {
               label: "Admin Sitemap",
               img: "assets/photobooth/ia_admin.webp", // Isi path gambar IA Admin nanti, misal: "assets/photobooth/ia_admin.webp"
-              placeholder: "Image Placeholder — Admin Information Architecture"
+              placeholder: "Image Placeholder: Admin Information Architecture"
             }
           ]
         },
@@ -146,12 +146,12 @@ export const photobooth = {
             {
               label: "Customer Booking Flow",
               img: "", // Isi path gambar User Flow Customer
-              placeholder: "Image Placeholder — Customer Booking Flow"
+              placeholder: "Image Placeholder: Customer Booking Flow"
             },
             {
               label: "Admin Management Flow",
               img: "", // Isi path gambar User Flow Admin
-              placeholder: "Image Placeholder — Admin Management Flow"
+              placeholder: "Image Placeholder: Admin Management Flow"
             }
           ]
         }
@@ -166,7 +166,7 @@ export const photobooth = {
           heading: "Typography, Colors & Components",
           desc: "The system pairs playful Baloo Bhai 2 display headings with Poppins body text, pink and royal blue accents, and reusable button and card components.",
           img: "assets/photobooth/design_system.webp",
-          placeholder: "Image Placeholder — Design System (Baloo Bhai 2, Poppins, Colors & Buttons)"
+          placeholder: "Image Placeholder: Design System (Baloo Bhai 2, Poppins, Colors & Buttons)"
         }
       ]
     },
@@ -176,18 +176,18 @@ export const photobooth = {
       blocks: [
         {
           type: "imageSlot",
-          heading: "Low-Fidelity Wireframes",
-          desc: "I used low-fidelity wireframes to validate page structure, package comparison hierarchy, and admin table layouts before applying visual styling.",
+          heading: "Low Fidelity Wireframes",
+          desc: "I used low fidelity wireframes to validate page structure, package comparison hierarchy, and admin table layouts before applying visual styling.",
           images: [
             {
               label: "Customer Wireframes",
               img: "assets/photobooth/customer_wireframe.webp", // Isi path gambar Wireframe Customer
-              placeholder: "Image Placeholder — Customer Wireframes"
+              placeholder: "Image Placeholder: Customer Wireframes"
             },
             {
               label: "Admin Wireframes",
               img: "assets/photobooth/admin_wireframe.webp", // Isi path gambar Wireframe Admin
-              placeholder: "Image Placeholder — Admin Dashboard Wireframes"
+              placeholder: "Image Placeholder: Admin Dashboard Wireframes"
             }
           ]
         }
@@ -199,25 +199,25 @@ export const photobooth = {
       blocks: [
         {
           type: "imageSlot",
-          heading: "High-Fidelity UI & Interactive Prototype",
-          desc: "More than 25 responsive high-fidelity screens and an interactive prototype cover the customer booking experience and admin dashboard across desktop and mobile.",
+          heading: "High Fidelity UI & Interactive Prototype",
+          desc: "More than 25 responsive high fidelity screens and an interactive prototype cover the customer booking experience and admin dashboard across desktop and mobile.",
           images: [
             {
               label: "Customer Website UI",
               img: "assets/photobooth/hifi_customer.webp", // Isi path gambar Hi-Fi Customer
-              placeholder: "Image Placeholder — Customer High-Fidelity UI"
+              placeholder: "Image Placeholder: Customer High Fidelity UI"
             },
             {
               label: "Admin Dashboard UI",
               img: "assets/photobooth/hifi_admin.webp", // Isi path gambar Hi-Fi Admin
-              placeholder: "Image Placeholder — Admin High-Fidelity UI"
+              placeholder: "Image Placeholder: Admin High Fidelity UI"
             }
           ]
         },
         {
           type: "webMockup",
           heading: "Website Preview in Mockup",
-          desc: "A browser-frame preview of the customer-facing website design.",
+          desc: "A browser mockup preview of the website designed for customers.",
           img: "assets/photobooth/mockup.webp",
           alt: "Photobooth customer website shown in a browser mockup"
         }

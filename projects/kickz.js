@@ -1,6 +1,6 @@
 export const kickz = {
   id: "kickz",
-  title: "KickZ – Online Shoes Store App Design",
+  title: "KickZ: Online Shoes Store App Design",
   categories: ["uiux", "mobile"],
   tint: "tint-red",
 
@@ -9,7 +9,7 @@ export const kickz = {
   secondaryColor: "#212121",
 
   summary:
-    "A mobile marketplace application designed for shoe seekers and buyers. The project streamlines the footwear shopping journey—from catalog discovery and size filtering to a transparent, convenient checkout process.",
+    "A mobile marketplace application designed for shoe seekers and buyers. The project streamlines the shopping journey, from catalog discovery and size filtering to a clear and convenient checkout process.",
   tags: ["UI/UX Design", "Mobile App Design", "Design System", "Prototyping"],
   image: "assets/kickz/kickz.png", // Isi path gambar cover utama nanti, misal: "assets/kickz/cover.webp"
   previewLabel: "KickZ Mobile App UI & Mockup Preview",
@@ -18,14 +18,14 @@ export const kickz = {
   goal:
     "To design a mobile marketplace application tailored for shoe enthusiasts, creating an intuitive shopping experience that helps users easily browse, compare, and purchase footwear.",
   howIDidIt:
-    "I designed the KickZ mobile app around core shopping needs—moving from discovery framing and user flow mapping to a scalable design system, low-fidelity wireframes, and high-fidelity interactive prototypes in Figma.",
+    "I designed the KickZ mobile app around core shopping needs. The process moved from discovery research and user flow mapping to a scalable design system, low fidelity wireframes, and interactive high fidelity prototypes in Figma.",
 
   aboutProject:
     "KickZ is a mobile footwear marketplace built to simplify product discovery, size selection, and checkout. The interface focuses on clear catalog organization, responsive filtering, and upfront cost transparency on mobile screens.",
 
   details: {
     category: "UI/UX Design, Mobile App Design, Design System",
-    industry: "E-Commerce & Footwear Retail",
+    industry: "Ecommerce & Footwear Retail",
     duration: "1 Month",
     role: "UI/UX Designer",
     tools: "Figma, Photoshop, Illustrator"
@@ -45,7 +45,7 @@ export const kickz = {
   // Section The Challenge (Problem & Solution)
   challengeGoal: {
     leftBadge: "Problem",
-    leftHeading: "Finding and Purchasing the Right Shoes Can Be Time-Consuming",
+    leftHeading: "Finding and Purchasing the Right Shoes Can Take Too Long",
     challenge:
       "Online shoe shopping involves browsing through numerous models and comparing specifications, making it difficult for users to quickly narrow down suitable sizes, verify availability, and complete their purchase.",
     rightBadge: "Solution",
@@ -58,7 +58,7 @@ export const kickz = {
   designFlow: {
     title: "Design Process",
     desc:
-      "The project focused on understanding shoe shoppers’ needs and translating them into an intuitive mobile journey—covering discovery research, problem definition, information architecture and purchase user flows, UI system, wireframing, prototyping, and validation planning.",
+      "The project focused on understanding shoe shoppers’ needs and translating them into an intuitive mobile journey. Work included discovery research, problem definition, information architecture, purchase user flows, a UI system, wireframing, prototyping, and validation planning.",
     steps: [
       "Research",
       "Define",
@@ -84,11 +84,11 @@ export const kickz = {
           findings: [
             {
               title: "User interviews",
-              desc: "Explore recent shoe purchases—focusing on product discovery, style comparison, sizing confidence, and checkout friction."
+              desc: "Reviewing recent shoe purchases helps identify product discovery, style comparison, sizing confidence, and checkout friction."
             },
             {
               title: "Competitor review",
-              desc: "Benchmark catalog structures, filter controls, size guidance, stock visibility, and order-cost transparency across sneaker marketplaces."
+              desc: "Benchmark catalog structures, filter controls, size guidance, stock visibility, and clear order costs across sneaker marketplaces."
             },
             {
               title: "Task observation",
@@ -98,10 +98,10 @@ export const kickz = {
         },
         {
           type: "imageSlot",
-          heading: "Proto-Personas",
+          heading: "Proto Personas",
           desc: "Two working profiles derived from the brief: The Focused Buyer (wants a specific style within budget and preferred size without repeated browsing) and The Exploratory Shopper (compares new footwear options and needs clear product details and a transparent cart).",
           img: "",
-          placeholder: "Image Placeholder — Proto-Personas (Focused Buyer & Exploratory Shopper)"
+          placeholder: "Image Placeholder: Proto Personas (Focused Buyer & Exploratory Shopper)"
         }
       ]
     },
@@ -114,7 +114,7 @@ export const kickz = {
           layout: "split",
           heading: "Problem Statement & HMW",
           statement:
-            "Online shoe shoppers need a clear way to narrow down products, check fit and availability, and understand the full cost before purchasing—so they can choose with confidence.",
+            "Online shoe shoppers need a clear way to narrow down products, check fit and availability, and understand the full cost before purchasing, so they can choose with confidence.",
           hmw: [
             "How might we help shoppers find shoes that match their style, size, and budget?",
             "How might we reduce uncertainty about fit and product availability?",
@@ -130,9 +130,9 @@ export const kickz = {
         {
           type: "imageSlot",
           heading: "Information Architecture",
-          desc: "Structured around five core mobile destinations—Home (Featured shoes, Collections, Promotions), Catalog (Search & filters, Product detail, Size & availability), Wishlist (Saved products), Cart (Review items, Checkout, Order summary), and Account (Profile, Address, Order status).",
+          desc: "Structured around five core mobile destinations: Home (Featured shoes, Collections, Promotions), Catalog (Search & filters, Product detail, Size & availability), Wishlist (Saved products), Cart (Review items, Checkout, Order summary), and Account (Profile, Address, Order status).",
           img: "",
-          placeholder: "Image Placeholder — KickZ Information Architecture"
+          placeholder: "Image Placeholder: KickZ Information Architecture"
         },
         {
           type: "userFlowDiagram",
@@ -147,7 +147,7 @@ export const kickz = {
                   type: "sequence",
                   steps: [
                     { label: "Splash Screen", detail: "KickZ", tone: "start" },
-                    { label: "Sign In / Create Account", detail: "Email & password or Google Sign-In" },
+                    { label: "Sign In / Create Account", detail: "Email and password or Google sign in" },
                     { label: "Home Screen", tone: "end" }
                   ]
                 }
@@ -163,7 +163,7 @@ export const kickz = {
                     { label: "Home", detail: "Banner · Popular Brands · New Arrivals", tone: "start" },
                     { label: "Discover Products", detail: "Pria · Wanita · Sports · Anak or Search" },
                     { label: "Catalog List", detail: "Filter & Sort: Semua · Baru · Promo · Best Seller" },
-                    { label: "Product Detail", detail: "Select color & size 38–43", tone: "key" }
+                    { label: "Product Detail", detail: "Select a color and size from 38 to 43", tone: "key" }
                   ]
                 },
                 {
@@ -249,9 +249,9 @@ export const kickz = {
         {
           type: "imageSlot",
           heading: "Typography, Color Palette & UI Components",
-          desc: "Pairs Neue Plak display headings with clean Poppins UI copy on an 8-point spacing rhythm, anchored by KickZ Red (#FF0000), Black (#212121), Gray (#5B5B5B), and Light Gray (#F5F5F5)—including explicit unavailable-size states and reachable action buttons.",
+          desc: "Pairs Neue Plak display headings with clean Poppins UI copy on an eight point spacing rhythm. The palette uses KickZ Red (#FF0000), Black (#212121), Gray (#5B5B5B), and Light Gray (#F5F5F5), with clear unavailable size states and accessible action buttons.",
           img: "assets/kickz/design_system.png",
-          placeholder: "Image Placeholder — KickZ Design System (Typography, Colors & Components)"
+          placeholder: "Image Placeholder: KickZ Design System (Typography, Colors & Components)"
         }
       ]
     },
@@ -261,10 +261,10 @@ export const kickz = {
       blocks: [
         {
           type: "imageSlot",
-          heading: "Low-Fidelity Mobile Flow",
-          desc: "Four connected wireframes—Catalog, Product Detail, Cart, and Checkout—validating scannable search filters, inline size selection before adding to cart, and upfront shipping/total cost visibility.",
+          heading: "Low Fidelity Mobile Flow",
+          desc: "Four connected wireframes cover the Catalog, Product Detail, Cart, and Checkout. They validate scannable search filters, size selection before adding to cart, and clear shipping and total costs.",
           img: "assets/kickz/lofi.png",
-          placeholder: "Image Placeholder — Low-Fidelity Wireframes (Catalog, Detail, Cart & Checkout)"
+          placeholder: "Image Placeholder: Low Fidelity Wireframes (Catalog, Detail, Cart & Checkout)"
         }
       ]
     },
@@ -274,17 +274,17 @@ export const kickz = {
       blocks: [
         {
           type: "imageSlot",
-          heading: "High-Fidelity UI & Mobile Mockups",
-          desc: "The high-fidelity screens bring KickZ’s energetic red-and-white visual identity into a focused mobile shopping prototype connecting discovery, size selection, and checkout.",
+          heading: "High Fidelity UI & Mobile Mockups",
+          desc: "The high fidelity screens bring KickZ’s energetic red and white visual identity into a focused mobile shopping prototype connecting discovery, size selection, and checkout.",
           img: "assets/kickz/hifi.png",
-          placeholder: "Image Placeholder — KickZ High-Fidelity Mobile Screens"
+          placeholder: "Image Placeholder: KickZ High Fidelity Mobile Screens"
         },
         {
           type: "appMockup",
           heading: "App Preview in Mockup",
           desc: "A focused preview of the KickZ home screen presented on a mobile device.",
           img: "assets/kickz/mockup.png",
-          placeholder: "Image Placeholder — KickZ App Preview Mockup",
+          placeholder: "Image Placeholder: KickZ App Preview Mockup",
           alt: "KickZ mobile home screen shown in a phone mockup"
         }
       ]
@@ -296,7 +296,7 @@ export const kickz = {
         {
           type: "textBlock",
           heading: "Usability Validation Focus",
-          desc: "To verify the prototype before engineering handoff, usability testing focuses on three core tasks: filtering footwear by size and budget, identifying out-of-stock sizes without dead ends, and reviewing final shipping totals prior to payment confirmation."
+          desc: "To verify the prototype before engineering handoff, usability testing focuses on three core tasks: filtering footwear by size and budget, identifying unavailable sizes, and reviewing final shipping totals before payment."
         }
       ]
     }

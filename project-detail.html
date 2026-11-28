@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Case Study — Wisnu Adi Pratama</title>
+  <title>Case Study | Wisnu Adi Pratama</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
@@ -41,7 +41,7 @@
     document.documentElement.style.setProperty("--accent-alt", p.secondaryColor || "#E65100");
     document.documentElement.style.setProperty("--accent-text", p.accentTextColor || "#FFFFFF");
     document.documentElement.style.setProperty("--accent-ink", p.accentInkColor || p.accentColor || "#689F38");
-    document.title = `${p.title} — Wisnu Adi Pratama`;
+    document.title = `${p.title} | Wisnu Adi Pratama`;
 
     function renderFlowSteps(steps) {
       return steps.map((step, index) => `
@@ -187,12 +187,12 @@
               ${block.items.map(item => `
                 <div class="cs-ps-row">
                   <div class="cs-problem">
-                    <small>${item.num} — Problem</small>
+                    <small>${item.num}. Problem</small>
                     <h5>${item.problemTitle}</h5>
                     <p>${item.problemDesc}</p>
                   </div>
                   <div class="cs-solution">
-                    <small>${item.num} — Solution</small>
+                    <small>${item.num}. Solution</small>
                     <h5>${item.solutionTitle}</h5>
                     <p>${item.solutionDesc}</p>
                   </div>

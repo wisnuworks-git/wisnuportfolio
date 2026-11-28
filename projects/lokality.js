@@ -9,7 +9,7 @@ export const lokality = {
   secondaryColor: "#E65100",
 
   summary:
-    "A redesign and WordPress redevelopment for Lokality, a gluten-free food brand, making product information and next steps clearer for retail customers and B2B partners.",
+    "A website redesign and WordPress redevelopment for Lokality, a brand specializing in gluten free foods. It makes product information easier to understand and gives retail customers and B2B partners clear next steps.",
   tags: ["UI/UX Design", "Web Development", "SEO Optimization"],
   image: "assets/lokality/lokality.webp",
   previewLabel: "Lokality Website Redesign Cover",
@@ -17,16 +17,16 @@ export const lokality = {
   liveUrl: "https://lokality.id",
 
   goal:
-    "Make Lokality’s gluten-free noodle products easier to understand, reinforce the brand identity, and give retail customers and B2B partners clearer paths to take action.",
+    "Make Lokality’s gluten free noodle products easier to understand, reinforce the brand identity, and give retail customers and B2B partners clear paths to take action.",
   howIDidIt:
-    "I applied Design Thinking and SDLC Prototyping, moving from user research and requirements analysis to information architecture, wireframes, and iterative high-fidelity prototypes. I then implemented the responsive website in WordPress. The post-launch evaluation is summarized in the results section below.",
+    "I applied Design Thinking and SDLC Prototyping, moving from user research and requirements analysis to information architecture, wireframes, and iterative high fidelity prototypes. I then implemented the responsive website in WordPress. The evaluation after launch is summarized in the results section below.",
 
   aboutProject:
     "The lokality.id redesign serves two audiences: retail customers looking for product information and B2B partners exploring collaboration. The project covers product education, company information, purchase paths, and partnership inquiries.",
 
   details: {
     category: "UI/UX Design, Web Development, SEO Optimization",
-    industry: "F&B, Gluten-free product",
+    industry: "F&B, Gluten free products",
     duration: "8 Months",
     role: "UX Research, UX Design, UI Design, Wireframing, Prototyping",
     tools: "Figma, Photoshop, Illustrator, WordPress"
@@ -46,7 +46,7 @@ export const lokality = {
 
   designFlow: {
     desc:
-      "The work follows a research-to-launch sequence: understand audience needs, organize information and user journeys, prototype and refine the interface, then implement the website in WordPress.",
+      "The work follows a clear sequence, from understanding audience needs and organizing information and user journeys to prototyping, refining, and implementing the website in WordPress.",
     diagramImg: "assets/lokality/sdlc.webp",
     diagramLabel: "Design & Development Flow Diagram (SDLC Prototyping × Design Thinking)"
   },
@@ -66,7 +66,7 @@ export const lokality = {
           findings: [
             {
               title: "Products are hard to understand",
-              desc: "Visitors had to read long blocks of text to learn what makes the noodles gluten-free and how to use them."
+              desc: "Visitors had to read long blocks of text to learn what makes the noodles free from gluten and how to use them."
             },
             {
               title: "Brand feels unfamiliar",
@@ -82,7 +82,7 @@ export const lokality = {
           type: "problemDef",
           heading: "Problem Definition",
           statement:
-            "Retail buyers and B2B partners need a clear, credible way to understand Lokality’s gluten-free products and take the next step, because the current website relies on dense text, lacks brand identity and proof of trust, and makes it unclear where to buy or how to get in touch.",
+            "Retail buyers and B2B partners need a clear, credible way to understand Lokality’s products made without gluten and take the next step. The current website relies on dense text, lacks brand identity and proof of trust, and makes it unclear where to buy or how to get in touch.",
           hmw: [
             "How might we make product information easier and more engaging to understand?",
             "How might we build brand credibility through consistent visuals and documentation?",
@@ -92,18 +92,18 @@ export const lokality = {
         {
           type: "imageSlot",
           heading: "User Personas",
-          desc: "Two personas represent the target audiences: Sari Wulandari (35), a health-conscious retail buyer, and Budi (35), a B2B catering owner.",
+          desc: "Two personas represent the target audiences: Sari Wulandari (35), a health conscious retail buyer, and Budi (35), a B2B catering owner.",
           layout: "side-by-side",
           images: [
             {
-              label: "Retail Buyer — Sari",
+              label: "Retail Buyer: Sari",
               img: "assets/lokality/UX%20Persona%20Sari.png",
-              placeholder: "Persona Placeholder — Sari, Health-Conscious Retail Buyer"
+              placeholder: "Persona Placeholder: Sari, Health Conscious Retail Buyer"
             },
             {
-              label: "B2B Partner — Budi",
+              label: "B2B Partner: Budi",
               img: "assets/lokality/UX%20Persona%20Budi.png",
-              placeholder: "Persona Placeholder — Budi, B2B Catering Owner"
+              placeholder: "Persona Placeholder: Budi, B2B Catering Owner"
             }
           ]
         },
@@ -115,7 +115,7 @@ export const lokality = {
               num: "01",
               problemTitle: "Product Information Was Hard to Understand",
               problemDesc:
-                "The website relied heavily on text to explain Lokality’s gluten-free products, making product education less engaging and harder to digest.",
+                "The website relied heavily on text to explain Lokality’s products made without gluten, making product education less engaging and harder to digest.",
               solutionTitle: "Make Product Education More Engaging",
               solutionDesc:
                 "I used a clearer information hierarchy, visual content, and dedicated educational sections to make the products easier to understand."
@@ -136,7 +136,7 @@ export const lokality = {
                 "Information lacked a clear hierarchy, making it harder for users to explore products, educational content, and company information.",
               solutionTitle: "Restructure the Website Experience",
               solutionDesc:
-                "I organized the website into six sections—Home, About, Products, Partnership, Blog, and Contact—to make information easier to navigate."
+                "I organized the website into six sections: Home, About, Products, Partnership, Blog, and Contact. This makes information easier to navigate."
             },
             {
               num: "04",
@@ -159,9 +159,9 @@ export const lokality = {
         {
           type: "imageSlot",
           heading: "Information Architecture",
-          desc: "The sitemap organizes the website into six sections—Home, About, Products, Partnership, Blog, and Contact—with a dedicated path for B2B partners.",
+          desc: "The sitemap organizes the website into six sections: Home, About, Products, Partnership, Blog, and Contact. It also provides a dedicated path for B2B partners.",
           img: "assets/lokality/lokality_information_architecture.webp",
-          placeholder: "Image Placeholder — Information Architecture / Sitemap"
+          placeholder: "Image Placeholder: Information Architecture / Sitemap"
         },
         {
           type: "imageSlot",
@@ -171,52 +171,52 @@ export const lokality = {
             {
               label: "Credibility Flow",
               img: "assets/lokality/Flow%201_%20Credibility.png",
-              placeholder: "User Flow Placeholder — Building Brand Credibility"
+              placeholder: "User Flow Placeholder: Building Brand Credibility"
             },
             {
               label: "Product Education Flow",
               img: "assets/lokality/Flow%202_%20Education.png",
-              placeholder: "User Flow Placeholder — Exploring Product Education"
+              placeholder: "User Flow Placeholder: Exploring Product Education"
             },
             {
               label: "Customer Shopping Flow",
               img: "assets/lokality/Flow%203_%20Customer%20Shopping.png",
-              placeholder: "User Flow Placeholder — Retail Customer Shopping"
+              placeholder: "User Flow Placeholder: Retail Customer Shopping"
             },
             {
               label: "B2B Partnership Flow",
               img: "assets/lokality/Flow%204_%20Prospective%20B2B%20Partner.png",
-              placeholder: "User Flow Placeholder — B2B Partnership Inquiry"
+              placeholder: "User Flow Placeholder: B2B Partnership Inquiry"
             }
           ]
         },
         {
           type: "imageSlot",
-          heading: "Low-Fidelity Wireframes",
-          desc: "I translated the user flows into low-fidelity wireframes to validate page structure and content hierarchy before visual design.",
+          heading: "Low Fidelity Wireframes",
+          desc: "I translated the user flows into low fidelity wireframes to validate page structure and content hierarchy before visual design.",
           img: "assets/lokality/lokality_wireframe.webp",
-          placeholder: "Image Placeholder — Low-Fidelity Wireframes"
+          placeholder: "Image Placeholder: Low Fidelity Wireframes"
         }
       ]
     },
     {
       step: "STAGE 03",
       title: "Visual Design & Prototyping",
-      subtitle: "Design System & High-Fidelity UI",
+      subtitle: "Design System & High Fidelity UI",
       blocks: [
         {
           type: "imageSlot",
           heading: "Design System",
           desc: "The design system pairs Poppins and Inter typography with Lokality’s organic greens and warm earth tones.",
           img: "assets/lokality/design_system_lokality.webp",
-          placeholder: "Image Placeholder — Design System (Typography, Colors & Components)"
+          placeholder: "Image Placeholder: Design System (Typography, Colors & Components)"
         },
         {
           type: "imageSlot",
-          heading: "High-Fidelity Prototype",
-          desc: "Interactive high-fidelity screens in Figma show the responsive experience across desktop and mobile.",
+          heading: "High Fidelity Prototype",
+          desc: "Interactive high fidelity screens in Figma show the responsive experience across desktop and mobile.",
           img: "assets/lokality/hifi_lokality.webp",
-          placeholder: "Image Placeholder — High-Fidelity Prototype Screens"
+          placeholder: "Image Placeholder: High Fidelity Prototype Screens"
         }
       ]
     },
@@ -234,15 +234,15 @@ export const lokality = {
     },
     {
       step: "STAGE 06",
-      title: "Implementation & Post-Launch Evaluation",
-      subtitle: "WordPress Development & Post-Launch Evaluation",
+      title: "Implementation & Evaluation After Launch",
+      subtitle: "WordPress Development & Evaluation After Launch",
       blocks: [
         {
           type: "imageSlot",
           heading: "Live Website",
-          desc: "The WordPress site includes responsive layouts, bilingual support, and on-page SEO optimization.",
+          desc: "The WordPress site includes responsive layouts, bilingual support, and search engine optimization on each page.",
           img: "assets/lokality/live_lokality.webp",
-          placeholder: "Image Placeholder — Live Website (lokality.id)"
+          placeholder: "Image Placeholder: Live Website (lokality.id)"
         },
         {
           type: "result",
@@ -258,7 +258,7 @@ export const lokality = {
             {
               num: "1",
               title: "Clearer product education",
-              desc: "Visual content and structured sections make the gluten-free product range easier to understand."
+              desc: "Visual content and structured sections make the gluten free product range easier to understand."
             },
             {
               num: "2",

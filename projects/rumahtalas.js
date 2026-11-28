@@ -9,19 +9,19 @@ export const rumahtalas = {
   secondaryColor: "#4B6959",
 
   summary:
-    "A responsive e-commerce website designed for Rumah Talas Bogor, a local souvenir brand known for its taro brownies. The project focuses on improving the online shopping experience while strengthening brand identity and product education across desktop and mobile.",
+    "A responsive online store for Rumah Talas Bogor, a local souvenir brand known for its taro brownies. The project improves online shopping while strengthening the brand identity and product education across desktop and mobile.",
   tags: ["UI/UX Design", "Website Design", "Wireframing", "Design System", "Prototyping"],
   image: "assets/rumahtalas/rumahtalas.webp", // Isi path gambar cover utama nanti, misal: "assets/rumahtalas/cover.webp"
-  previewLabel: "Rumah Talas Bogor E-Commerce Website Preview",
+  previewLabel: "Rumah Talas Bogor Online Store Website Preview",
   link: "project-detail.html?id=rumahtalas",
 
   goal:
-    "To design a responsive e-commerce website for Rumah Talas Bogor that creates an intuitive shopping flow, highlights the brand’s local identity, and supports online ordering across desktop and mobile devices.",
+    "To design a responsive online store for Rumah Talas Bogor with an intuitive shopping flow, a clear local identity, and online ordering across desktop and mobile devices.",
   howIDidIt:
-    "As part of a design team, I worked from user research and problem definition through information architecture, user flows, wireframing, design system creation, and interactive high-fidelity prototyping—delivering a structured interface ready for development.",
+    "As part of a design team, I worked from user research and problem definition through information architecture, user flows, wireframing, design system creation, and interactive high fidelity prototyping. The result was a structured interface ready for development.",
 
   aboutProject:
-    "Rumah Talas Bogor is a Bogor-based souvenir food business offering taro-based specialties, with taro brownies as its signature product. The website is designed to strengthen brand recognition, educate visitors about taro, and provide an accessible platform to explore and order local Bogor souvenirs.",
+    "Rumah Talas Bogor is a souvenir food business based in Bogor, offering taro specialties with taro brownies as its signature product. The website strengthens brand recognition, educates visitors about taro, and provides an accessible way to explore and order local souvenirs.",
 
   details: {
     category: "UI/UX Design, Web Design, Responsive Design",
@@ -46,17 +46,17 @@ export const rumahtalas = {
     leftBadge: "Problem",
     leftHeading: "Presenting Products, Brand Identity, and Taro Education in One Experience",
     challenge:
-      "Rumah Talas Bogor offers various taro-based specialties, including brownies and bolu. The challenge was to present its product lineup clearly, communicate the brand identity, and educate visitors about taro while encouraging purchases.",
+      "Rumah Talas Bogor offers various taro specialties, including brownies and bolu. The challenge was to present its products clearly, communicate the brand identity, and educate visitors about taro while encouraging purchases.",
     rightBadge: "Goal",
     rightHeading: "Creating a Website That Showcases Products, Brand Identity, and Taro Education",
     goalText:
-      "The goal was to create a website that showcases products clearly, strengthens brand identity, and educates customers about taro-based offerings through an engaging exploration and ordering experience."
+      "The goal was to create a website that showcases products clearly, strengthens brand identity, and educates customers about products made with taro through an engaging exploration and ordering experience."
   },
 
   designFlow: {
     title: "Design Process",
     desc:
-      "The project began with identifying business and user needs through research and problem definition, then organizing the experience with information architecture and customer user flows. The interface was developed through a design system, wireframes, and high-fidelity prototypes adapted for desktop and mobile.",
+      "The project began by identifying business and user needs through research and problem definition, then organizing the experience with information architecture and customer user flows. The interface was developed through a design system, wireframes, and high fidelity prototypes for desktop and mobile.",
     steps: [
       "Research",
       "Problem Definition",
@@ -85,7 +85,7 @@ export const rumahtalas = {
             },
             {
               title: "The brand story is hard to find",
-              desc: "Visitors struggle to connect with Rumah Talas Bogor’s local, taro-based identity beyond the product listing itself."
+              desc: "Visitors struggle to connect with Rumah Talas Bogor’s local identity and its focus on taro beyond the product listing."
             },
             {
               title: "Taro is unfamiliar to many",
@@ -98,7 +98,7 @@ export const rumahtalas = {
           heading: "User Personas",
           desc: "Representing Rani (28, Office worker · Online gift buyer) who wants quick mobile browsing and pricing clarity, and Maya (34, Visitor to Bogor · Souvenir hunter) who looks for authentic local stories and outlet locations.",
           img: "",
-          placeholder: "Image Placeholder — User Personas (Rani & Maya)"
+          placeholder: "Image Placeholder: User Personas (Rani & Maya)"
         }
       ]
     },
@@ -111,9 +111,9 @@ export const rumahtalas = {
           layout: "split",
           heading: "Problem Statement & HMW",
           statement:
-            "Customers of Rumah Talas Bogor need a clear and engaging way to explore taro-based products, understand the brand, and learn about taro in one place, so they feel confident to place an order.",
+            "Customers of Rumah Talas Bogor need a clear and engaging way to explore products made with taro, understand the brand, and learn about taro in one place, so they feel confident placing an order.",
           hmw: [
-            "How might we present taro-based products clearly so customers can choose and order with confidence?",
+            "How might we present products made with taro clearly so customers can choose and order with confidence?",
             "How might we communicate Rumah Talas Bogor’s brand identity throughout the website experience?",
             "How might we educate customers about taro in a way that encourages them to explore and buy?"
           ]
@@ -127,16 +127,16 @@ export const rumahtalas = {
         {
           type: "imageSlot",
           heading: "Information Architecture",
-          desc: "The sitemap organizes the website into five main destinations—Home, Products (Catalog, Search & Filter, Product Detail), About Us (Brand Story & Taro Education), Articles, and Contact (Outlet Info & Marketplace Links).",
+          desc: "The sitemap organizes the website into five main destinations: Home, Products (Catalog, Search & Filter, Product Detail), About Us (Brand Story & Taro Education), Articles, and Contact (Outlet Info & Marketplace Links).",
           img: "assets/rumahtalas/ia.webp",
-          placeholder: "Image Placeholder — Information Architecture / Sitemap"
+          placeholder: "Image Placeholder: Information Architecture / Sitemap"
         },
         {
           type: "imageSlot",
           heading: "User Flows",
           desc: "Two primary journeys were mapped: the Customer Purchase Flow (Homepage → Browse Products → Product Detail → Click “Buy Now” → Choose Marketplace → Order Confirmed) and the Brand & Education Flow (Homepage → Brand Story → Learn About Taro → Find Nearest Outlet).",
           img: "",
-          placeholder: "Image Placeholder — Customer Purchase Flow & Brand Education Flow"
+          placeholder: "Image Placeholder: Customer Purchase Flow & Brand Education Flow"
         }
       ]
     },
@@ -147,9 +147,9 @@ export const rumahtalas = {
         {
           type: "imageSlot",
           heading: "Typography, Color Palette & UI Components",
-          desc: "Built around Rumah Talas Bogor’s Dark Green (#1E442F), Moss (#4B6959), and Cream (#F0EBC3) palette—pairing Crimson Text serif headings for local warmth with clean Inter body typography and reusable UI components.",
+          desc: "The palette combines Rumah Talas Bogor’s Dark Green (#1E442F), Moss (#4B6959), and Cream (#F0EBC3). Crimson Text serif headings add local warmth, paired with clean Inter body typography and reusable UI components.",
           img: "assets/rumahtalas/design_system.webp",
-          placeholder: "Image Placeholder — Design System (Typography, Colors & UI Components)"
+          placeholder: "Image Placeholder: Design System (Typography, Colors & UI Components)"
         }
       ]
     },
@@ -159,10 +159,10 @@ export const rumahtalas = {
       blocks: [
         {
           type: "imageSlot",
-          heading: "Low-Fidelity Wireframes",
-          desc: "Low-fidelity wireframes established the layout, hero hierarchy, product showcase, and taro education sections across desktop and mobile screens before visual styling.",
+          heading: "Low Fidelity Wireframes",
+          desc: "Low fidelity wireframes established the layout, hero hierarchy, product showcase, and taro education sections across desktop and mobile screens before visual styling.",
           img: "",
-          placeholder: "Image Placeholder — Low-Fidelity Wireframes (Desktop & Mobile)"
+          placeholder: "Image Placeholder: Low Fidelity Wireframes (Desktop & Mobile)"
         }
       ]
     },
@@ -172,10 +172,10 @@ export const rumahtalas = {
       blocks: [
         {
           type: "imageSlot",
-          heading: "High-Fidelity Prototype",
-          desc: "High-fidelity screens were connected into an interactive prototype so the product browsing, taro education, and marketplace checkout flows could be tested across desktop and mobile.",
+          heading: "High Fidelity Prototype",
+          desc: "High fidelity screens were connected into an interactive prototype so product browsing, taro education, and marketplace checkout could be tested across desktop and mobile.",
           img: "assets/rumahtalas/hifi.webp",
-          placeholder: "Image Placeholder — High-Fidelity Prototype (Desktop & Mobile)"
+          placeholder: "Image Placeholder: High Fidelity Prototype (Desktop & Mobile)"
         },
         {
           type: "webMockup",
@@ -189,7 +189,7 @@ export const rumahtalas = {
           type: "research",
           heading: "Result",
           intro:
-            "The project delivered a complete, responsive e-commerce website design that brings products, brand identity, and taro education together in one cohesive experience:",
+            "The project delivered a complete, responsive online store design that brings products, brand identity, and taro education together in one cohesive experience:",
           findings: [
             {
               title: "Responsive across devices",
@@ -200,7 +200,7 @@ export const rumahtalas = {
               desc: "Documented typography, color tokens, and reusable components ready for developer handoff."
             },
             {
-              title: "Structured end-to-end process",
+              title: "A Complete Design Process",
               desc: "Grounded in six stages from user research and information architecture to interactive prototyping."
             }
           ]
