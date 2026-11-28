@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wisnu Adi Pratama — UI/UX & Web Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Siluet Background Persona 4 (Grey) -->
+  <div class="bg-silhouettes" aria-hidden="true">
+    <svg class="sil-flower" viewBox="0 0 100 100">
+      <path d="M50 10 C60 10, 62 35, 50 45 C38 35, 40 10, 50 10 Z" transform="rotate(0 50 50)"/>
+      <path d="M50 10 C60 10, 62 35, 50 45 C38 35, 40 10, 50 10 Z" transform="rotate(72 50 50)"/>
+      <path d="M50 10 C60 10, 62 35, 50 45 C38 35, 40 10, 50 10 Z" transform="rotate(144 50 50)"/>
+      <path d="M50 10 C60 10, 62 35, 50 45 C38 35, 40 10, 50 10 Z" transform="rotate(216 50 50)"/>
+      <path d="M50 10 C60 10, 62 35, 50 45 C38 35, 40 10, 50 10 Z" transform="rotate(288 50 50)"/>
+    </svg>
+    <div class="sil-slash"></div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        Wisnu Adi
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="btn btn-primary btn-sm">Contact Me</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero container">
+    <div class="hero-left">
+      <p class="hero-role">UI/UX Designer</p>
+      <h1>Hi, I'm Wisnu</h1>
+      <p class="hero-sub">
+        I’m drawn to thoughtful design that makes everyday digital experiences feel clear, intuitive, and human.
+      </p>
+      <div class="hero-actions">
+        <a href="#work" class="btn btn-primary">Explore Work →</a>
+        <a href="#about" class="btn btn-outline">About Me</a>
+      </div>
+      <div class="hero-social">
+        <span class="hero-social-label">Find me on</span>
+        <div class="hero-social-links">
+          <a href="mailto:your.email@example.com" aria-label="Email" title="Email">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="2" />
+              <path d="m4 7 8 6 8-6" />
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/in/your-name" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M5.2 3.5a2.1 2.1 0 1 1 0 4.2 2.1 2.1 0 0 1 0-4.2ZM3.4 9h3.6v11H3.4V9Zm5.8 0h3.4v1.5h.1c.5-.9 1.7-1.9 3.5-1.9 3.7 0 4.4 2.4 4.4 5.5V20H17v-5.2c0-1.2 0-2.8-1.8-2.8s-2.1 1.3-2.1 2.7V20H9.2V9Z" />
+            </svg>
+          </a>
+          <a href="https://www.behance.net/your-name" target="_blank" rel="noopener noreferrer" aria-label="Behance" title="Behance">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M8.8 11.2c1.3-.6 2-1.5 2-2.8 0-2.4-1.8-3.6-4.4-3.6H1v14.4h5.7c2.7 0 5-1.3 5-4.2 0-1.8-1-3.3-2.9-3.8ZM4.2 7.3h2c1.2 0 1.9.4 1.9 1.5s-.8 1.6-1.9 1.6h-2V7.3Zm2.2 9.4h-2.2v-3.8h2.3c1.5 0 2.4.5 2.4 1.9 0 1.3-1 1.9-2.5 1.9ZM15 6h6v1.8h-6V6Zm8 9.1c0-3.4-1.6-5.5-4.8-5.5-3 0-4.9 2.1-4.9 5.1 0 3.2 1.9 5.4 5.2 5.4 2.4 0 4-1.1 4.5-3.2h-2.7c-.3.8-.9 1.2-1.8 1.2-1.4 0-2.2-.9-2.3-2.4H23v-.6Zm-6.8-1.2c.2-1.1.9-1.8 2-1.8s1.8.7 1.9 1.8h-3.9Z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="portrait-wrap">
+        <img src="assets/wisnu.jpg" alt="Wisnu Adi Pratama" class="portrait-img" />
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Background -->
+  <section id="about" class="about container">
+    <div class="card-surface">
+      <span class="tag-yellow">ABOUT ME</span>
+      <h2>Hello! I'm Wisnu</h2>
+      <p class="about-desc">
+        A Digital Business graduate from Universitas Negeri Surabaya with hands-on UI/UX design experience for mobile apps and websites through academic projects, internships, and freelance work. Experienced in the full design process, from user research, information architecture, user flows, wireframing, and design systems to prototyping and usability testing, with Figma as my primary tool. I bring critical thinking, creative problem-solving, structured time management, and cross-functional collaboration to my work. I also have foundational knowledge of HTML, CSS, JavaScript, and Java.
+      </p>
+
+      <hr class="divider" />
+
+      <!-- Background: Education & Experience -->
+      <div class="resume-grid">
+        <div>
+          <h4>Education</h4>
+          <div class="resume-item">
+            <small>Aug 2022 – Jul 2026</small>
+            <strong>Universitas Negeri Surabaya</strong>
+            <p>Bachelor's in Digital Business</p>
+            <p>GPA 3.83/4.00</p>
+          </div>
+          <div class="resume-item">
+            <small>Jul 2019 – Jun 2022</small>
+            <strong>SMK Negeri 1 Bendo</strong>
+            <p>Multimedia</p>
+            <p>Final Score 93/100</p>
+          </div>
+        </div>
+
+        <div>
+          <h4>Experience</h4>
+          <div class="resume-item">
+            <small>Sep 2025 – Apr 2026</small>
+            <strong>Lokality (PT Lokal Komoditi Indonesia)</strong>
+            <p>UI/UX Designer &amp; Website Developer</p>
+          </div>
+          <div class="resume-item">
+            <small>Jul – Nov 2025</small>
+            <strong>Kreavoks</strong>
+            <p>UI/UX Designer Intern</p>
+          </div>
+          <div class="resume-item">
+            <small>Feb – Jul 2025</small>
+            <strong>Gatraco &amp; Vocasia</strong>
+            <p>Web UI Designer &amp; Graphic Designer Intern</p>
+          </div>
+        </div>
+
+        <div>
+          <h4>Training</h4>
+          <div class="resume-item">
+            <small>Sep – Dec 2024</small>
+            <strong>Celerates Acceleration Program</strong>
+            <p>Web Development &amp; UI/UX Design</p>
+            <p>Final Score 91.40</p>
+          </div>
+          <div class="resume-item">
+            <small>June 2024</small>
+            <strong>MySkill</strong>
+            <p>UI/UX Research and Design</p>
+          </div>
+        </div>
+      </div>
+
+      <hr class="divider" />
+
+      <!-- Skills & Logo Tools -->
+      <div class="skills-section">
+        <h4>Skills &amp; Capabilities</h4>
+        <div class="skills-grid">
+          <div class="resume-item">
+            <strong>UI/UX Design</strong>
+            <p>User Research, Information Architecture, User Flow, Wireframing, Design System, Prototyping, Usability Testing</p>
+          </div>
+          <div class="resume-item">
+            <strong>Web Development</strong>
+            <p>HTML, CSS, JavaScript, WordPress</p>
+          </div>
+          <div class="resume-item">
+            <strong>Graphic Design</strong>
+            <p>Social Media Design, Infographics, Poster Design</p>
+          </div>
+        </div>
+
+        <div class="tools-row">
+          <span class="tool-chip">
+            <img src="assets/tool-icons/figma.svg" alt="" aria-hidden="true" />
+            Figma
+          </span>
+          <span class="tool-chip">
+            <img src="assets/tool-icons/photoshop.svg" alt="" aria-hidden="true" />
+            Adobe Photoshop
+          </span>
+          <span class="tool-chip">
+            <img src="assets/tool-icons/illustrator.svg" alt="" aria-hidden="true" />
+            Adobe Illustrator
+          </span>
+          <span class="tool-chip">
+            <img src="assets/tool-icons/html5.svg" alt="" aria-hidden="true" />
+            HTML
+          </span>
+          <span class="tool-chip">
+            <img src="assets/tool-icons/css3.svg" alt="" aria-hidden="true" />
+            CSS
+          </span>
+          <span class="tool-chip">
+            <img src="assets/tool-icons/javascript.svg" alt="" aria-hidden="true" />
+            JavaScript
+          </span>
+          <span class="tool-chip">
+            <img src="assets/tool-icons/wordpress.svg" alt="" aria-hidden="true" />
+            WordPress
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Selected work is rendered by JavaScript. -->
+  <section id="work" class="work container">
+    <div class="section-head">
+      <h2>Explore My Projects</h2>
+      <p>A collection of UI/UX case studies, web development projects, and visual design work.</p>
+
+      <div class="filter-bar" id="filterBar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="uiux">UI/UX Design</button>
+        <button class="filter-btn" data-filter="web">Web Development</button>
+        <button class="filter-btn" data-filter="graphic">Graphic Design</button>
+      </div>
+    </div>
+
+    <div class="project-list" id="projectList"></div>
+
+    <div class="work-more">
+      <button class="btn btn-outline" id="toggleProjectsBtn">Show All Projects ↓</button>
+    </div>
+  </section>
+
+  <!-- Footer / Contact -->
+  <footer id="contact" class="footer container">
+    <section class="contact-panel" aria-labelledby="contactHeading">
+      <div class="contact-panel-copy">
+        <p class="contact-kicker">HAVE A PROJECT IN MIND?</p>
+        <h2 id="contactHeading">Let's bring meaningful ideas <span>to life.</span></h2>
+        <p class="contact-intro">I'm open to discussing ideas, exchanging thoughts, or collaborating on design and web projects.</p>
+        <a href="mailto:wisnuadi@email.com" class="btn btn-primary contact-cta">
+          Send an Email <span aria-hidden="true">→</span>
+        </a>
+      </div>
+
+      <div class="contact-panel-links" aria-label="Contact and profile links">
+        <a href="mailto:wisnuadi@email.com" class="contact-link">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect x="3" y="5" width="18" height="14" rx="2" />
+            <path d="m4 7 8 6 8-6" />
+          </svg>
+          <span><small>Email</small><strong>wisnuadi@email.com</strong></span>
+        </a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="contact-link">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M5.2 3.5a2.1 2.1 0 1 1 0 4.2 2.1 2.1 0 0 1 0-4.2ZM3.4 9h3.6v11H3.4V9Zm5.8 0h3.4v1.5h.1c.5-.9 1.7-1.9 3.5-1.9 3.7 0 4.4 2.4 4.4 5.5V20H17v-5.2c0-1.2 0-2.8-1.8-2.8s-2.1 1.3-2.1 2.7V20H9.2V9Z" />
+          </svg>
+          <span><small>LinkedIn</small><strong>Connect with me</strong></span>
+        </a>
+        <a href="https://behance.net" target="_blank" rel="noopener noreferrer" class="contact-link">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M8.8 11.2c1.3-.6 2-1.5 2-2.8 0-2.4-1.8-3.6-4.4-3.6H1v14.4h5.7c2.7 0 5-1.3 5-4.2 0-1.8-1-3.3-2.9-3.8ZM4.2 7.3h2c1.2 0 1.9.4 1.9 1.5s-.8 1.6-1.9 1.6h-2V7.3Zm2.2 9.4h-2.2v-3.8h2.3c1.5 0 2.4.5 2.4 1.9 0 1.3-1 1.9-2.5 1.9ZM15 6h6v1.8h-6V6Zm8 9.1c0-3.4-1.6-5.5-4.8-5.5-3 0-4.9 2.1-4.9 5.1 0 3.2 1.9 5.4 5.2 5.4 2.4 0 4-1.1 4.5-3.2h-2.7c-.3.8-.9 1.2-1.8 1.2-1.4 0-2.2-.9-2.3-2.4H23v-.6Zm-6.8-1.2c.2-1.1.9-1.8 2-1.8s1.8.7 1.9 1.8h-3.9Z" />
+          </svg>
+          <span><small>Behance</small><strong>Explore my visual work</strong></span>
+        </a>
+      </div>
+    </section>
+    <p class="copyright">© 2026 Wisnu Adi Pratama. All rights reserved.</p>
+  </footer>
+
+  <!-- Penting: pakai type="module" -->
+  <script type="module" src="script.js"></script>
+</body>
+</html>

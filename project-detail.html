@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Case Study — Wisnu Adi Pratama</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html#home" class="brand">
+        Wisnu Adi
+      </a>
+      <nav class="nav-links">
+        <a href="index.html#home">Home</a>
+        <a href="index.html#work">Work</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact" class="btn btn-primary btn-sm">Contact Me</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container detail-wrap" id="detailContent"></main>
+
+  <footer class="footer container">
+    <p class="copyright">© 2026 Wisnu Adi Pratama. All rights reserved.</p>
+  </footer>
+
+  <script type="module">
+    import { projects } from "./projects/index.js";
+
+    const params = new URLSearchParams(window.location.search);
+    const id = params.get("id");
+    const p = projects.find(item => item.id === id) || projects[0];
+
+    document.documentElement.style.setProperty("--accent", p.accentColor || "#689F38");
+    document.documentElement.style.setProperty("--accent-alt", p.secondaryColor || "#E65100");
+    document.documentElement.style.setProperty("--accent-text", p.accentTextColor || "#FFFFFF");
+    document.documentElement.style.setProperty("--accent-ink", p.accentInkColor || p.accentColor || "#689F38");
+    document.title = `${p.title} — Wisnu Adi Pratama`;
+
+    function renderFlowSteps(steps) {
+      return steps.map((step, index) => `
+        ${index ? `<span class="user-flow-arrow" aria-hidden="true"></span>` : ""}
+        <div class="user-flow-node${step.tone ? ` is-${step.tone}` : ""}${step.key ? " is-key" : ""}">
+          <span class="user-flow-node-kind">${step.kind || ({ start: "START", end: "END", action: "USER ACTION" }[step.tone] || "PAGE")}</span>
+          <strong>${step.label}</strong>
+          ${step.detail ? `<small>${step.detail}</small>` : ""}
+        </div>
+      `).join("");
+    }
+
+    function renderFlowSections(sections) {
+      return sections.map((section, index) => `
+        ${index ? `<div class="user-flow-section-connector" aria-hidden="true"></div>` : ""}
+        ${section.connectorLabel ? `<p class="user-flow-connector-label">${section.connectorLabel}</p>` : ""}
+        ${section.type === "sequence"
+          ? `<div class="user-flow-scroll">
+              <div class="user-flow-sequence">${renderFlowSteps(section.steps)}</div>
+            </div>`
+          : `<div class="user-flow-branches${section.decision ? " has-decision" : ""}${section.branches.length > 2 ? " is-multi-branch" : ""}">
+              ${section.decision
+                ? `<div class="user-flow-decision-row">
+                    <div class="user-flow-decision">
+                      <div class="user-flow-decision-inner">
+                        <span class="user-flow-node-kind">DECISION</span>
+                        <strong>${section.decision}</strong>
+                      </div>
+                    </div>
+                  </div>`
+                : section.label ? `<p class="user-flow-branch-heading">${section.label}</p>` : ""}
+              <div class="user-flow-branch-grid">
+                ${section.branches.map(branch => `
+                  <div class="user-flow-branch">
+                    <span class="user-flow-branch-label">${branch.label}</span>
+                    <div class="user-flow-scroll">
+                      <div class="user-flow-sequence">${renderFlowSteps(branch.steps)}</div>
+                    </div>
+                  </div>
+                `).join("")}
+              </div>
+              ${section.mergeLabel ? `<p class="user-flow-merge-label">${section.mergeLabel}</p>` : ""}
+            </div>`
+        }
+      `).join("");
+    }
+
+    function renderBlock(block) {
+      if (block.type === "userFlowDiagram") {
+        return `
+          <div class="cs-subblock user-flow-diagram">
+            <h4>${block.heading}</h4>
+            ${block.desc ? `<p class="cs-lead">${block.desc}</p>` : ""}
+            <div class="user-flow-lanes">
+              ${block.lanes.map(lane => `
+                <section class="user-flow-lane">
+                  <header class="user-flow-lane-header">
+                    <h5>${lane.title}</h5>
+                    <span class="user-flow-badge">${lane.badge}</span>
+                  </header>
+                  ${lane.sections ? renderFlowSections(lane.sections) : ""}
+                  ${lane.subflows ? `
+                    <div class="user-flow-subflows">
+                      ${lane.subflows.map(subflow => `
+                        <section class="user-flow-subflow">
+                          <h6>${subflow.title}</h6>
+                          ${renderFlowSections(subflow.sections)}
+                        </section>
+                      `).join("")}
+                    </div>
+                  ` : ""}
+                </section>
+              `).join("")}
+            </div>
+          </div>
+        `;
+      }
+
+      if (block.type === "research") {
+        return `
+          <div class="cs-subblock">
+            <h4>${block.heading}</h4>
+            <p class="cs-lead">${block.intro}</p>
+            <ul class="cs-list cs-findings-list">
+              ${block.findings.map(f => `
+                <li><strong>${f.title}:</strong> ${f.desc}</li>
+              `).join("")}
+            </ul>
+          </div>
+        `;
+      }
+
+      if (block.type === "problemDef") {
+        if (block.layout === "split") {
+          return `
+            <div class="cs-subblock">
+              <h4>${block.heading}</h4>
+              <div class="pdef-split">
+                <div class="block-accent-primary">
+                  <small class="statement-label">Problem statement</small>
+                  <p class="statement-copy">${block.statement}</p>
+                </div>
+                <div class="hmw-clean-list">
+                  ${block.hmw.map(h => `
+                    <div class="cs-clean-item">
+                      <small class="text-alt">HMW</small>
+                      <p>${h}</p>
+                    </div>
+                  `).join("")}
+                </div>
+              </div>
+            </div>
+          `;
+        }
+
+        return `
+          <div class="cs-subblock">
+            <h4>${block.heading}</h4>
+            <div class="block-accent-primary statement-block">
+              <small class="statement-label">Problem statement</small>
+              <p class="statement-copy">${block.statement}</p>
+            </div>
+            <div class="cs-three-col">
+              ${block.hmw.map(h => `
+                <div class="cs-clean-item">
+                  <small class="text-alt">HMW</small>
+                  <p>${h}</p>
+                </div>
+              `).join("")}
+            </div>
+          </div>
+        `;
+      }
+
+      if (block.type === "problemsSolutions") {
+        return `
+          <div class="cs-subblock">
+            <div class="cs-ps-header">
+              <h4>The Problems</h4>
+              <h4>The Solutions</h4>
+            </div>
+            <div class="cs-ps-grid">
+              ${block.items.map(item => `
+                <div class="cs-ps-row">
+                  <div class="cs-problem">
+                    <small>${item.num} — Problem</small>
+                    <h5>${item.problemTitle}</h5>
+                    <p>${item.problemDesc}</p>
+                  </div>
+                  <div class="cs-solution">
+                    <small>${item.num} — Solution</small>
+                    <h5>${item.solutionTitle}</h5>
+                    <p>${item.solutionDesc}</p>
+                  </div>
+                </div>
+              `).join("")}
+            </div>
+          </div>
+        `;
+      }
+
+if (block.type === "imageSlot") {
+        return `
+          <div class="cs-subblock">
+      ${block.heading ? `<h4>${block.heading}</h4>` : ""}
+            ${block.desc ? `<p class="cs-lead">${block.desc}</p>` : ""}
+            ${
+              block.images
+                ? `<div class="dual-slot-grid${block.layout === "side-by-side" ? " dual-slot-grid-side-by-side" : ""}">
+                    ${block.images.map(item => `
+                      <figure class="dual-slot-item">
+                        ${item.label ? `<figcaption class="dual-slot-label">${item.label}</figcaption>` : ""}
+                        ${
+                          item.img
+                            ? `<img src="${item.img}" alt="${item.label || block.heading || ""}" class="cs-slot-img" />`
+                            : `<div class="mockup-clean cs-slot-box">${item.placeholder}</div>`
+                        }
+                      </figure>
+                    `).join("")}
+                  </div>`
+                : block.img
+                  ? `<img src="${block.img}" alt="${block.alt || block.heading || ""}" class="cs-slot-img" />`
+                  : `<div class="mockup-clean cs-slot-box">${block.placeholder}</div>`
+            }
+          </div>
+        `;
+      }
+
+      if (block.type === "webMockup") {
+        return `
+          <div class="cs-subblock">
+            <h4>${block.heading}</h4>
+            ${block.desc ? `<p class="cs-lead">${block.desc}</p>` : ""}
+            <figure class="web-mockup">
+              <div class="web-mockup-bar" aria-hidden="true">
+                <span></span><span></span><span></span>
+                <small>${block.siteName || "Website Preview"}</small>
+              </div>
+              <img src="${block.img}" alt="${block.alt || block.heading}" class="web-mockup-screen" />
+            </figure>
+          </div>
+        `;
+      }
+
+      if (block.type === "appMockup") {
+        return `
+          <div class="cs-subblock">
+            <h4>${block.heading}</h4>
+            ${block.desc ? `<p class="cs-lead">${block.desc}</p>` : ""}
+            <figure class="app-mockup">
+              <div class="app-mockup-bar">
+                <span class="app-mockup-mark" aria-hidden="true"></span>
+                <strong>KickZ</strong>
+                <small>Mobile App Preview</small>
+              </div>
+              ${
+                block.img
+                  ? `<img src="${block.img}" alt="${block.alt || block.heading}" class="app-mockup-screen" />`
+                  : `<div class="app-mockup-placeholder">${block.placeholder || "App mockup preview"}</div>`
+              }
+            </figure>
+          </div>
+        `;
+      }
+
+      if (block.type === "textBlock") {
+        return `
+          <div class="cs-subblock">
+            <h4>${block.heading}</h4>
+            <p class="cs-lead">${block.desc}</p>
+          </div>
+        `;
+      }
+
+      if (block.type === "result") {
+        return `
+          <div class="cs-subblock">
+            <h4>${block.heading}</h4>
+            <p class="cs-lead">${block.intro}</p>
+            <div class="cs-stat-row">
+              ${block.stats.map(st => `<div class="cs-stat"><strong>${st.value}</strong><span>${st.label}</span></div>`).join("")}
+            </div>
+            <div class="cs-three-col">
+              ${block.outcomes.map(o => `
+                <div class="cs-clean-item">
+                  <span class="num-dot">${o.num}</span>
+                  <h5>${o.title}</h5>
+                  <p>${o.desc}</p>
+                </div>
+              `).join("")}
+            </div>
+          </div>
+        `;
+      }
+
+      return "";
+    }
+
+    document.getElementById("detailContent").innerHTML = `
+      <a href="index.html#work" class="link-arrow">← Back to Work</a>
+
+      <div class="detail-head">
+        <span class="badge-accent">CASE STUDY</span>
+        <h1>${p.title}</h1>
+        <p class="about-desc">${p.summary}</p>
+        <ul class="pill-list project-detail-tags" style="margin-top: 16px;">
+          ${p.tags.map(t => `<li>${t}</li>`).join("")}
+        </ul>
+      </div>
+
+      ${p.liveUrl ? `
+        <div class="prototype-links">
+          <a href="${p.liveUrl.replace(/&/g, "&amp;").replace(/"/g, "&quot;")}" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            Visit Live Website ↗
+          </a>
+        </div>
+      ` : ""}
+
+      <div class="detail-cover">
+        ${p.image
+          ? `<img src="${p.image}" alt="${p.title}" class="detail-hero-img" />`
+          : `<div class="mockup-clean detail-hero-img">${p.previewLabel}</div>`}
+      </div>
+
+<!-- Goal & How I Did It -->
+      <section class="gh-editorial">
+        <div class="gh-row">
+          <h3>Goal</h3>
+          <p>${p.goal}</p>
+        </div>
+        <div class="gh-row">
+          <h3>How I Did It</h3>
+          <p>${p.howIDidIt}</p>
+        </div>
+      </section>
+
+      <!-- About The Project + Details & Services -->
+      <section class="cs-section">
+        <h3 class="cs-heading">About The Project</h3>
+        <p class="cs-lead">${p.aboutProject}</p>
+
+        <div class="cs-meta-split">
+          <div>
+            <h4 class="cs-subhead">Project Details</h4>
+            <dl class="cs-dl">
+              <div><dt>Category</dt><dd>${p.details.category}</dd></div>
+              ${p.details.industry ? `<div><dt>Industry</dt><dd>${p.details.industry}</dd></div>` : ""}
+              ${p.details.duration ? `<div><dt>Duration</dt><dd>${p.details.duration}</dd></div>` : ""}
+              <div><dt>Role</dt><dd>${p.details.role}</dd></div>
+              <div><dt>Tools</dt><dd>${p.details.tools}</dd></div>
+            </dl>
+          </div>
+          <div>
+            <h4 class="cs-subhead">Services</h4>
+            <ul class="cs-list">
+              ${p.services.map(s => `<li>${s}</li>`).join("")}
+            </ul>
+          </div>
+        </div>
+      </section>
+
+<!-- Problem/Challenge & Goal -->
+      ${p.challengeGoal ? `
+        <section class="cs-section">
+          <div class="detail-two-col" style="margin-bottom:0;">
+            <div class="challenge-box">
+              <h3>${p.challengeGoal.leftBadge || "The Challenge"}</h3>
+              ${p.challengeGoal.leftHeading ? `<h4 style="margin-bottom:8px; font-size:1.05rem;">${p.challengeGoal.leftHeading}</h4>` : ""}
+              <p>${p.challengeGoal.challenge}</p>
+            </div>
+            <div class="goal-box">
+              <h3>${p.challengeGoal.rightBadge || "The Goal"}</h3>
+              ${p.challengeGoal.rightHeading ? `<h4 style="margin-bottom:8px; font-size:1.05rem;">${p.challengeGoal.rightHeading}</h4>` : ""}
+              ${
+                p.challengeGoal.goals
+                  ? `<ul>${p.challengeGoal.goals.map(g => `<li>${g}</li>`).join("")}</ul>`
+                  : `<p style="font-size:0.95rem; opacity:0.95;">${p.challengeGoal.goalText}</p>`
+              }
+            </div>
+          </div>
+        </section>
+      ` : ""}
+
+      <!-- Design Process / Flow -->
+      <section class="cs-section">
+        <h3 class="cs-heading">${p.designFlow.title || "Design & Development Flow"}</h3>
+        <p class="cs-lead">${p.designFlow.desc}</p>
+        ${
+          p.designFlow.steps
+            ? `<div class="flow-steps">
+                ${p.designFlow.steps.map((st, idx) => `<span><b>${idx + 1}</b> ${st}</span>`).join("<i>→</i>")}
+              </div>`
+            : ""
+        }
+        ${
+          p.designFlow.diagramImg
+            ? `<img src="${p.designFlow.diagramImg}" alt="Project Workflow" class="cs-slot-img" />`
+            : p.designFlow.diagramLabel
+              ? `<div class="mockup-clean cs-slot-box" style="height: 220px;">${p.designFlow.diagramLabel}</div>`
+              : ""
+        }
+      </section>
+
+      <!-- Grouped Stages -->
+      ${p.phases.map(phase => `
+        <section class="cs-section phase-group">
+          <div class="phase-header${phase.subtitle ? " has-subtitle" : ""}">
+            <span class="badge-accent">${phase.step}</span>
+            <h2>${phase.title}</h2>
+            ${phase.subtitle ? `<p class="phase-sub" style="${p.challengeGoal ? "color: var(--accent-alt);" : ""}">${phase.subtitle}</p>` : ""}
+          </div>
+          <div class="phase-body">
+            ${phase.blocks.map(renderBlock).join("")}
+          </div>
+        </section>
+      `).join("")}
+
+      <!-- Bottom Prototype CTA Section -->
+      ${p.prototypeCta ? `
+        <section class="cs-section proto-cta">
+          <span class="badge-accent">INTERACTIVE PROTOTYPE</span>
+          <h2>${p.prototypeCta.heading}</h2>
+          <p class="cs-lead">${p.prototypeCta.desc}</p>
+          ${p.prototypeCta.prototypes
+            ? `<div class="prototype-links">
+                ${p.prototypeCta.prototypes.map(prototype => `
+                  <a href="${prototype.url.replace(/&/g, "&amp;").replace(/"/g, "&quot;")}" target="_blank" rel="noopener noreferrer" class="btn btn-primary proto-btn">
+                    ${prototype.label} ↗
+                  </a>
+                `).join("")}
+              </div>`
+            : `${p.prototypeCta.img || p.prototypeCta.placeholder
+              ? `<div class="proto-media">
+                  ${
+                    p.prototypeCta.img
+                      ? `<img src="${p.prototypeCta.img}" alt="${p.prototypeCta.heading}" class="cs-slot-img" />`
+                      : `<div class="mockup-clean cs-slot-box">${p.prototypeCta.placeholder}</div>`
+                  }
+                </div>`
+              : ""}
+              <a href="${p.prototypeCta.figmaUrl.replace(/&/g, "&amp;").replace(/"/g, "&quot;")}" target="_blank" rel="noopener noreferrer" class="btn btn-primary proto-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M8 2h8a4 4 0 0 1 0 8H8V2z"/><path d="M8 10h4a4 4 0 0 1 0 8H8v-8z"/><circle cx="16" cy="14" r="4"/><path d="M8 18h4v2a2 2 0 1 1-4 0v-2z"/></svg>
+                ${p.prototypeCta.buttonLabel || "Open Prototype in Figma ↗"}
+              </a>`
+          }
+        </section>
+      ` : ""}
+    `;
+  </script>
+</body>
+</html>
