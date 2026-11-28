@@ -17,7 +17,7 @@ export const lokality = {
   liveUrl: "https://lokality.id",
 
   goal:
-    "Make Lokality’s gluten free noodle products easier to understand, reinforce the brand identity, and give retail customers and B2B partners clear paths to take action.",
+    "Improve the website’s product presentation and information structure to make Lokality’s gluten-free noodle products easier to understand, establish a more consistent brand identity across the website, and provide clearer navigation and calls to action for retail customers and B2B partners.",
   howIDidIt:
     "I applied Design Thinking and SDLC Prototyping, moving from user research and requirements analysis to information architecture, wireframes, and iterative high fidelity prototypes. I then implemented the responsive website in WordPress. The evaluation after launch is summarized in the results section below.",
 
