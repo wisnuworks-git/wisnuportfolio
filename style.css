@@ -162,6 +162,7 @@ body {
 }
 .about h2, .section-head h2 { font-size: 2rem; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 12px; }
 .about-desc { color: var(--muted); max-width: 760px; }
+.about-desc + .about-desc { margin-top: 12px; }
 .divider { border: none; border-top: 1px solid var(--border); margin: 32px 0; }
 
 .resume-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px; }
