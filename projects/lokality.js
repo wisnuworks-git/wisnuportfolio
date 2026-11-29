@@ -228,11 +228,140 @@ export const lokality = {
       step: "STAGE 04 & 05",
       title: "Evaluation & Refinement",
       subtitle: "Design Thinking: Test · Iterative Feedback Loop",
+      compactImages: true,
       blocks: [
         {
           type: "textBlock",
           heading: "Iterative Testing & Refinement",
           desc: "Feedback from users and stakeholders informed refinements to visual hierarchy, product education, and WhatsApp and marketplace calls to action before development."
+        },
+        {
+          type: "research",
+          heading: "Iteration 1: High-Fidelity Design Refinements",
+          intro:
+            "Based on the agreed revision list from stakeholder feedback, a series of visual and structural refinements were implemented on the high-fidelity prototype and validated through follow-up interviews before development:",
+          findings: [
+            {
+              title: "1. Global Interface Elements",
+              desc: "Converted the documentation photo collage into a slider/carousel layout and updated footer social links by replacing X with TikTok and adding LinkedIn."
+            },
+            {
+              title: "2. Partnership",
+              desc: "Added a dedicated partnership benefits section on the HoReCa (Hotel, Restaurant, and Catering) page and updated the product showcase with Freemie culinary dish visuals."
+            },
+            {
+              title: "3. About Us",
+              desc: "Added narrative introducing Lokality and Freemie under the company umbrella with the Freemie logo at the start of the story section, and revised the target segment from pregnant women to vegan consumers."
+            }
+          ]
+        },
+        {
+          type: "imageSlot",
+          heading: "Global Refinements (Iteration 1)",
+          desc: "Visual updates applied across documentation galleries and footer social links.",
+          images: [
+            {
+              label: "1.1 Documentation Gallery Slider/Carousel",
+              desc: "Converted the static documentation photo collage into a slider/carousel layout to keep the gallery cleaner and easier to browse.",
+              img: "assets/lokality/iterations/slider.webp",
+              placeholder: "Image Placeholder: Photo Collage Converted to Slider/Carousel"
+            },
+            {
+              label: "1.2 Footer Social Media Icons (TikTok & LinkedIn)",
+              desc: "Updated the footer social links by replacing the X icon with TikTok and adding LinkedIn to reflect Lokality’s active platforms.",
+              img: "assets/lokality/iterations/footer.webp",
+              placeholder: "Image Placeholder: Updated Footer Social Media List (TikTok & LinkedIn)"
+            }
+          ]
+        },
+        {
+          type: "imageSlot",
+          heading: "Partnership Refinements (Iteration 1)",
+          desc: "Added a dedicated HoReCa partnership benefits section and updated product showcase visuals with Freemie dishes.",
+          images: [
+            {
+              label: "2.1 HoReCa Partnership Benefits Section",
+              desc: "Added a dedicated section on the HoReCa page outlining key partnership benefits for prospective business clients.",
+              img: "assets/lokality/iterations/horeca_benefits.webp",
+              placeholder: "Image Placeholder: Added HoReCa Partnership Benefits Section"
+            },
+            {
+              label: "2.2 Freemie Culinary Product Visuals",
+              desc: "Updated the product showcase section with culinary dish photos prepared using Freemie noodle products.",
+              img: "assets/lokality/iterations/culinary_visuals.webp",
+              placeholder: "Image Placeholder: Updated Product Dishes Section with Freemie Visuals"
+            }
+          ]
+        },
+        {
+          type: "imageSlot",
+          heading: "About Us Refinements (Iteration 1)",
+          desc: "Updated brand architecture narrative with the Freemie logo and refined the target consumer segment to vegan consumers.",
+          images: [
+            {
+              label: "3.1 Brand Narrative & Freemie Logo",
+              desc: "Added narrative stating that the company houses two brands—Lokality and Freemie—and placed the Freemie logo at the start of the story section.",
+              img: "assets/lokality/iterations/brand_narratives_logo.webp",
+              placeholder: "Image Placeholder: Added Lokality & Freemie Brand Explanation Section"
+            },
+            {
+              label: "3.2 Revised Target Audience (Vegan Consumers)",
+              desc: "Revised the target market segment from pregnant women to vegan consumers to better align with product positioning.",
+              img: "assets/lokality/iterations/vegan.webp",
+              placeholder: "Image Placeholder: Revised Target Market to Vegan Consumers"
+            }
+          ]
+        },
+        {
+          type: "research",
+          heading: "Iteration 2: Extreme Prototype Visual Refinements",
+          intro:
+            "Following black-box testing that confirmed all system functionalities worked properly, final visual refinements were applied to the WordPress extreme prototype before public release:",
+          findings: [
+            {
+              title: "1. Homepage",
+              desc: "Updated the Lokality logo in the brand introduction section and re-aligned the Best Seller section headline from left-aligned to center-aligned."
+            },
+            {
+              title: "2. About Us",
+              desc: "Updated the Lokality logo in the “Our Company” section on the “Our Story” sub-page to maintain visual consistency."
+            },
+            {
+              title: "3. Partnership",
+              desc: "Added a product serving video link on the HoReCa page to showcase culinary applications."
+            }
+          ]
+        },
+        {
+          type: "imageSlot",
+          heading: "Extreme Prototype Visual Refinements (Iteration 2)",
+          desc: "Final logo updates, headline alignment adjustment, and HoReCa video link prior to launch.",
+          images: [
+            {
+              label: "1.1 Homepage Brand Introduction Logo Update",
+              desc: "Updated the Lokality logo in the brand introduction section on the homepage for visual consistency.",
+              img: "assets/lokality/iterations/brand_introduction_logo.webp",
+              placeholder: "Image Placeholder: Extreme Prototype Logo Revision on Homepage"
+            },
+            {
+              label: "1.2 Centered Best Seller Headline",
+              desc: "Re-aligned the Best Seller section headline on the homepage from left-aligned to center-aligned for better visual balance.",
+              img: "assets/lokality/iterations/centered_best_seller.webp",
+              placeholder: "Image Placeholder: Re-aligned Best Seller Headline to Center"
+            },
+            {
+              label: "2.1 Our Story Sub-Page Logo Update",
+              desc: "Updated the Lokality logo in the “Our Company” section on the “Our Story” sub-page to match the latest brand assets.",
+              img: "assets/lokality/iterations/our_story_logo_update.webp",
+              placeholder: "Image Placeholder: Extreme Prototype Logo Revision on Our Story Sub-Page"
+            },
+            {
+              label: "3.1 HoReCa Product Serving Video Link",
+              desc: "Added a video link showcasing prepared product dishes on the HoReCa page to enrich culinary presentation.",
+              img: "assets/lokality/iterations/serving_video.webp",
+              placeholder: "Image Placeholder: Added Product Dishes Video Link on HoReCa Page"
+            }
+          ]
         }
       ]
     },

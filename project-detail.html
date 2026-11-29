@@ -425,7 +425,7 @@ if (block.type === "imageSlot") {
 
       <!-- Grouped Stages -->
       ${p.phases.map(phase => `
-        <section class="cs-section phase-group"${!p.prototypeCta && phase.title === "Prototype" ? ' id="prototype"' : ""}>
+        <section class="cs-section phase-group${phase.compactImages ? " phase-compact-images" : ""}"${!p.prototypeCta && phase.title === "Prototype" ? ' id="prototype"' : ""}>
           <div class="phase-header${phase.subtitle ? " has-subtitle" : ""}">
             <span class="badge-accent">${phase.step}</span>
             <h2>${phase.title}</h2>
