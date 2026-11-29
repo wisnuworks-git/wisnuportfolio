@@ -96,9 +96,9 @@ export const rumahtalas = {
         {
           type: "imageSlot",
           heading: "User Personas",
-          desc: "Representing Rani (28, Office worker · Online gift buyer) who wants quick mobile browsing and pricing clarity, and Maya (34, Visitor to Bogor · Souvenir hunter) who looks for authentic local stories and outlet locations.",
-          img: "",
-          placeholder: "Image Placeholder: User Personas (Rani & Maya)"
+          desc: "Representing Rani (28, Office worker · Online gift buyer) who wants quick mobile browsing and pricing clarity, and Rizki (34, Visitor to Bogor · Souvenir hunter) who looks for authentic local stories and outlet locations.",
+          img: "assets/rumahtalas/persona.webp",
+          placeholder: "Image Placeholder: User Personas (Rani & Rizki)"
         }
       ]
     },
@@ -135,7 +135,7 @@ export const rumahtalas = {
           type: "imageSlot",
           heading: "User Flows",
           desc: "Two primary journeys were mapped: the Customer Purchase Flow (Homepage → Browse Products → Product Detail → Click “Buy Now” → Choose Marketplace → Order Confirmed) and the Brand & Education Flow (Homepage → Brand Story → Learn About Taro → Find Nearest Outlet).",
-          img: "",
+          img: "assets/rumahtalas/user_flow.webp",
           placeholder: "Image Placeholder: Customer Purchase Flow & Brand Education Flow"
         }
       ]
@@ -161,7 +161,7 @@ export const rumahtalas = {
           type: "imageSlot",
           heading: "Low Fidelity Wireframes",
           desc: "Low fidelity wireframes established the layout, hero hierarchy, product showcase, and taro education sections across desktop and mobile screens before visual styling.",
-          img: "",
+          img: "assets/rumahtalas/wireframe.webp",
           placeholder: "Image Placeholder: Low Fidelity Wireframes (Desktop & Mobile)"
         }
       ]

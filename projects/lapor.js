@@ -56,7 +56,7 @@ export const lapor = {
   designFlow: {
     title: "Design Process",
     desc:
-      "The project followed a user centered sequence, moving from discovery across three campus user roles to problem definition, information architecture, reporting user flows, wireframes, a design system, high fidelity prototyping, Android implementation, and usability test planning.",
+      "The project followed a user centered sequence, moving from discovery across three campus user roles to problem definition, information architecture, reporting user flows, wireframes, a design system, high fidelity prototyping, Android implementation, and project outcomes.",
     steps: [
       "Research",
       "Define",
@@ -65,7 +65,7 @@ export const lapor = {
       "Design System",
       "Prototype",
       "Android Implementation",
-      "Test"
+      "Result"
     ]
   },
 
@@ -189,12 +189,27 @@ export const lapor = {
     },
     {
       step: "STAGE 08",
-      title: "Test",
+      title: "Result",
       blocks: [
         {
-          type: "textBlock",
-          heading: "Usability Validation Plan",
-          desc: "Usability testing focuses on three key scenarios across user roles: submitting a lab issue report with photo attachment in under a minute, checking ongoing maintenance lists on a lab screen before reporting, and reviewing or confirming reports inside the staff inbox."
+          type: "research",
+          heading: "Project Outcomes",
+          intro:
+            "The project brought laboratory reporting and maintenance into an Android application, connecting students, laboratory staff, and administrators through a shared system.",
+          findings: [
+            {
+              title: "Structured issue reporting",
+              desc: "Students can submit a laboratory issue with its location, description, and photo in one report."
+            },
+            {
+              title: "Clear staff follow up",
+              desc: "A dedicated inbox helps staff review reports, confirm details, and track issues through resolution."
+            },
+            {
+              title: "Shared maintenance visibility",
+              desc: "The administrator view brings laboratory conditions, equipment, and ongoing maintenance into one place."
+            }
+          ]
         }
       ]
     }

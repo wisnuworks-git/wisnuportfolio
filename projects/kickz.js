@@ -131,114 +131,17 @@ export const kickz = {
           type: "imageSlot",
           heading: "Information Architecture",
           desc: "Structured around five core mobile destinations: Home (Featured shoes, Collections, Promotions), Catalog (Search & filters, Product detail, Size & availability), Wishlist (Saved products), Cart (Review items, Checkout, Order summary), and Account (Profile, Address, Order status).",
-          img: "",
+          img: "assets/kickz/ia.webp",
+          alt: "KickZ information architecture diagram",
           placeholder: "Image Placeholder: KickZ Information Architecture"
         },
         {
-          type: "userFlowDiagram",
+          type: "imageSlot",
           heading: "User Flow",
           desc: "Three connected journeys cover account access, the main shoe purchase, and supporting wishlist and profile tasks.",
-          lanes: [
-            {
-              title: "Onboarding & Authentication",
-              badge: "AUTH FLOW",
-              sections: [
-                {
-                  type: "sequence",
-                  steps: [
-                    { label: "Splash Screen", detail: "KickZ", tone: "start" },
-                    { label: "Sign In / Create Account", detail: "Email and password or Google sign in" },
-                    { label: "Home Screen", tone: "end" }
-                  ]
-                }
-              ]
-            },
-            {
-              title: "Primary Purchase Flow",
-              badge: "PRIMARY FLOW",
-              sections: [
-                {
-                  type: "sequence",
-                  steps: [
-                    { label: "Home", detail: "Banner · Popular Brands · New Arrivals", tone: "start" },
-                    { label: "Discover Products", detail: "Pria · Wanita · Sports · Anak or Search" },
-                    { label: "Catalog List", detail: "Filter & Sort: Semua · Baru · Promo · Best Seller" },
-                    { label: "Product Detail", detail: "Select a color and size from 38 to 43", tone: "key" }
-                  ]
-                },
-                {
-                  type: "branches",
-                  decision: "Choose a purchase path",
-                  branches: [
-                    {
-                      label: "PATH A · ADD TO TAS",
-                      steps: [
-                        { label: "Add to Tas (Cart)", tone: "action" },
-                        { label: "Review Cart & Promo Code" },
-                        { label: "Checkout", detail: "Shipping Address · Payment Method · JNE / SiCepat / J&T · Cost Summary", tone: "key" }
-                      ]
-                    },
-                    {
-                      label: "PATH B · BUY NOW",
-                      steps: [
-                        { label: "Buy Now", tone: "action" },
-                        { label: "Checkout", detail: "Shipping Address · Payment Method · JNE / SiCepat / J&T · Cost Summary", tone: "key" }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  type: "sequence",
-                  connectorLabel: "Both paths continue to place the order",
-                  steps: [
-                    { label: "Place Order", detail: "Tap “Buy”", tone: "end", key: true }
-                  ]
-                }
-              ]
-            },
-            {
-              title: "Wishlist & Account",
-              badge: "SECONDARY FLOW",
-              subflows: [
-                {
-                  title: "Wishlist Flow",
-                  sections: [
-                    {
-                      type: "sequence",
-                      steps: [
-                        { label: "Product Detail / Catalog", tone: "start" },
-                        { label: "Save to Wishlist", tone: "action" },
-                        { label: "Wishlist Tab", detail: "Semua / Diskon" },
-                        { label: "Product Detail" },
-                        { label: "Add to Tas", tone: "end" }
-                      ]
-                    }
-                  ]
-                },
-                {
-                  title: "Profile Management",
-                  sections: [
-                    {
-                      type: "sequence",
-                      steps: [
-                        { label: "Profile", tone: "start" }
-                      ]
-                    },
-                    {
-                      type: "branches",
-                      decision: "Choose a profile section",
-                      branches: [
-                        { label: "ORDERS", steps: [{ label: "My Orders" }] },
-                        { label: "ADDRESSES", steps: [{ label: "My Addresses" }] },
-                        { label: "REVIEWS", steps: [{ label: "My Reviews" }] },
-                        { label: "RECENTLY VIEWED", steps: [{ label: "Terakhir Dilihat" }] }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
+          img: "assets/kickz/user_flow.webp",
+          alt: "KickZ user flow diagram",
+          placeholder: "Image Placeholder: KickZ User Flow"
         }
       ]
     },

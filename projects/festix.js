@@ -65,8 +65,8 @@ export const festix = {
   designFlow: {
     title: "Design Thinking Process",
     desc:
-      "Festix followed five core Design Thinking stages: understanding festival fans, defining the problem, exploring information architecture, user flows and wireframes, prototyping the design system and experience, then testing with users.",
-    steps: ["Empathize", "Define", "Ideate", "Prototype", "Test"]
+      "Festix followed five core Design Thinking stages: understanding festival fans, defining the problem, exploring information architecture, user flows and wireframes, prototyping the design system and experience, then consolidating project outcomes.",
+    steps: ["Empathize", "Define", "Ideate", "Prototype", "Result"]
   },
 
   phases: [
@@ -163,7 +163,20 @@ export const festix = {
         {
           type: "imageSlot",
           heading: "User Flow",
-          placeholder: "Image Placeholder: Festix User Flow"
+          desc: "The customer flow maps event discovery, ticket selection, and booking. The admin flow covers event and order management.",
+          layout: "side-by-side",
+          images: [
+            {
+              label: "Customer User Flow",
+              img: "assets/festix/user_flow_cust.png",
+              placeholder: "Image Placeholder: Customer User Flow"
+            },
+            {
+              label: "Admin User Flow",
+              img: "assets/festix/user_flow_admin.png",
+              placeholder: "Image Placeholder: Admin User Flow"
+            }
+          ]
         },
         {
           type: "imageSlot",
@@ -229,30 +242,44 @@ export const festix = {
     },
     {
       step: "STAGE 05",
-      title: "Test",
-      subtitle: "Checking whether users can find events and understand the booking journey",
+      title: "Result",
+      subtitle: "Delivering a connected experience for festival fans and administrators",
       blocks: [
         {
           type: "research",
-          heading: "Usability Testing Focus",
+          heading: "Project Outcomes",
           intro:
-            "Testing evaluates the prototype with representative music fans. Observations can identify friction and guide improvements to event discovery and ticket booking.",
+            "The project brought event discovery, ticket selection, and event management into a connected festival platform for customers and administrators.",
           findings: [
             {
-              title: "Find an event",
-              desc: "Check whether users can locate a relevant concert or festival and understand its key details."
+              title: "Event discovery for customers",
+              desc: "The customer website presents concerts and festivals with event details and ticket options, guiding visitors from discovery to booking."
             },
             {
-              title: "Review ticket options",
-              desc: "Observe how easily users compare ticket choices and find the information needed to proceed."
+              title: "Admin event and order management",
+              desc: "The dashboard gives administrators a dedicated place to manage festival events and customer orders."
             },
             {
-              title: "Explore community content",
-              desc: "Evaluate whether users can discover the content and community features connected to the events."
+              title: "A connected music experience",
+              desc: "Community features and informative content sit alongside ticket discovery, supporting a wider festival experience."
             }
           ]
         }
       ]
     }
-  ]
+  ],
+  prototypeCta: {
+    heading: "Explore the Festix Prototypes",
+    desc: "Open the customer experience or the admin dashboard prototype in Figma.",
+    prototypes: [
+      {
+        label: "Customer Website Prototype",
+        url: "https://www.figma.com/proto/OZxzPEuNTCEUHNlpJ4HCc6/-Macro-Challenge--Prototype-Grup-8B?node-id=455-6990&viewport=-634%2C150%2C0.45&t=bEvY9zifMW7ruGVk-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=455%3A6990&show-proto-sidebar=1&page-id=108%3A384"
+      },
+      {
+        label: "Admin Dashboard Prototype",
+        url: "https://www.figma.com/proto/OZxzPEuNTCEUHNlpJ4HCc6/-Macro-Challenge--Prototype-Grup-8B?node-id=2382-4374&viewport=-5149%2C-687%2C0.27&t=CCT26QAJ4yPTxOgY-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=2382%3A4374&page-id=108%3A384"
+      }
+    ]
+  }
 };
