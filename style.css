@@ -524,8 +524,22 @@ body {
 
 .cs-ps-header { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 12px; }
 .cs-ps-row { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; padding: 18px 0; border-bottom: 1px solid var(--border); }
-.cs-problem small { color: var(--accent-alt); font-weight: 700; }
-.cs-solution small { color: var(--accent-ink, var(--accent)); font-weight: 700; }
+.cs-ps-header h4:first-child, .cs-problem h5 { color: var(--accent-alt); }
+.cs-ps-header h4:last-child, .cs-solution h5 { color: var(--accent-ink, var(--accent)); }
+.cs-problem small {
+  display: inline-block;
+  padding: 4px 8px;
+  background: var(--problem-label-background, transparent);
+  color: var(--problem-label-text, var(--accent-alt));
+  font-weight: 700;
+}
+.cs-solution small {
+  display: inline-block;
+  padding: 4px 8px;
+  background: var(--solution-label-background, transparent);
+  color: var(--solution-label-text, var(--accent-ink, var(--accent)));
+  font-weight: 700;
+}
 .cs-ps-row h5 { margin: 4px 0 6px; font-size: 1rem; font-weight: 700; }
 .cs-ps-row p, .cs-clean-item p { color: var(--muted); font-size: 0.9rem; line-height: 1.6; }
 

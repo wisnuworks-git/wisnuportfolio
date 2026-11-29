@@ -44,6 +44,14 @@
     document.documentElement.style.setProperty("--accent-alt", p.secondaryColor || "#E65100");
     document.documentElement.style.setProperty("--accent-text", p.accentTextColor || "#FFFFFF");
     document.documentElement.style.setProperty("--accent-ink", p.accentInkColor || p.accentColor || "#689F38");
+    if (p.problemLabelBackground && p.problemLabelText) {
+      document.documentElement.style.setProperty("--problem-label-background", p.problemLabelBackground);
+      document.documentElement.style.setProperty("--problem-label-text", p.problemLabelText);
+    }
+    if (p.solutionLabelBackground && p.solutionLabelText) {
+      document.documentElement.style.setProperty("--solution-label-background", p.solutionLabelBackground);
+      document.documentElement.style.setProperty("--solution-label-text", p.solutionLabelText);
+    }
     document.title = `${p.title} | Wisnu Adi Pratama`;
 
     function renderFlowSteps(steps) {

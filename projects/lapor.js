@@ -105,13 +105,17 @@ export const lapor = {
           type: "problemDef",
           layout: "split",
           heading: "Problem Statement & HMW",
+          intro:
+            "This step translates the needs of students, lab staff, and administrators into a shared design challenge. The problem statement connects reporting, equipment visibility, and repair follow up, while the HMW questions explore how each role can take action through one clear workflow.",
           statement:
             "Students, lab staff, and administrators need one clear way to report computer lab issues, check equipment condition, and follow each report through to resolution without depending on scattered, manual channels.",
           hmw: [
             "How might we let students submit a complete lab issue report in just a few taps?",
             "How might we give lab staff an organized inbox with clear confirm and resolve actions?",
             "How might we keep lab equipment conditions and maintenance lists transparent for everyone?"
-          ]
+          ],
+          conclusion:
+            "The framing sets three priorities for the app: make issue reports simple to submit, give staff clear tools to review and resolve reports, and help administrators monitor equipment and maintenance across the laboratories."
         }
       ]
     },

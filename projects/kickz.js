@@ -58,7 +58,7 @@ export const kickz = {
   designFlow: {
     title: "Design Process",
     desc:
-      "The project focused on understanding shoe shoppers’ needs and translating them into an intuitive mobile journey. Work included discovery research, problem definition, information architecture, purchase user flows, a UI system, wireframing, prototyping, and validation planning.",
+      "The project focused on understanding shoe shoppers’ needs and translating them into an intuitive mobile journey. Work included discovery research, problem definition, information architecture, purchase user flows, a UI system, wireframing, prototyping, and consolidating the final design outcomes.",
     steps: [
       "Research",
       "Define",
@@ -66,7 +66,7 @@ export const kickz = {
       "UI System",
       "Wireframe",
       "Prototype",
-      "Test"
+      "Result"
     ]
   },
 
@@ -113,13 +113,17 @@ export const kickz = {
           type: "problemDef",
           layout: "split",
           heading: "Problem Statement & HMW",
+          intro:
+            "This step brings the main shopping concerns into a clear design challenge. The problem statement connects product discovery, fit, availability, and total cost, while the HMW questions open possible ways to make the mobile purchase journey easier to follow.",
           statement:
             "Online shoe shoppers need a clear way to narrow down products, check fit and availability, and understand the full cost before purchasing, so they can choose with confidence.",
           hmw: [
             "How might we help shoppers find shoes that match their style, size, and budget?",
             "How might we reduce uncertainty about fit and product availability?",
             "How might we make checkout clear and predictable from cart to confirmation?"
-          ]
+          ],
+          conclusion:
+            "Together, these questions establish three priorities: help shoppers find shoes that match their needs, make size and stock information easier to trust, and show each cost clearly before order confirmation."
         }
       ]
     },
@@ -194,12 +198,27 @@ export const kickz = {
     },
     {
       step: "STAGE 07",
-      title: "Test",
+      title: "Result",
       blocks: [
         {
-          type: "textBlock",
-          heading: "Usability Validation Focus",
-          desc: "To verify the prototype before engineering handoff, usability testing focuses on three core tasks: filtering footwear by size and budget, identifying unavailable sizes, and reviewing final shipping totals before payment."
+          type: "research",
+          heading: "Project Outcomes",
+          intro:
+            "The project translated common online shoe shopping challenges into a structured mobile experience, connecting product discovery, size selection, and checkout in one clear journey.",
+          findings: [
+            {
+              title: "More focused product discovery",
+              desc: "The catalog structure and filters help shoppers narrow down footwear by style, size, and budget."
+            },
+            {
+              title: "Clearer size and availability details",
+              desc: "Product screens make size options and stock status easier to review before adding an item to the cart."
+            },
+            {
+              title: "A more transparent checkout",
+              desc: "The cart and checkout flow keep order details and total costs visible as shoppers move toward purchase."
+            }
+          ]
         }
       ]
     }

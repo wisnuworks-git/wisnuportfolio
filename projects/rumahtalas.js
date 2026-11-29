@@ -110,13 +110,17 @@ export const rumahtalas = {
           type: "problemDef",
           layout: "split",
           heading: "Problem Statement & HMW",
+          intro:
+            "This step translates customer research into a focused design challenge. The problem statement connects the need to understand taro products, the brand, and purchasing information, while the HMW questions invite ideas for making those details easier to explore.",
           statement:
             "Customers of Rumah Talas Bogor need a clear and engaging way to explore products made with taro, understand the brand, and learn about taro in one place, so they feel confident placing an order.",
           hmw: [
             "How might we present products made with taro clearly so customers can choose and order with confidence?",
             "How might we communicate Rumah Talas Bogor’s brand identity throughout the website experience?",
             "How might we educate customers about taro in a way that encourages them to explore and buy?"
-          ]
+          ],
+          conclusion:
+            "The questions set three design priorities: present taro products clearly, make the Rumah Talas Bogor story easier to recognize, and explain taro in a way that supports confident purchase decisions."
         }
       ]
     },

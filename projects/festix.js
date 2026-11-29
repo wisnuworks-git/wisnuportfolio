@@ -8,6 +8,10 @@ export const festix = {
   secondaryColor: "#1A1A1A",
   accentTextColor: "#212121",
   accentInkColor: "#212121",
+  problemLabelBackground: "#FFD21A",
+  problemLabelText: "#1A1A1A",
+  solutionLabelBackground: "#1A1A1A",
+  solutionLabelText: "#FFFFFF",
 
   summary:
     "A concert and music festival ticketing website that brings event discovery, ticket booking, informative content, and music communities together in one platform.",
@@ -26,7 +30,7 @@ export const festix = {
   goal:
     "The objective was to design Festix, a ticketing and music event discovery website for events across Indonesia, alongside an admin dashboard for managing events and orders. The platform helps music enthusiasts find comprehensive event information, purchase tickets securely, and connect through their preferred music communities.",
   howIDidIt:
-    "As part of the team, I contributed to UI/UX design and web development. I followed five Design Thinking stages: Empathize, Define, Ideate, Prototype, and Test. My work included user research, competitor analysis, flowcharts, user flows, wireframing, design system work, and high fidelity prototyping. I also contributed to frontend development with HTML, CSS, and JavaScript, and backend development with Node.js and MySQL.",
+    "As part of the team, I contributed to UI/UX design and web development. I followed five Design Thinking stages: Empathize, Define, Ideate, Prototype, and Result. My work included user research, competitor analysis, flowcharts, user flows, wireframing, design system work, and high fidelity prototyping. I also contributed to frontend development with HTML, CSS, and JavaScript, and backend development with Node.js and MySQL.",
 
   aboutProject:
     "Festix is a festival ticketing website concept for discovering concerts and music festivals across Indonesia. It brings event details, venue and ticket options, informative content, and community features together in one experience.",
@@ -106,21 +110,18 @@ export const festix = {
           type: "problemDef",
           layout: "split",
           heading: "Problem Statement & HMW",
+          intro:
+            "This step turns the festival discovery and booking needs into a focused design challenge. The problem statement brings together event discovery, ticket clarity, and community connection, while the HMW questions open design directions for customers exploring events across Indonesia.",
           statement:
             "Music fans need one reliable place to discover festivals, understand event and ticket details, and connect with their music communities, so they can choose and book events with confidence.",
           hmw: [
             "How might we help fans discover events that fit their interests and location?",
             "How might we make event details and ticket options easy to understand before booking?",
             "How might we connect event discovery with useful content and music communities?"
-          ]
-        }
-      ]
-    },
-    {
-      step: "STAGE 03",
-      title: "Ideate",
-      subtitle: "Shaping the information architecture, user flows, and wireframes",
-      blocks: [
+          ],
+          conclusion:
+            "These questions set three priorities: help fans find relevant events, make event and ticket details easy to understand before booking, and connect discovery with useful music content and community features."
+        },
         {
           type: "problemsSolutions",
           items: [
@@ -152,7 +153,14 @@ export const festix = {
                 "Include music content and community spaces alongside ticket discovery."
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      step: "STAGE 03",
+      title: "Ideate",
+      subtitle: "Shaping the information architecture, user flows, and wireframes",
+      blocks: [
         {
           type: "imageSlot",
           heading: "Information Architecture",

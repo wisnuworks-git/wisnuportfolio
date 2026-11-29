@@ -81,13 +81,17 @@ export const lokality = {
         {
           type: "problemDef",
           heading: "Problem Definition",
+          intro:
+            "This step turns the research findings from retail buyers and B2B partners into a clear design challenge. The problem statement brings their shared need for understandable product information and credible brand details together, while the HMW questions explore ways to improve discovery, trust, and contact paths.",
           statement:
             "Retail buyers and B2B partners need a clear, credible way to understand Lokality’s products made without gluten and take the next step. The current website relies on dense text, lacks brand identity and proof of trust, and makes it unclear where to buy or how to get in touch.",
           hmw: [
             "How might we make product information easier and more engaging to understand?",
             "How might we build brand credibility through consistent visuals and documentation?",
             "How might we create clear paths for customers to buy and for partners to get in touch?"
-          ]
+          ],
+          conclusion:
+            "These questions set three priorities for the redesign: make product information easier to understand, strengthen trust in the brand, and make purchase and partnership paths easier to find."
         },
         {
           type: "imageSlot",
