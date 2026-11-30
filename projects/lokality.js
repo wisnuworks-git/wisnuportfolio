@@ -9,7 +9,7 @@ export const lokality = {
   secondaryColor: "#E65100",
 
   summary:
-    "A website redesign and WordPress redevelopment for Lokality, a brand specializing in gluten free foods. It makes product information easier to understand and gives retail customers and B2B partners clear next steps.",
+    "A website redesign and redevelopment for Lokality, a brand specializing in gluten-free foods. It aims to make product information easier to understand and give retail customers and B2B partners clear next steps.",
   tags: ["UI/UX Design", "Web Development", "SEO Optimization"],
   image: "assets/lokality/lokality.webp",
   previewLabel: "Lokality Website Redesign Cover",

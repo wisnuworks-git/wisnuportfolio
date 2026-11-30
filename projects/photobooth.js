@@ -9,7 +9,7 @@ export const photobooth = {
   secondaryColor: "#0844B7",
 
   summary:
-    "A photobooth website concept with a customer booking experience and an admin dashboard for managing studio operations across desktop and mobile.",
+    "A photobooth studio website design featuring a customer booking experience and an admin dashboard for managing studio operations across desktop and mobile.",
   tags: ["UI/UX Design", "Website Design", "Design System", "Dashboard Design"],
   image: "assets/photobooth/photobooth.webp",
   previewLabel: "Photobooth Studio Website & Dashboard Preview",

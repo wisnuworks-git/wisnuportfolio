@@ -9,7 +9,7 @@ export const rumahtalas = {
   secondaryColor: "#4B6959",
 
   summary:
-    "A responsive online store for Rumah Talas Bogor, a local souvenir brand known for its taro brownies. The project improves online shopping while strengthening the brand identity and product education across desktop and mobile.",
+    "A responsive e-commerce website design for Rumah Talas Bogor, a local souvenir brand known for its taro brownies. The project aims to improve the online shopping experience while strengthening brand identity and product education across desktop and mobile.",
   tags: ["UI/UX Design", "Website Design", "Wireframing", "Design System", "Prototyping"],
   image: "assets/rumahtalas/rumahtalas.webp", // Isi path gambar cover utama nanti, misal: "assets/rumahtalas/cover.webp"
   previewLabel: "Rumah Talas Bogor Online Store Website Preview",

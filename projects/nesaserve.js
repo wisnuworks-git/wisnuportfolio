@@ -17,7 +17,7 @@ export const nesaserve = {
     "Design System",
     "Prototyping"
   ],
-  image: "assets/nesaserve/nesaserve.png",
+  image: "assets/nesaserve/nesaserve.webp",
   previewLabel: "NesaServe Student Mobility & Services App Cover",
   link: "project-detail.html?id=nesaserve",
 
@@ -95,11 +95,11 @@ export const nesaserve = {
         },
         {
           type: "imageSlot",
-          heading: "Proto-Personas (Working Hypotheses)",
+          heading: "User Persona",
           desc:
-            "Two working profiles derived from the project brief to validate and refine through research: The Commuting Student (wants to get between campus, boarding house, and nearby places quickly and affordably without juggling several apps with unclear delivery times or costs) and The Busy Multitasker (needs to order food, errands, and printing between classes without switching apps, requiring clear pickup points, waiting times, and live status).",
-          img: "",
-          placeholder: "Image Placeholder: Proto-Personas (The Commuting Student & The Busy Multitasker)"
+            "Represents NesaServe’s primary target user: an undergraduate student living in a boarding house near campus who commutes between campus buildings and nearby areas while juggling classes, meals, daily errands, and printing tasks—needing one unified platform with clear pickup points, estimated times, and transparent pricing.",
+          img: "assets/nesaserve/persona.webp",
+          placeholder: "Image Placeholder: NesaServe User Persona"
         }
       ]
     },
@@ -160,7 +160,7 @@ export const nesaserve = {
           heading: "Information Architecture",
           desc:
             "Proposed app structure organizing services, search, active orders, and account information into four core areas: Home (Service shortcuts, NesaServe News, Food picks), Search (Search merchants & places, Recommendations, Merchant detail), Orders (Active order, Order status & map, Order history), and Account (Profile, Saved locations, Login & settings).",
-          img: "assets/nesaserve/ia.png",
+          img: "assets/nesaserve/ia.webp",
           placeholder: "Image Placeholder: NesaServe Information Architecture"
         },
         {
@@ -168,7 +168,7 @@ export const nesaserve = {
           heading: "User Flow",
           desc:
             "Maps the primary order flow (Log in → Choose service → Set location or merchant → Confirm order → Track order → Complete) along with fallback handling for unfound locations or unavailable drivers/merchants, plus a supporting journey from Search to Merchant detail and Orders.",
-          img: "assets/nesaserve/user_flow.png",
+          img: "assets/nesaserve/userflow.webp",
           placeholder: "Image Placeholder: NesaServe Primary & Supporting User Flows"
         },
         {
@@ -176,7 +176,7 @@ export const nesaserve = {
           heading: "Low-Fidelity Wireframes",
           desc:
             "Four connected mobile layouts reconstructed from the final prototype flow—Home, Food List, Order Status, and Orders—emphasizing hierarchy, single-tap service discovery, upfront merchant/route/price clarity, and live order tracking before visual polish.",
-          img: "assets/nesaserve/wireframe.png",
+          img: "assets/nesaserve/wireframe.webp",
           alt: "NesaServe low-fidelity mobile wireframes",
           placeholder: "Image Placeholder: Low-Fidelity Wireframes (Home, Food List, Order Status & Orders)"
         }
@@ -212,16 +212,17 @@ export const nesaserve = {
           heading: "High-Fidelity Mobile UI",
           desc:
             "The high-fidelity prototype was built in Figma as an interactive prototype bringing login, service shortcuts, food discovery, and live order tracking together in NesaServe’s blue-and-white interface (interface presented in Indonesian).",
-          img: "assets/nesaserve/hifi.png",
+          img: "assets/nesaserve/hifi.webp",
           alt: "NesaServe high-fidelity mobile UI screens",
           placeholder: "Image Placeholder: NesaServe High-Fidelity Mobile Screens"
         },
         {
           type: "appMockup",
+          appName: "NesaServe",
           heading: "App Preview in Mockup",
           desc:
             "A mobile mockup showcase highlighting NesaServe’s login, home service shortcuts, food discovery, and live order tracking screens.",
-          img: "assets/nesaserve/mockup.png",
+          img: "assets/nesaserve/mockup.webp",
           alt: "NesaServe student mobility and services app presented in mobile mockups",
           placeholder: "Image Placeholder: NesaServe App Preview Mockup"
         }
@@ -259,7 +260,7 @@ export const nesaserve = {
   prototypeCta: {
     heading: "Explore the Mobile Prototype",
     desc: "Interact with NesaServe’s service shortcuts, food discovery, and live order tracking flow directly in Figma.",
-    figmaUrl: "#", // Ganti dengan link prototype Figma NesaServe
+    figmaUrl: "https://www.figma.com/proto/vIhGFv45vCYBrLFQYBYEDl/-Remake--NesaServe-Prototype--Copy-?node-id=2734-1479&viewport=-960%2C12135%2C1.16&t=YyrK8r95Wzr6hqM2-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=2734%3A1479&page-id=760%3A842", // Ganti dengan link prototype Figma NesaServe
     buttonLabel: "Open Prototype in Figma"
   }
 };
