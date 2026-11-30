@@ -357,7 +357,7 @@ if (block.type === "imageSlot") {
       </section>
 
       <!-- About The Project + Details & Services -->
-      <section class="cs-section">
+      <section class="cs-section cs-design-flow">
         <h3 class="cs-heading">About The Project</h3>
         <p class="cs-lead">${p.aboutProject}</p>
 
@@ -424,8 +424,8 @@ if (block.type === "imageSlot") {
       </section>
 
       <!-- Grouped Stages -->
-      ${p.phases.map(phase => `
-        <section class="cs-section phase-group${phase.compactImages ? " phase-compact-images" : ""}"${!p.prototypeCta && phase.title === "Prototype" ? ' id="prototype"' : ""}>
+      ${p.phases.map((phase, index) => `
+        <section class="cs-section phase-group${index === 0 ? " phase-group-first" : ""}${phase.compactImages ? " phase-compact-images" : ""}"${!p.prototypeCta && phase.title === "Prototype" ? ' id="prototype"' : ""}>
           <div class="phase-header${phase.subtitle ? " has-subtitle" : ""}">
             <span class="badge-accent">${phase.step}</span>
             <h2>${phase.title}</h2>

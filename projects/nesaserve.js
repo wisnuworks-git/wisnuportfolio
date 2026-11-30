@@ -71,7 +71,6 @@ export const nesaserve = {
     {
       step: "STAGE 01",
       title: "Empathize",
-      subtitle: "Understanding how students move around campus, order food, and handle daily errands",
       blocks: [
         {
           type: "research",
@@ -106,7 +105,6 @@ export const nesaserve = {
     {
       step: "STAGE 02",
       title: "Define",
-      subtitle: "Turning campus mobility and daily errand needs into a clear problem statement",
       blocks: [
         {
           type: "problemDef",
@@ -129,7 +127,6 @@ export const nesaserve = {
     {
       step: "STAGE 03",
       title: "Ideate",
-      subtitle: "Brainstorming student services and shaping the architecture, user flows, and wireframes",
       blocks: [
         {
           type: "research",
@@ -185,7 +182,6 @@ export const nesaserve = {
     {
       step: "STAGE 04",
       title: "Prototype",
-      subtitle: "Building the design system and interactive high-fidelity mobile experience",
       blocks: [
         {
           type: "research",
@@ -231,7 +227,6 @@ export const nesaserve = {
     {
       step: "STAGE 05",
       title: "Result",
-      subtitle: "Delivering an all-in-one campus mobility and daily service prototype",
       blocks: [
         {
           type: "research",

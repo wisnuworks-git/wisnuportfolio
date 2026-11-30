@@ -77,7 +77,6 @@ export const festix = {
     {
       step: "STAGE 01",
       title: "Empathize",
-      subtitle: "Understanding how music fans discover events and decide what to attend",
       blocks: [
         {
           type: "research",
@@ -104,7 +103,6 @@ export const festix = {
     {
       step: "STAGE 02",
       title: "Define",
-      subtitle: "Turning user needs into a clear problem statement and design opportunities",
       blocks: [
         {
           type: "problemDef",
@@ -159,7 +157,6 @@ export const festix = {
     {
       step: "STAGE 03",
       title: "Ideate",
-      subtitle: "Shaping the information architecture, user flows, and wireframes",
       blocks: [
         {
           type: "imageSlot",
@@ -199,7 +196,6 @@ export const festix = {
     {
       step: "STAGE 04",
       title: "Prototype",
-      subtitle: "Bringing event discovery and ticket booking into a connected experience",
       blocks: [
         {
           type: "research",
@@ -251,7 +247,6 @@ export const festix = {
     {
       step: "STAGE 05",
       title: "Result",
-      subtitle: "Delivering a connected experience for festival fans and administrators",
       blocks: [
         {
           type: "research",

@@ -511,6 +511,8 @@ body {
 .block-accent-primary p { font-size: 0.94rem; opacity: 0.95; }
 
 .cs-section { padding: 40px 0; border-top: 1px solid var(--border); }
+.cs-design-flow { padding-bottom: 20px; }
+.phase-group-first { padding-top: 20px; }
 .cs-heading { font-size: 1.45rem; font-weight: 800; letter-spacing: -0.02em; color: var(--text); margin-bottom: 10px; }
 .cs-subhead { font-size: 1.1rem; font-weight: 700; color: var(--text); }
 .cs-lead { color: var(--muted); font-size: 0.96rem; line-height: 1.7; margin: 8px 0 18px; }
