@@ -33,7 +33,7 @@ export const festix = {
     "As part of the team, I contributed to UI/UX design and web development. I followed five Design Thinking stages: Empathize, Define, Ideate, Prototype, and Result. My work included user research, competitor analysis, flowcharts, user flows, wireframing, design system work, and high fidelity prototyping. I also contributed to frontend development with HTML, CSS, and JavaScript, and backend development with Node.js and MySQL.",
 
   aboutProject:
-    "Festix is a festival ticketing website concept for discovering concerts and music festivals across Indonesia. It brings event details, venue and ticket options, informative content, and community features together in one experience.",
+    "Festix is a concert and music festival ticketing website designed to combine event discovery, ticket options, informative articles, and community features across Indonesia. It was created as a team project in the MSIB Batch 7 Celerates Acceleration Program – Web Development & UI/UX Design by a six-member team of one PM, two designers, and three developers. My main role was UI/UX Designer, and once the designs were finalized, I also contributed to frontend development to help the engineering team keep visual and functional context aligned.",
 
   details: {
     category: "UI/UX Design, Website Design, Web Development",

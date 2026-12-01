@@ -21,7 +21,7 @@ export const photobooth = {
     "I contributed as a UX researcher and UI designer on a team that created more than 25 responsive pages. We moved from business and user needs through sitemap planning, wireframing, and design system creation to high fidelity prototypes for the customer and admin experiences.",
 
   aboutProject:
-    "This team project explores two connected interfaces: a booking experience for photobooth customers and an admin dashboard for studio operations. Both were designed for desktop and mobile.",
+    "Created as part of a two-person UI/UX design team during an internship at Kreavoks, a digital agency. This photobooth studio website features a vibrant and interactive interface. It includes a dedicated booking flow for customers with an intuitive dashboard for administrators to manage bookings and studio operations across desktop and mobile devices.",
 
   details: {
     category: "UI/UX Design, Web Design, Admin Interface Design",

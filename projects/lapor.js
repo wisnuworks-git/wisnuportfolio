@@ -21,7 +21,7 @@ export const lapor = {
     "In a collaborative team project for the Mobile Application Programming course (2024), I contributed as a UI/UX Designer and assisted with frontend implementation. I translated user needs across students, lab staff, and administrators into flowcharts, wireframes, a design system, and an interactive prototype before Android development.",
 
   aboutProject:
-    "LAPOR (Laboratory Monitoring & Records Operations) connects students, lab staff, and administrators through a shared reporting workflow. It replaces scattered manual reports with structured issue tracking, visible equipment status, and clear resolution actions.",
+    "LAPOR (Lab Pemantauan & Operasi Rekam) is a mobile application built for a Mobile Application Programming course to connect students, lab staff, and administrators through a shared reporting workflow. It replaces scattered manual reports with structured issue tracking, visible equipment status, and clear resolution actions. Working in a three-person team, I served as the UI/UX Designer while also supporting the two developers with frontend implementation and database setup.",
 
   details: {
     category: "UI/UX Design, Mobile App Design (Android)",

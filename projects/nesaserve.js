@@ -27,7 +27,7 @@ export const nesaserve = {
     "In this team project, I contributed primarily to the UI Design process using the Design Thinking method. My work included wireframing, design system development, and high-fidelity prototyping using Figma, while also supporting the UX process through idea and feature brainstorming and user research. The project resulted in an interactive prototype.",
 
   aboutProject:
-    "NesaServe is a mobile service app prototype designed for university students, combining ride-hailing, food delivery, daily errands, and print delivery into one convenient platform. The project focuses on creating an intuitive and accessible campus related service.",
+    "Developed by a five-person team for a Design Thinking and Innovation course, NesaServe is a mobile service app prototype tailored for university students. It brings ride-hailing, food delivery, daily errands, and print delivery into one convenient and accessible campus platform. In this project, we worked together end-to-end from early UX research through to the final UI design..",
 
   details: {
     category: "UI/UX Design, Mobile App Prototype",

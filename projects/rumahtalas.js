@@ -21,7 +21,7 @@ export const rumahtalas = {
     "As part of a design team, I worked from user research and problem definition through information architecture, user flows, wireframing, design system creation, and interactive high fidelity prototyping. The result was a structured interface ready for development.",
 
   aboutProject:
-    "Rumah Talas Bogor is a souvenir food business based in Bogor, offering taro specialties with taro brownies as its signature product. The website strengthens brand recognition, educates visitors about taro, and provides an accessible way to explore and order local souvenirs.",
+    "This e-commerce website project was created by a two-person UI/UX design team during an internship at Kreavoks, a digital agency. Designed for Rumah Talas Bogor, a local souvenir brand known for its taro brownies, it aims to strengthen brand identity, educate visitors on the product range, and provide an accessible platform to explore and purchase souvenirs.",
 
   details: {
     category: "UI/UX Design, Web Design, Responsive Design",
