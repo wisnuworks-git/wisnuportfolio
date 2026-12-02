@@ -390,7 +390,7 @@ if (block.type === "imageSlot") {
               ${p.challengeGoal.leftHeading ? `<h4 style="margin-bottom:8px; font-size:1.05rem;">${p.challengeGoal.leftHeading}</h4>` : ""}
               <p>${p.challengeGoal.challenge}</p>
             </div>
-            <div class="goal-box">
+            <div class="goal-box" style="${p.challengeGoal.rightBackground && p.challengeGoal.rightTextColor ? `background:${p.challengeGoal.rightBackground};color:${p.challengeGoal.rightTextColor};` : ""}">
               <h3>${p.challengeGoal.rightBadge || "Tujuan"}</h3>
               ${p.challengeGoal.rightHeading ? `<h4 style="margin-bottom:8px; font-size:1.05rem;">${p.challengeGoal.rightHeading}</h4>` : ""}
               ${

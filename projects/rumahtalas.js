@@ -41,16 +41,18 @@ export const rumahtalas = {
     "Prototype"
   ],
 
-  // Section masalah & tujuan (2 kolom warna Dark Green & Moss)
+  // Section masalah & solusi (2 kolom warna Dark Green & Cream)
   challengeGoal: {
     leftBadge: "Masalah",
     leftHeading: "Menyatukan Produk, Identitas Brand, dan Informasi Talas dalam Satu Pengalaman",
     challenge:
       "Rumah Talas Bogor menawarkan beragam olahan talas, termasuk brownies dan bolu. Tantangannya adalah menampilkan produk dengan jelas, mengomunikasikan identitas brand, serta memberikan informasi tentang talas kepada pengunjung sekaligus mendorong pembelian.",
-    rightBadge: "Tujuan",
+    rightBadge: "Solusi",
+    rightBackground: "#F0EBC3",
+    rightTextColor: "#1E442F",
     rightHeading: "Menciptakan Website yang Menampilkan Produk, Identitas Brand, dan Informasi Talas",
     goalText:
-      "Tujuannya adalah membuat website yang menampilkan produk dengan jelas, memperkuat identitas brand, serta memberikan informasi kepada pelanggan tentang produk berbahan talas melalui pengalaman eksplorasi dan pemesanan yang menarik."
+      "Solusinya adalah membuat website yang menampilkan produk dengan jelas, memperkuat identitas brand, serta memberikan informasi kepada pelanggan tentang produk berbahan talas melalui pengalaman eksplorasi dan pemesanan yang menarik."
   },
 
   designFlow: {

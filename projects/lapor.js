@@ -43,6 +43,8 @@ export const lapor = {
   ],
 
   challengeGoal: {
+    leftBadge: "Masalah",
+    rightBadge: "Tujuan",
     challenge:
       "Mahasiswa, staf laboratorium, dan administrator sama-sama terlibat saat terjadi masalah di laboratorium komputer. Namun, pelaporan, pemantauan peralatan, dan tindak lanjut perbaikan belum memiliki kanal digital bersama yang sederhana.",
     goals: [
