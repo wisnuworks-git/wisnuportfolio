@@ -24,7 +24,7 @@ function renderProjects() {
           ${project.tags.map(tag => `<li>${tag}</li>`).join("")}
         </ul>
         <a href="${project.link}" class="btn btn-primary project-cta">
-          View Case Study <span aria-hidden="true">→</span>
+          Lihat Proyek <span aria-hidden="true">→</span>
         </a>
       </div>
       <div class="project-media">
@@ -41,7 +41,7 @@ function renderProjects() {
     toggleBtn.style.display = "none";
   } else {
     toggleBtn.style.display = "inline-flex";
-    toggleBtn.textContent = showAll ? "Show Less ↑" : `Show All Projects (${filtered.length}) ↓`;
+    toggleBtn.textContent = showAll ? "Tampilkan Lebih Sedikit ↑" : `Tampilkan Semua Proyek (${filtered.length}) ↓`;
   }
 }
 
