@@ -1,6 +1,6 @@
 export const kickz = {
   id: "kickz",
-  title: "KickZ: Online Shoes Store App Design",
+  title: "KickZ: Desain Aplikasi Toko Sepatu Online",
   categories: ["uiux", "mobile"],
   tint: "tint-red",
 
@@ -9,23 +9,23 @@ export const kickz = {
   secondaryColor: "#212121",
 
   summary:
-    "A mobile marketplace application designed for shoe seekers and buyers. The project streamlines the shopping journey, from catalog discovery and size filtering to a clear and convenient checkout process.",
+    "Aplikasi marketplace mobile untuk pencari dan pembeli sepatu. Proyek ini menyederhanakan proses belanja, mulai dari penelusuran katalog dan filter ukuran hingga checkout yang jelas dan praktis.",
   tags: ["UI/UX Design", "Mobile App Design", "Design System", "Prototyping"],
   image: "assets/kickz/kickz.png", // Isi path gambar cover utama nanti, misal: "assets/kickz/cover.webp"
-  previewLabel: "KickZ Mobile App UI & Mockup Preview",
+  previewLabel: "Pratinjau UI & Mockup Mobile App KickZ",
   link: "project-detail.html?id=kickz",
 
   goal:
-    "To design a mobile marketplace application tailored for shoe enthusiasts, creating an intuitive shopping experience that helps users easily browse, compare, and purchase footwear.",
+    "Merancang aplikasi marketplace mobile bagi pencinta sepatu dengan pengalaman belanja yang intuitif, sehingga pengguna dapat menelusuri, membandingkan, dan membeli sepatu dengan mudah.",
   howIDidIt:
-    "I designed the KickZ mobile app around core shopping needs. The process moved from discovery research and user flow mapping to a scalable design system, low fidelity wireframes, and interactive high fidelity prototypes in Figma.",
+    "Saya merancang mobile app KickZ berdasarkan kebutuhan utama berbelanja. Prosesnya mencakup riset eksplorasi dan pemetaan user flow, lalu dilanjutkan dengan Design System yang skalabel, wireframe low-fidelity, dan prototipe high-fidelity interaktif di Figma.",
 
   aboutProject:
-    "KickZ is a mobile footwear marketplace built to simplify product discovery, size selection, and checkout. The interface focuses on clear catalog organization, responsive filtering, and upfront cost transparency on mobile screens.",
+    "KickZ adalah marketplace mobile untuk sepatu yang dirancang untuk memudahkan pencarian produk, pemilihan ukuran, dan checkout. Antarmukanya berfokus pada katalog yang tertata, filter yang responsif, serta transparansi biaya sejak awal di layar mobile.",
 
   details: {
     category: "UI/UX Design, Mobile App Design, Design System",
-    industry: "Ecommerce & Footwear Retail",
+    industry: "E-commerce & Ritel Alas Kaki",
     duration: "1 Month",
     role: "UI/UX Designer",
     tools: "Figma, Photoshop, Illustrator"
@@ -33,7 +33,7 @@ export const kickz = {
 
   services: [
     "UX Research",
-    "Problem Definition",
+    "Definisi Masalah",
     "Information Architecture",
     "User Flow",
     "Design System",
@@ -42,181 +42,181 @@ export const kickz = {
     "Prototype"
   ],
 
-  // Section The Challenge (Problem & Solution)
+  // Section tantangan (masalah & solusi)
   challengeGoal: {
-    leftBadge: "Problem",
-    leftHeading: "Finding and Purchasing the Right Shoes Can Take Too Long",
+    leftBadge: "Masalah",
+    leftHeading: "Mencari dan Membeli Sepatu yang Tepat Bisa Memakan Waktu",
     challenge:
-      "Online shoe shopping involves browsing through numerous models and comparing specifications, making it difficult for users to quickly narrow down suitable sizes, verify availability, and complete their purchase.",
-    rightBadge: "Solution",
-    rightHeading: "Creating a More Efficient Shoe Shopping Experience",
+      "Belanja sepatu online mengharuskan pengguna menelusuri banyak model dan membandingkan spesifikasi, sehingga sulit untuk segera menemukan ukuran yang sesuai, memeriksa ketersediaan, dan menyelesaikan pembelian.",
+    rightBadge: "Solusi",
+    rightHeading: "Menciptakan Pengalaman Belanja Sepatu yang Lebih Efisien",
     goalText:
-      "KickZ organizes footwear through a structured product catalog, targeted filtering system, clear size availability, and a streamlined checkout flow so users can buy with confidence."
+      "KickZ menata produk sepatu dalam katalog yang terstruktur, menyediakan sistem filter yang terarah dan informasi ketersediaan ukuran yang jelas, serta menyederhanakan alur checkout agar pengguna dapat berbelanja dengan yakin."
   },
 
   // 7 Tahap Design Process sesuai alur proyek KickZ
   designFlow: {
-    title: "Design Process",
+    title: "Proses Desain",
     desc:
-      "The project focused on understanding shoe shoppers’ needs and translating them into an intuitive mobile journey. Work included discovery research, problem definition, information architecture, purchase user flows, a UI system, wireframing, prototyping, and consolidating the final design outcomes.",
+      "Proyek ini berfokus memahami kebutuhan pembeli sepatu dan mengembangkannya menjadi desain user interface aplikasi mobile yang intuitif. Proses desain mencakup riset eksplorasi, perumusan masalah, information architecture, user flow pembelian, sistem UI, wireframing, prototyping, dan perangkuman hasil desain akhir.",
     steps: [
-      "Research",
-      "Define",
+      "Riset",
+      "Definisi",
       "Information Architecture & User Flow",
-      "UI System",
+      "Sistem UI",
       "Wireframe",
       "Prototype",
-      "Result"
+      "Hasil"
     ]
   },
 
-  // 7 Stage Terpisah Sesuai Alur Design Process
+  // 7 tahap terpisah sesuai alur proses desain
   phases: [
     {
-      step: "STAGE 01",
-      title: "Research",
+      step: "TAHAP 01",
+      title: "Riset",
       blocks: [
         {
           type: "research",
-          heading: "Discovery Plan & Proposed Methods",
+          heading: "Rencana Eksplorasi & Metode yang Diusulkan",
           intro:
-            "To understand how shoppers discover shoes, judge sizing, and decide to buy on mobile, three discovery methods were structured to validate assumptions from the project brief:",
+            "Untuk memahami cara pembeli menemukan sepatu, menilai ukuran, dan memutuskan pembelian melalui mobile, tiga metode eksplorasi disusun untuk memvalidasi asumsi dari brief proyek:",
           findings: [
             {
-              title: "User interviews",
-              desc: "Reviewing recent shoe purchases helps identify product discovery, style comparison, sizing confidence, and checkout friction."
+              title: "Wawancara pengguna",
+              desc: "Meninjau pengalaman pembelian sepatu terakhir membantu mengidentifikasi proses pencarian produk, perbandingan gaya, keyakinan dalam memilih ukuran, dan kendala saat checkout."
             },
             {
-              title: "Competitor review",
-              desc: "Benchmark catalog structures, filter controls, size guidance, stock visibility, and clear order costs across sneaker marketplaces."
+              title: "Tinjauan kompetitor",
+              desc: "Membandingkan struktur katalog, kontrol filter, panduan ukuran, informasi stok, dan kejelasan biaya pesanan di berbagai marketplace sneaker."
             },
             {
-              title: "Task observation",
-              desc: "Observe a mobile purchase journey to spot navigation hesitation and key details buyers check before paying."
+              title: "Observasi tugas",
+              desc: "Mengamati proses pembelian melalui mobile untuk menemukan keraguan saat bernavigasi dan informasi penting yang diperiksa pembeli sebelum membayar."
             }
           ]
         },
         {
           type: "imageSlot",
-          heading: "Proto Personas",
-          desc: "Two working profiles derived from the brief: The Focused Buyer (wants a specific style within budget and preferred size without repeated browsing) and The Exploratory Shopper (compares new footwear options and needs clear product details and a transparent cart).",
+          heading: "Proto Persona",
+          desc: "Dua profil awal yang disusun berdasarkan brief: Pembeli Terarah (mencari gaya tertentu sesuai anggaran dan ukuran yang diinginkan tanpa harus berulang kali menelusuri katalog) dan Pembeli Eksploratif (membandingkan pilihan sepatu baru serta membutuhkan detail produk yang jelas dan keranjang yang transparan).",
           img: "",
-          placeholder: "Image Placeholder: Proto Personas (Focused Buyer & Exploratory Shopper)"
+          placeholder: "Placeholder gambar: Proto Persona (Pembeli Terarah & Pembeli Eksploratif)"
         }
       ]
     },
     {
-      step: "STAGE 02",
-      title: "Define",
+      step: "TAHAP 02",
+      title: "Definisi",
       blocks: [
         {
           type: "problemDef",
           layout: "split",
-          heading: "Problem Statement & HMW",
+          heading: "Pernyataan Masalah & HMW",
           intro:
-            "This step brings the main shopping concerns into a clear design challenge. The problem statement connects product discovery, fit, availability, and total cost, while the HMW questions open possible ways to make the mobile purchase journey easier to follow.",
+            "Tahap ini merumuskan kendala utama dalam berbelanja menjadi tantangan desain yang jelas. Pernyataan masalah menyoroti kesulitan pembeli menemukan produk sesuai kebutuhan, memastikan kecocokan dan stok, serta mengetahui total biaya. Pertanyaan HMW membantu kami memusatkan solusi pada pencarian yang lebih terarah, informasi produk yang meyakinkan, dan checkout dengan rincian biaya yang jelas.",
           statement:
-            "Online shoe shoppers need a clear way to narrow down products, check fit and availability, and understand the full cost before purchasing, so they can choose with confidence.",
+            "Pembeli sepatu online membutuhkan cara yang jelas untuk menyaring produk, memeriksa kecocokan dan ketersediaan, serta memahami keseluruhan biaya sebelum membeli agar dapat menentukan pilihan dengan yakin.",
           hmw: [
-            "How might we help shoppers find shoes that match their style, size, and budget?",
-            "How might we reduce uncertainty about fit and product availability?",
-            "How might we make checkout clear and predictable from cart to confirmation?"
+            "Bagaimana kita dapat membantu pembeli menemukan sepatu yang sesuai dengan gaya, ukuran, dan anggaran mereka?",
+            "Bagaimana kita dapat mengurangi ketidakpastian terkait kecocokan dan ketersediaan produk?",
+            "Bagaimana kita dapat membuat proses checkout lebih jelas dan terprediksi, dari keranjang hingga konfirmasi?"
           ],
           conclusion:
-            "Together, these questions establish three priorities: help shoppers find shoes that match their needs, make size and stock information easier to trust, and show each cost clearly before order confirmation."
+            "Pertanyaan-pertanyaan ini menetapkan tiga prioritas: membantu pembeli menemukan sepatu sesuai kebutuhan, membuat informasi ukuran dan stok lebih meyakinkan, serta menampilkan setiap biaya dengan jelas sebelum pesanan dikonfirmasi."
         }
       ]
     },
     {
-      step: "STAGE 03",
+      step: "TAHAP 03",
       title: "Information Architecture & User Flow",
       blocks: [
         {
           type: "imageSlot",
           heading: "Information Architecture",
-          desc: "Structured around five core mobile destinations: Home (Featured shoes, Collections, Promotions), Catalog (Search & filters, Product detail, Size & availability), Wishlist (Saved products), Cart (Review items, Checkout, Order summary), and Account (Profile, Address, Order status).",
+          desc: "Struktur ini mencakup lima area utama di mobile: Beranda (Sepatu pilihan, Koleksi, Promo), Katalog (Pencarian & filter, Detail produk, Ukuran & ketersediaan), Wishlist (Produk tersimpan), Keranjang (Tinjau item, Checkout, Ringkasan pesanan), dan Akun (Profil, Alamat, Status pesanan).",
           img: "assets/kickz/ia.webp",
-          alt: "KickZ information architecture diagram",
-          placeholder: "Image Placeholder: KickZ Information Architecture"
+          alt: "Diagram information architecture KickZ",
+          placeholder: "Placeholder gambar: Information Architecture KickZ"
         },
         {
           type: "imageSlot",
           heading: "User Flow",
-          desc: "Three connected journeys cover account access, the main shoe purchase, and supporting wishlist and profile tasks.",
+          desc: "Tiga alur yang saling terhubung mencakup akses akun, proses pembelian sepatu, serta aktivitas pendukung seperti wishlist dan pengelolaan profil.",
           img: "assets/kickz/user_flow.webp",
-          alt: "KickZ user flow diagram",
-          placeholder: "Image Placeholder: KickZ User Flow"
+          alt: "Diagram user flow KickZ",
+          placeholder: "Placeholder gambar: User Flow KickZ"
         }
       ]
     },
     {
-      step: "STAGE 04",
+      step: "TAHAP 04",
       title: "UI System",
       blocks: [
         {
           type: "imageSlot",
-          heading: "Typography, Color Palette & UI Components",
-          desc: "Pairs Neue Plak display headings with clean Poppins UI copy on an eight point spacing rhythm. The palette uses KickZ Red (#FF0000), Black (#212121), Gray (#5B5B5B), and Light Gray (#F5F5F5), with clear unavailable size states and accessible action buttons.",
+          heading: "Tipografi, Palet Warna & Komponen UI",
+          desc: "Memadukan heading display Neue Plak dengan teks UI Poppins yang bersih dan ritme spacing delapan poin. Paletnya menggunakan KickZ Red (#FF0000), Black (#212121), Gray (#5B5B5B), dan Light Gray (#F5F5F5), disertai penanda ukuran yang tidak tersedia dan tombol aksi yang mudah diakses.",
           img: "assets/kickz/design_system.png",
-          placeholder: "Image Placeholder: KickZ Design System (Typography, Colors & Components)"
+          placeholder: "Placeholder gambar: Design System KickZ (Tipografi, Warna & Komponen)"
         }
       ]
     },
     {
-      step: "STAGE 05",
+      step: "TAHAP 05",
       title: "Wireframe",
       blocks: [
         {
           type: "imageSlot",
-          heading: "Low Fidelity Mobile Flow",
-          desc: "Four connected wireframes cover the Catalog, Product Detail, Cart, and Checkout. They validate scannable search filters, size selection before adding to cart, and clear shipping and total costs.",
+          heading: "Alur Mobile Low-Fidelity",
+          desc: "Wireframe ini didesain untuk memvalidasi seluruh sketsa halaman dan fitur yang ada didalamnya, mencakup encakup Katalog, Detail Produk, Keranjang, dan Checkout.",
           img: "assets/kickz/lofi.png",
-          placeholder: "Image Placeholder: Low Fidelity Wireframes (Catalog, Detail, Cart & Checkout)"
+          placeholder: "Placeholder gambar: Wireframe Low-Fidelity (Katalog, Detail, Keranjang & Checkout)"
         }
       ]
     },
     {
-      step: "STAGE 06",
+      step: "TAHAP 06",
       title: "Prototype",
       blocks: [
         {
           type: "imageSlot",
-          heading: "High Fidelity UI & Mobile Mockups",
-          desc: "The high fidelity screens bring KickZ’s energetic red and white visual identity into a focused mobile shopping prototype connecting discovery, size selection, and checkout.",
+          heading: "UI High-Fidelity & Mockup Mobile",
+          desc: "Layar high-fidelity menerapkan identitas visual merah-putih KickZ yang dinamis ke dalam prototipe belanja mobile, menghubungkan pencarian produk, pemilihan ukuran, dan checkout.",
           img: "assets/kickz/hifi.png",
-          placeholder: "Image Placeholder: KickZ High Fidelity Mobile Screens"
+          placeholder: "Placeholder gambar: Layar Mobile High-Fidelity KickZ"
         },
         {
           type: "appMockup",
-          heading: "App Preview in Mockup",
-          desc: "A focused preview of the KickZ home screen presented on a mobile device.",
+          heading: "Pratinjau Aplikasi dalam Mockup",
+          desc: "Pratinjau layar beranda KickZ pada perangkat mobile.",
           img: "assets/kickz/mockup.png",
-          placeholder: "Image Placeholder: KickZ App Preview Mockup",
-          alt: "KickZ mobile home screen shown in a phone mockup"
+          placeholder: "Placeholder gambar: Mockup Pratinjau Aplikasi KickZ",
+          alt: "Layar beranda mobile KickZ dalam mockup ponsel"
         }
       ]
     },
     {
-      step: "STAGE 07",
-      title: "Result",
+      step: "TAHAP 07",
+      title: "Hasil",
       blocks: [
         {
           type: "research",
-          heading: "Project Outcomes",
+          heading: "Hasil Proyek",
           intro:
-            "The project translated common online shoe shopping challenges into a structured mobile experience, connecting product discovery, size selection, and checkout in one clear journey.",
+            "Proyek ini menjadikan kendala umum dalam belanja sepatu online menjadi desain aplikasi mobile yang terstruktur, dengan menghubungkan pencarian produk, pemilihan ukuran, dan checkout dalam satu alur yang jelas.",
           findings: [
             {
-              title: "More focused product discovery",
-              desc: "The catalog structure and filters help shoppers narrow down footwear by style, size, and budget."
+              title: "Pencarian produk lebih terarah",
+              desc: "Struktur katalog dan filter membantu pembeli menyaring pilihan sepatu berdasarkan gaya, ukuran, dan anggaran."
             },
             {
-              title: "Clearer size and availability details",
-              desc: "Product screens make size options and stock status easier to review before adding an item to the cart."
+              title: "Informasi ukuran dan ketersediaan lebih jelas",
+              desc: "Layar produk memudahkan pengguna memeriksa pilihan ukuran dan status stok sebelum menambahkan produk ke keranjang."
             },
             {
-              title: "A more transparent checkout",
-              desc: "The cart and checkout flow keep order details and total costs visible as shoppers move toward purchase."
+              title: "Checkout yang lebih transparan",
+              desc: "Alur keranjang dan checkout menampilkan detail pesanan serta total biaya saat pembeli melanjutkan proses pembelian."
             }
           ]
         }
@@ -225,9 +225,9 @@ export const kickz = {
   ],
 
   prototypeCta: {
-    heading: "Explore the Mobile Prototype",
-    desc: "Interact with the KickZ catalog, size selector, and checkout flow directly in Figma.",
+    heading: "Jelajahi Prototipe Mobile",
+    desc: "Coba katalog KickZ, pemilih ukuran, dan alur checkout langsung di Figma.",
     figmaUrl: "https://www.figma.com/proto/6WkXTSqi0aSZtteUObu2AB/KickZ-E-Commerce-App-UI?node-id=282-784&viewport=340%2C2787%2C0.55&t=nv7RvhtWyHRtcNXk-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=87%3A4449&show-proto-sidebar=1&page-id=0%3A1", // Ganti dengan link prototype Figma KickZ
-    buttonLabel: "Open Prototype in Figma"
+    buttonLabel: "Buka Prototipe di Figma"
   }
 };

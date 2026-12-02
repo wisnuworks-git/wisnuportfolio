@@ -1,6 +1,6 @@
 export const festix = {
   id: "festix",
-  title: "Festix: Festival Ticketing Website Design",
+  title: "Festix: Desain Website Tiket Festival",
   categories: ["uiux", "web"],
   tint: "tint-yellow",
 
@@ -14,7 +14,7 @@ export const festix = {
   solutionLabelText: "#FFFFFF",
 
   summary:
-    "A concert and music festival ticketing website that brings event discovery, ticket booking, informative content, and music communities together in one platform.",
+    "Website tiket konser dan festival musik yang menyatukan pencarian acara, pemesanan tiket, konten informatif, dan komunitas musik dalam satu platform.",
   tags: [
     "UI/UX Design",
     "Web Development",
@@ -24,52 +24,52 @@ export const festix = {
     "Dashboard Design"
   ],
   image: "assets/festix/festix.png",
-  previewLabel: "Festix Festival Ticketing Website Cover",
+  previewLabel: "Sampul Website Tiket Festival Festix",
   link: "project-detail.html?id=festix",
 
   goal:
-    "The objective was to design Festix, a ticketing and music event discovery website for events across Indonesia, alongside an admin dashboard for managing events and orders. The platform helps music enthusiasts find comprehensive event information, purchase tickets securely, and connect through their preferred music communities.",
+    "Tujuan proyek ini adalah merancang Festix, website pencarian acara musik dan pemesanan tiket untuk berbagai acara di Indonesia, beserta dashboard admin untuk mengelola acara dan pesanan. Platform ini membantu pencinta musik menemukan informasi acara yang lengkap, membeli tiket dengan aman, dan terhubung melalui komunitas musik pilihan mereka.",
   howIDidIt:
-    "As part of the team, I contributed to UI/UX design and web development. I followed five Design Thinking stages: Empathize, Define, Ideate, Prototype, and Result. My work included user research, competitor analysis, flowcharts, user flows, wireframing, design system work, and high fidelity prototyping. I also contributed to frontend development with HTML, CSS, and JavaScript, and backend development with Node.js and MySQL.",
+    "Sebagai bagian dari tim, saya berkontribusi pada desain UI/UX dan pengembangan website. Saya mengikuti lima tahap Design Thinking: Empati, Definisi, Ideasi, Prototipe, dan Hasil. Pekerjaan saya mencakup User Research, analisis kompetitor, flowchart, user flow, wireframing, pengerjaan Design System, dan prototyping high-fidelity. Saya juga berkontribusi pada pengembangan front-end menggunakan HTML, CSS, dan JavaScript, serta back-end menggunakan Node.js dan MySQL.",
 
   aboutProject:
-    "Festix is a concert and music festival ticketing website designed to combine event discovery, ticket options, informative articles, and community features across Indonesia. It was created as a team project in the MSIB Batch 7 Celerates Acceleration Program – Web Development & UI/UX Design by a six-member team of one PM, two designers, and three developers. My main role was UI/UX Designer, and once the designs were finalized, I also contributed to frontend development to help the engineering team keep visual and functional context aligned.",
+    "Festix adalah website tiket konser dan festival musik yang dirancang untuk menyatukan pencarian acara, pilihan tiket, artikel informatif, dan fitur komunitas di Indonesia. Proyek ini dibuat oleh tim beranggotakan enam orang (satu PM, dua desainer, dan tiga developer) sebagai bagian dari MSIB Batch 7 Celerates Acceleration Program: Web Development & UI/UX Design. Peran utama saya adalah UI/UX Designer. Setelah desain selesai, saya juga berkontribusi pada pengembangan front-end agar konteks visual dan fungsional tetap selaras bagi tim engineering.",
 
   details: {
-    category: "UI/UX Design, Website Design, Web Development",
-    industry: "Music, Entertainment & Live Events",
-    role: "UI/UX Designer & Web Developer (Team Project)",
+    category: "UI/UX Design, Desain Website, Pengembangan Website",
+    industry: "Musik, Hiburan & Acara Langsung",
+    role: "UI/UX Designer & Web Developer (Proyek Tim)",
     tools: "Figma, HTML, CSS, JavaScript, Node.js, MySQL"
   },
 
   services: [
     "User Research",
-    "Competitor Analysis",
+    "Analisis Kompetitor",
     "Information Architecture",
     "User Flow",
     "Wireframing",
     "Design System",
     "Prototyping",
-    "Frontend & Backend Development"
+    "Pengembangan Front-end & Back-end"
   ],
 
   challengeGoal: {
-    leftBadge: "Challenge",
-    rightBadge: "Project Goals",
+    leftBadge: "Tantangan",
+    rightBadge: "Tujuan Proyek",
     challenge:
-      "Music fans need to move between event discovery, event information, ticket options, and community content. Festix brings these parts of the festival experience into one connected website.",
+      "Pencinta musik perlu berpindah-pindah untuk mencari acara, membaca informasi, melihat pilihan tiket, dan mengakses konten komunitas. Festix menyatukan berbagai bagian pengalaman festival tersebut dalam satu website yang terhubung.",
     goals: [
-      "Help users discover concerts and festivals across Indonesia",
-      "Present event, venue, and ticket information clearly",
-      "Support a straightforward and secure ticket booking journey",
-      "Connect users through music communities and informative content"
+      "Membantu pengguna menemukan konser dan festival di seluruh Indonesia",
+      "Menyajikan informasi acara, lokasi, dan tiket dengan jelas",
+      "Mendukung proses pemesanan tiket yang mudah dan aman",
+      "Menghubungkan pengguna melalui komunitas musik dan konten informatif"
     ]
   },
 
   designFlow: {
-    title: "Design Thinking Process",
+    title: "Proses Design Thinking",
     desc:
-      "Festix followed five core Design Thinking stages: understanding festival fans, defining the problem, exploring information architecture, user flows and wireframes, prototyping the design system and experience, then consolidating project outcomes.",
+      "Festix mengikuti lima tahap utama Design Thinking: memahami pencinta festival, merumuskan masalah, mengeksplorasi information architecture, user flow dan wireframe, membuat prototipe Design System dan pengalaman, lalu merangkum hasil proyek.",
     steps: ["Empathize", "Define", "Ideate", "Prototype", "Result"]
   },
 
@@ -80,21 +80,21 @@ export const festix = {
       blocks: [
         {
           type: "research",
-          heading: "Understanding Festival Fans",
+          heading: "Memahami Pencinta Festival",
           intro:
-            "The Empathize stage explores how people find concerts and festivals, what information they need before buying tickets, and how they connect with other fans. User research and competitor analysis help surface needs across the event discovery and booking journey.",
+            "Sebelum memasuki tahap perancangan, kami diminta menentukan big idea proyek. Melalui diskusi dan brainstorming, kami memilih konsep website ticketing dengan fitur komunitas. Pada tahap Empati, kami mengeksplorasi cara orang menemukan konser dan festival, informasi yang dibutuhkan sebelum membeli tiket, serta cara mereka terhubung dengan pencinta musik lainnya. User Research dan analisis kompetitor membantu menggali kebutuhan sepanjang proses pencarian acara hingga pemesanan.",
           findings: [
             {
-              title: "Event discovery",
-              desc: "Explore how fans find events that match their preferred music genres, locations, and dates."
+              title: "Pencarian acara",
+              desc: "Menggali cara pencinta musik menemukan acara yang sesuai dengan genre, lokasi, dan tanggal pilihan mereka."
             },
             {
-              title: "Purchase confidence",
-              desc: "Understand which event, venue, lineup, and ticket details people look for before booking."
+              title: "Keyakinan dalam membeli",
+              desc: "Memahami informasi acara, lokasi, lineup, dan tiket yang dicari orang sebelum memesan."
             },
             {
-              title: "Music community",
-              desc: "Learn how fans discover informative content and connect with people who share their interests."
+              title: "Komunitas musik",
+              desc: "Mempelajari cara pencinta musik menemukan konten informatif dan terhubung dengan orang yang memiliki minat serupa."
             }
           ]
         }
@@ -107,48 +107,48 @@ export const festix = {
         {
           type: "problemDef",
           layout: "split",
-          heading: "Problem Statement & HMW",
+          heading: "Pernyataan Masalah & HMW",
           intro:
-            "This step turns the festival discovery and booking needs into a focused design challenge. The problem statement brings together event discovery, ticket clarity, and community connection, while the HMW questions open design directions for customers exploring events across Indonesia.",
+            "Tahap ini mengolah kebutuhan pencarian festival dan pemesanan menjadi tantangan desain yang terarah. Pernyataan masalah menunjukkan bahwa pencinta musik perlu menemukan acara, memahami tiket, dan terhubung dengan komunitas dalam satu pengalaman. Pertanyaan HMW membantu kami menentukan bagaimana pencarian acara, informasi tiket, dan fitur komunitas saling mendukung hingga pengguna siap memesan.",
           statement:
-            "Music fans need one reliable place to discover festivals, understand event and ticket details, and connect with their music communities, so they can choose and book events with confidence.",
+            "Pencinta musik membutuhkan satu tempat yang andal untuk menemukan festival, memahami detail acara dan tiket, serta terhubung dengan komunitas musik agar dapat memilih dan memesan acara dengan yakin.",
           hmw: [
-            "How might we help fans discover events that fit their interests and location?",
-            "How might we make event details and ticket options easy to understand before booking?",
-            "How might we connect event discovery with useful content and music communities?"
+            "Bagaimana kita dapat membantu pencinta musik menemukan acara yang sesuai dengan minat dan lokasi mereka?",
+            "Bagaimana kita dapat membuat detail acara dan pilihan tiket mudah dipahami sebelum pemesanan?",
+            "Bagaimana kita dapat menghubungkan pencarian acara dengan konten bermanfaat dan komunitas musik?"
           ],
           conclusion:
-            "These questions set three priorities: help fans find relevant events, make event and ticket details easy to understand before booking, and connect discovery with useful music content and community features."
+            "Pertanyaan ini menetapkan tiga prioritas: membantu pencinta musik menemukan acara yang relevan, memudahkan pemahaman detail acara dan tiket sebelum memesan, serta menghubungkan pencarian dengan konten musik dan fitur komunitas yang bermanfaat."
         },
         {
           type: "problemsSolutions",
           items: [
             {
               num: "01",
-              problemTitle: "Finding relevant events",
+              problemTitle: "Menemukan acara yang relevan",
               problemDesc:
-                "Fans need an easier way to browse a wide range of concerts and festivals.",
-              solutionTitle: "Curated event discovery",
+                "Pencinta musik membutuhkan cara yang lebih mudah untuk menelusuri beragam konser dan festival.",
+              solutionTitle: "Pencarian acara yang terkurasi",
               solutionDesc:
-                "Organize events with clear categories and discovery paths based on music interests and location."
+                "Mengelompokkan acara dengan kategori dan alur pencarian yang jelas berdasarkan minat musik dan lokasi."
             },
             {
               num: "02",
-              problemTitle: "Choosing tickets confidently",
+              problemTitle: "Memilih tiket dengan yakin",
               problemDesc:
-                "Important event, venue, and ticket information should be easy to compare.",
-              solutionTitle: "Informative event pages",
+                "Informasi penting tentang acara, lokasi, dan tiket perlu mudah dibandingkan.",
+              solutionTitle: "Halaman acara yang informatif",
               solutionDesc:
-                "Bring event details and ticket options together to support an informed booking decision."
+                "Menyatukan detail acara dan pilihan tiket untuk membantu pengguna mengambil keputusan pemesanan."
             },
             {
               num: "03",
-              problemTitle: "Staying connected to music",
+              problemTitle: "Tetap terhubung dengan musik",
               problemDesc:
-                "Event discovery can be more engaging when it includes useful content and shared interests.",
-              solutionTitle: "Community features",
+                "Pencarian acara akan lebih menarik jika dilengkapi konten bermanfaat dan minat bersama.",
+              solutionTitle: "Fitur komunitas",
               solutionDesc:
-                "Include music content and community spaces alongside ticket discovery."
+                "Menghadirkan konten musik dan ruang komunitas bersama fitur pencarian tiket."
             }
           ]
         }
@@ -161,35 +161,35 @@ export const festix = {
         {
           type: "imageSlot",
           heading: "Information Architecture",
-          desc: "The sitemap organizes event discovery, ticketing, community, and account areas.",
+          desc: "Sitemap Festix mencakup halaman Beranda, Daftar Konser, Hasil Pencarian, Detail Event, Komunitas, Blog, Tentang Kami, Tiket Saya, dan Profil. Area admin mencakup Login Admin, Profil, Daftar Event, Pesanan, Detail Pesanan, dan Dashboard Admin untuk mengelola event serta pesanan.",
           img: "assets/festix/ia.png",
-          placeholder: "Image Placeholder: Festix Information Architecture"
+          placeholder: "Placeholder gambar: Information Architecture Festix"
         },
         {
           type: "imageSlot",
           heading: "User Flow",
-          desc: "The customer flow maps event discovery, ticket selection, and booking. The admin flow covers event and order management.",
+          desc: "Alur pelanggan memetakan pencarian acara, pemilihan tiket, dan pemesanan. Alur admin mencakup pengelolaan acara dan pesanan.",
           layout: "side-by-side",
           images: [
             {
-              label: "Customer User Flow",
+              label: "User Flow Pelanggan",
               img: "assets/festix/user_flow_cust.png",
-              placeholder: "Image Placeholder: Customer User Flow"
+              placeholder: "Placeholder gambar: User Flow Pelanggan"
             },
             {
-              label: "Admin User Flow",
+              label: "User Flow Admin",
               img: "assets/festix/user_flow_admin.png",
-              placeholder: "Image Placeholder: Admin User Flow"
+              placeholder: "Placeholder gambar: User Flow Admin"
             }
           ]
         },
         {
           type: "imageSlot",
-          heading: "Low Fidelity Wireframes",
+          heading: "Wireframe Low-Fidelity",
           desc:
-            "Early page layouts organize the event listing, event details, ticket selection, booking, and community views before visual styling. The wireframes focus on clear navigation, scannable event information, and a straightforward path to booking.",
+            "Layout awal halaman menyusun daftar acara, detail acara, pemilihan tiket, pemesanan, dan tampilan komunitas sebelum styling visual diterapkan. Wireframe berfokus pada navigasi yang jelas, informasi acara yang mudah dipindai, dan alur pemesanan yang sederhana.",
           img: "assets/festix/wirefarme.png",
-          alt: "Festix low fidelity website wireframes"
+          alt: "Wireframe website low-fidelity Festix"
         }
       ]
     },
@@ -201,46 +201,46 @@ export const festix = {
           type: "research",
           heading: "Design System",
           intro:
-            "The visual system carries Festix’s energetic festival identity across event discovery, ticketing, and community pages.",
+            "Sistem visual membawa identitas Festix yang dinamis ke halaman pencarian acara, tiket, dan komunitas.",
           findings: [
             {
-              title: "Color",
-              desc: "Use vivid yellow as the signature highlight, balanced with charcoal text and clean white surfaces."
+              title: "Warna",
+              desc: "Gunakan kuning cerah sebagai aksen khas, dipadukan dengan teks charcoal dan bidang putih yang bersih."
             },
             {
               title: "Typography",
-              desc: "Pair bold, expressive display headings with clear sans serif text for event details and booking information."
+              desc: "Padukan heading display yang tegas dan ekspresif dengan teks sans serif yang jelas untuk detail acara dan informasi pemesanan."
             },
             {
-              title: "Reusable components",
-              desc: "Keep event cards, genre labels, ticket options, and community elements consistent throughout the site."
+              title: "Komponen yang dapat digunakan kembali",
+              desc: "Jaga konsistensi kartu acara, label genre, pilihan tiket, dan elemen komunitas di seluruh website."
             }
           ]
         },
         {
           type: "imageSlot",
-          heading: "High Fidelity Website UI",
+          heading: "UI Website High-Fidelity",
           desc:
-            "The high fidelity designs cover the customer event discovery experience and the admin dashboard for managing events and orders.",
+            "Desain high-fidelity mencakup pengalaman pelanggan dalam mencari acara serta dashboard admin untuk mengelola acara dan pesanan.",
           images: [
             {
-              label: "Customer Website UI",
+              label: "UI Website Pelanggan",
               img: "assets/festix/cust_hifi.png",
-              placeholder: "Image Placeholder: Festix Customer Website UI"
+              placeholder: "Placeholder gambar: UI Website Pelanggan Festix"
             },
             {
-              label: "Admin Dashboard UI",
+              label: "UI Dashboard Admin",
               img: "assets/festix/admin_hifi.png",
-              placeholder: "Image Placeholder: Festix Admin Dashboard UI"
+              placeholder: "Placeholder gambar: UI Dashboard Admin Festix"
             }
           ]
         },
         {
           type: "webMockup",
-          heading: "Website Preview in Mockup",
-          desc: "A desktop mockup showcasing the Festix event discovery website.",
+          heading: "Pratinjau Website dalam Mockup",
+          desc: "Mockup desktop yang menampilkan website pencarian acara Festix.",
           img: "assets/festix/mockup.png",
-          alt: "Festix festival ticketing website presented in a desktop mockup"
+          alt: "Website tiket festival Festix pada mockup desktop"
         }
       ]
     },
@@ -250,21 +250,21 @@ export const festix = {
       blocks: [
         {
           type: "research",
-          heading: "Project Outcomes",
+          heading: "Hasil Proyek",
           intro:
-            "The project brought event discovery, ticket selection, and event management into a connected festival platform for customers and administrators.",
+            "Proyek ini menyatukan pencarian acara, pemilihan tiket, dan pengelolaan acara dalam platform festival yang terhubung bagi pelanggan dan administrator.",
           findings: [
             {
-              title: "Event discovery for customers",
-              desc: "The customer website presents concerts and festivals with event details and ticket options, guiding visitors from discovery to booking."
+              title: "Pencarian acara bagi pelanggan",
+              desc: "Website pelanggan menampilkan konser dan festival beserta detail acara dan pilihan tiket, mengarahkan pengunjung dari pencarian hingga pemesanan."
             },
             {
-              title: "Admin event and order management",
-              desc: "The dashboard gives administrators a dedicated place to manage festival events and customer orders."
+              title: "Pengelolaan acara dan pesanan oleh admin",
+              desc: "Dashboard menyediakan tempat khusus bagi administrator untuk mengelola acara festival dan pesanan pelanggan."
             },
             {
-              title: "A connected music experience",
-              desc: "Community features and informative content sit alongside ticket discovery, supporting a wider festival experience."
+              title: "Pengalaman musik yang terhubung",
+              desc: "Fitur komunitas dan konten informatif hadir bersama pencarian tiket untuk mendukung pengalaman festival yang lebih luas."
             }
           ]
         }
@@ -272,15 +272,15 @@ export const festix = {
     }
   ],
   prototypeCta: {
-    heading: "Explore the Festix Prototypes",
-    desc: "Open the customer experience or the admin dashboard prototype in Figma.",
+    heading: "Jelajahi Prototipe Festix",
+    desc: "Buka prototipe pengalaman pelanggan atau dashboard admin di Figma.",
     prototypes: [
       {
-        label: "Customer Website Prototype",
+        label: "Prototipe Website Pelanggan",
         url: "https://www.figma.com/proto/OZxzPEuNTCEUHNlpJ4HCc6/-Macro-Challenge--Prototype-Grup-8B?node-id=455-6990&viewport=-634%2C150%2C0.45&t=bEvY9zifMW7ruGVk-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=455%3A6990&show-proto-sidebar=1&page-id=108%3A384"
       },
       {
-        label: "Admin Dashboard Prototype",
+        label: "Prototipe Dashboard Admin",
         url: "https://www.figma.com/proto/OZxzPEuNTCEUHNlpJ4HCc6/-Macro-Challenge--Prototype-Grup-8B?node-id=2382-4374&viewport=-5149%2C-687%2C0.27&t=CCT26QAJ4yPTxOgY-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=2382%3A4374&page-id=108%3A384"
       }
     ]

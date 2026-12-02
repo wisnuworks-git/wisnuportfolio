@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -27,7 +27,7 @@
   <main class="container detail-wrap" id="detailContent"></main>
 
   <footer class="footer container">
-    <p class="copyright">© 2026 Wisnu Adi Pratama. All rights reserved.</p>
+    <p class="copyright">© 2026 Wisnu Adi Pratama. Hak cipta dilindungi.</p>
   </footer>
 
   <script type="module">
@@ -58,7 +58,7 @@
       return steps.map((step, index) => `
         ${index ? `<span class="user-flow-arrow" aria-hidden="true"></span>` : ""}
         <div class="user-flow-node${step.tone ? ` is-${step.tone}` : ""}${step.key ? " is-key" : ""}">
-          <span class="user-flow-node-kind">${step.kind || ({ start: "START", end: "END", action: "USER ACTION" }[step.tone] || "PAGE")}</span>
+          <span class="user-flow-node-kind">${step.kind || ({ start: "MULAI", end: "SELESAI", action: "AKSI PENGGUNA" }[step.tone] || "HALAMAN")}</span>
           <strong>${step.label}</strong>
           ${step.detail ? `<small>${step.detail}</small>` : ""}
         </div>
@@ -78,7 +78,7 @@
                 ? `<div class="user-flow-decision-row">
                     <div class="user-flow-decision">
                       <div class="user-flow-decision-inner">
-                        <span class="user-flow-node-kind">DECISION</span>
+                        <span class="user-flow-node-kind">KEPUTUSAN</span>
                         <strong>${section.decision}</strong>
                       </div>
                     </div>
@@ -153,7 +153,7 @@
               ${block.intro ? `<p class="cs-lead">${block.intro}</p>` : ""}
               <div class="pdef-split">
                 <div class="block-accent-primary">
-                  <small class="statement-label">Problem statement</small>
+                  <small class="statement-label">Pernyataan masalah</small>
                   <p class="statement-copy">${block.statement}</p>
                 </div>
                 <div class="hmw-clean-list">
@@ -165,7 +165,7 @@
                   `).join("")}
                 </div>
               </div>
-              ${block.conclusion ? `<p class="cs-lead pdef-outcome"><strong>Outcome:</strong> ${block.conclusion}</p>` : ""}
+              ${block.conclusion ? `<p class="cs-lead pdef-outcome"><strong>Hasil:</strong> ${block.conclusion}</p>` : ""}
             </div>
           `;
         }
@@ -175,7 +175,7 @@
             <h4>${block.heading}</h4>
             ${block.intro ? `<p class="cs-lead">${block.intro}</p>` : ""}
             <div class="block-accent-primary statement-block">
-              <small class="statement-label">Problem statement</small>
+              <small class="statement-label">Pernyataan masalah</small>
               <p class="statement-copy">${block.statement}</p>
             </div>
             <div class="cs-three-col">
@@ -186,7 +186,7 @@
                 </div>
               `).join("")}
             </div>
-            ${block.conclusion ? `<p class="cs-lead pdef-outcome"><strong>Outcome:</strong> ${block.conclusion}</p>` : ""}
+            ${block.conclusion ? `<p class="cs-lead pdef-outcome"><strong>Hasil:</strong> ${block.conclusion}</p>` : ""}
           </div>
         `;
       }
@@ -195,19 +195,19 @@
         return `
           <div class="cs-subblock">
             <div class="cs-ps-header">
-              <h4>The Problems</h4>
-              <h4>The Solutions</h4>
+              <h4>Masalah</h4>
+              <h4>Solusi</h4>
             </div>
             <div class="cs-ps-grid">
               ${block.items.map(item => `
                 <div class="cs-ps-row">
                   <div class="cs-problem">
-                    <small>${item.num}. Problem</small>
+                    <small>${item.num}. Masalah</small>
                     <h5>${item.problemTitle}</h5>
                     <p>${item.problemDesc}</p>
                   </div>
                   <div class="cs-solution">
-                    <small>${item.num}. Solution</small>
+                    <small>${item.num}. Solusi</small>
                     <h5>${item.solutionTitle}</h5>
                     <p>${item.solutionDesc}</p>
                   </div>
@@ -253,7 +253,7 @@ if (block.type === "imageSlot") {
             <figure class="web-mockup">
               <div class="web-mockup-bar" aria-hidden="true">
                 <span></span><span></span><span></span>
-                <small>${block.siteName || "Website Preview"}</small>
+                <small>${block.siteName || "Pratinjau Website"}</small>
               </div>
               <img src="${block.img}" alt="${block.alt || block.heading}" class="web-mockup-screen" />
             </figure>
@@ -270,12 +270,12 @@ if (block.type === "imageSlot") {
               <div class="app-mockup-bar">
                 <span class="app-mockup-mark" aria-hidden="true"></span>
                 <strong>${block.appName || "KickZ"}</strong>
-                <small>Mobile App Preview</small>
+                <small>Pratinjau Mobile App</small>
               </div>
               ${
                 block.img
                   ? `<img src="${block.img}" alt="${block.alt || block.heading}" class="app-mockup-screen" />`
-                  : `<div class="app-mockup-placeholder">${block.placeholder || "App mockup preview"}</div>`
+                  : `<div class="app-mockup-placeholder">${block.placeholder || "Pratinjau mockup aplikasi"}</div>`
               }
             </figure>
           </div>
@@ -316,7 +316,7 @@ if (block.type === "imageSlot") {
     }
 
     document.getElementById("detailContent").innerHTML = `
-      <a href="index.html#work" class="link-arrow">← Back to Work</a>
+      <a href="index.html#work" class="link-arrow">← Kembali ke Proyek</a>
 
       <div class="detail-head">
         <span class="badge-accent">CASE STUDY</span>
@@ -329,10 +329,10 @@ if (block.type === "imageSlot") {
 
       ${hasPrototypeSection || p.liveUrl ? `
         <div class="prototype-links${p.id === "lokality" ? "" : " detail-prototype-actions"}">
-          ${hasPrototypeSection ? `<a href="#prototype" class="btn btn-primary">View Prototype ↓</a>` : ""}
+          ${hasPrototypeSection ? `<a href="#prototype" class="btn btn-primary">Lihat Prototipe ↓</a>` : ""}
           ${p.liveUrl ? `
             <a href="${p.liveUrl.replace(/&/g, "&amp;").replace(/"/g, "&quot;")}" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-              Visit Live Website ↗
+              Kunjungi Website ↗
             </a>
           ` : ""}
         </div>
@@ -347,33 +347,33 @@ if (block.type === "imageSlot") {
 <!-- Goal & How I Did It -->
       <section class="gh-editorial">
         <div class="gh-row">
-          <h3>Goal</h3>
+          <h3>Tujuan</h3>
           <p>${p.goal}</p>
         </div>
         <div class="gh-row">
-          <h3>How I Did It</h3>
+          <h3>Proses Pengerjaan</h3>
           <p>${p.howIDidIt}</p>
         </div>
       </section>
 
       <!-- About The Project + Details & Services -->
       <section class="cs-section cs-design-flow">
-        <h3 class="cs-heading">About The Project</h3>
+        <h3 class="cs-heading">Tentang Proyek</h3>
         <p class="cs-lead">${p.aboutProject}</p>
 
         <div class="cs-meta-split">
           <div>
-            <h4 class="cs-subhead">Project Details</h4>
+            <h4 class="cs-subhead">Detail Proyek</h4>
             <dl class="cs-dl">
-              <div><dt>Category</dt><dd>${p.details.category}</dd></div>
-              ${p.details.industry ? `<div><dt>Industry</dt><dd>${p.details.industry}</dd></div>` : ""}
-              ${p.details.duration ? `<div><dt>Duration</dt><dd>${p.details.duration}</dd></div>` : ""}
-              <div><dt>Role</dt><dd>${p.details.role}</dd></div>
+              <div><dt>Kategori</dt><dd>${p.details.category}</dd></div>
+              ${p.details.industry ? `<div><dt>Industri</dt><dd>${p.details.industry}</dd></div>` : ""}
+              ${p.details.duration ? `<div><dt>Durasi</dt><dd>${p.details.duration}</dd></div>` : ""}
+              <div><dt>Peran</dt><dd>${p.details.role}</dd></div>
               <div><dt>Tools</dt><dd>${p.details.tools}</dd></div>
             </dl>
           </div>
           <div>
-            <h4 class="cs-subhead">Services</h4>
+            <h4 class="cs-subhead">Layanan</h4>
             <ul class="cs-list">
               ${p.services.map(s => `<li>${s}</li>`).join("")}
             </ul>
@@ -386,12 +386,12 @@ if (block.type === "imageSlot") {
         <section class="cs-section">
           <div class="detail-two-col" style="margin-bottom:0;">
             <div class="challenge-box">
-              <h3>${p.challengeGoal.leftBadge || "The Challenge"}</h3>
+              <h3>${p.challengeGoal.leftBadge || "Tantangan"}</h3>
               ${p.challengeGoal.leftHeading ? `<h4 style="margin-bottom:8px; font-size:1.05rem;">${p.challengeGoal.leftHeading}</h4>` : ""}
               <p>${p.challengeGoal.challenge}</p>
             </div>
             <div class="goal-box">
-              <h3>${p.challengeGoal.rightBadge || "The Goal"}</h3>
+              <h3>${p.challengeGoal.rightBadge || "Tujuan"}</h3>
               ${p.challengeGoal.rightHeading ? `<h4 style="margin-bottom:8px; font-size:1.05rem;">${p.challengeGoal.rightHeading}</h4>` : ""}
               ${
                 p.challengeGoal.goals
@@ -405,7 +405,7 @@ if (block.type === "imageSlot") {
 
       <!-- Design Process / Flow -->
       <section class="cs-section">
-        <h3 class="cs-heading">${p.designFlow.title || "Design & Development Flow"}</h3>
+        <h3 class="cs-heading">${p.designFlow.title || "Alur Desain & Pengembangan"}</h3>
         <p class="cs-lead">${p.designFlow.desc}</p>
         ${
           p.designFlow.steps
@@ -416,7 +416,7 @@ if (block.type === "imageSlot") {
         }
         ${
           p.designFlow.diagramImg
-            ? `<img src="${p.designFlow.diagramImg}" alt="Project Workflow" class="cs-slot-img" />`
+            ? `<img src="${p.designFlow.diagramImg}" alt="Alur Kerja Proyek" class="cs-slot-img" />`
             : p.designFlow.diagramLabel
               ? `<div class="mockup-clean cs-slot-box" style="height: 220px;">${p.designFlow.diagramLabel}</div>`
               : ""
@@ -440,7 +440,7 @@ if (block.type === "imageSlot") {
       <!-- Bottom Prototype CTA Section -->
       ${p.prototypeCta ? `
         <section class="cs-section proto-cta" id="prototype">
-          <span class="badge-accent">INTERACTIVE PROTOTYPE</span>
+          <span class="badge-accent">PROTOTIPE INTERAKTIF</span>
           <h2>${p.prototypeCta.heading}</h2>
           <p class="cs-lead">${p.prototypeCta.desc}</p>
           ${p.prototypeCta.prototypes
@@ -462,7 +462,7 @@ if (block.type === "imageSlot") {
               : ""}
               <a href="${p.prototypeCta.figmaUrl.replace(/&/g, "&amp;").replace(/"/g, "&quot;")}" target="_blank" rel="noopener noreferrer" class="btn btn-primary proto-btn">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M8 2h8a4 4 0 0 1 0 8H8V2z"/><path d="M8 10h4a4 4 0 0 1 0 8H8v-8z"/><circle cx="16" cy="14" r="4"/><path d="M8 18h4v2a2 2 0 1 1-4 0v-2z"/></svg>
-                ${p.prototypeCta.buttonLabel || "Open Prototype in Figma ↗"}
+                ${p.prototypeCta.buttonLabel || "Buka Prototipe di Figma ↗"}
               </a>`
           }
         </section>

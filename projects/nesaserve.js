@@ -1,6 +1,6 @@
 export const nesaserve = {
   id: "nesaserve",
-  title: "NesaServe: Student Mobility & Services App",
+  title: "NesaServe: Aplikasi Mobilitas & Layanan Mahasiswa",
   categories: ["uiux", "mobile"],
   tint: "tint-blue",
 
@@ -9,7 +9,7 @@ export const nesaserve = {
   secondaryColor: "#212121",
 
   summary:
-    "A mobile transportation app prototype designed for students of Universitas Negeri Surabaya, offering services such as ride-hailing, food delivery, daily errands, and print delivery. This project focuses on providing a convenient all-in-one campus service experience through an intuitive and user-friendly interface.",
+    "Prototipe aplikasi layanan kampus untuk mahasiswa Universitas Negeri Surabaya, meliputi ojek daring, pesan-antar makanan, bantuan harian, hingga antar hasil cetak. Fokusnya adalah menyatukan berbagai kebutuhan mahasiswa dalam satu antarmuka yang praktis dan mudah digunakan.",
   tags: [
     "UI/UX Design",
     "Mobile App Design",
@@ -18,52 +18,52 @@ export const nesaserve = {
     "Prototyping"
   ],
   image: "assets/nesaserve/nesaserve.webp",
-  previewLabel: "NesaServe Student Mobility & Services App Cover",
+  previewLabel: "Sampul Aplikasi Mobilitas & Layanan Mahasiswa NesaServe",
   link: "project-detail.html?id=nesaserve",
 
   goal:
-    "The objective of this project was to design an integrated campus service application to simplify students’ daily activities. Developed as part of the Design Thinking and Innovation course, the application integrates transportation, food delivery, daily errands, and print delivery services into a single platform to support students’ activities on campus.",
+    "Proyek ini bertujuan merancang aplikasi layanan kampus terpadu untuk memudahkan aktivitas harian mahasiswa. Dikembangkan sebagai bagian dari mata kuliah Design Thinking and Innovation, aplikasi ini menggabungkan layanan transportasi, pemesanan dan pengantaran makanan, bantuan untuk keperluan harian, dan pengantaran hasil cetak dalam satu platform untuk mendukung kegiatan mahasiswa di kampus.",
   howIDidIt:
-    "In this team project, I contributed primarily to the UI Design process using the Design Thinking method. My work included wireframing, design system development, and high-fidelity prototyping using Figma, while also supporting the UX process through idea and feature brainstorming and user research. The project resulted in an interactive prototype.",
+    "Dalam proyek tim ini, kontribusi utama saya adalah pada proses UI Design dengan metode Design Thinking. Pekerjaan saya mencakup wireframing, pengembangan Design System, dan pembuatan prototipe high fidelity menggunakan Figma. Saya juga mendukung proses UX melalui diskusi ide dan fitur serta User Research. Proyek ini menghasilkan prototipe interaktif.",
 
   aboutProject:
-    "Developed by a five-person team for a Design Thinking and Innovation course, NesaServe is a mobile service app prototype tailored for university students. It brings ride-hailing, food delivery, daily errands, and print delivery into one convenient and accessible campus platform. In this project, we worked together end-to-end from early UX research through to the final UI design..",
+    "NesaServe adalah prototipe aplikasi layanan mobile yang dirancang untuk mahasiswa dan dikembangkan oleh tim beranggotakan lima orang sebagai bagian dari mata kuliah Design Thinking and Innovation. Aplikasi ini menggabungkan layanan transportasi daring, pemesanan dan pengantaran makanan, bantuan untuk keperluan harian, dan pengantaran hasil cetak dalam satu platform kampus yang praktis dan mudah diakses. Dalam proyek ini, kami berkolaborasi dari tahap awal UX Research hingga UI Design akhir.",
 
   details: {
     category: "UI/UX Design, Mobile App Prototype",
-    industry: "Campus Mobility & Daily Services",
-    role: "UI Designer with UX Support (Team Project)",
+    industry: "Mobilitas Kampus & Layanan Harian",
+    role: "UI Designer dengan Dukungan UX (Proyek Tim)",
     tools: "Figma"
   },
 
   services: [
     "UX Research",
-    "Problem Definition",
-    "Ideation",
+    "Definisi Masalah",
+    "Ideasi",
     "Information Architecture",
     "Wireframing",
     "User Flow",
     "Design System",
     "UI Design",
-    "High-fidelity Prototyping",
-    "Usability Test Plan"
+    "Prototyping High Fidelity",
+    "Rencana Usability Testing"
   ],
 
   challengeGoal: {
-    leftBadge: "Problem",
-    leftHeading: "Campus Needs Require More Convenient, Student-Focused Services",
+    leftBadge: "Masalah",
+    leftHeading: "Kebutuhan Kampus Memerlukan Layanan yang Lebih Praktis dan Berfokus pada Mahasiswa",
     challenge:
-      "Existing service platforms provide various everyday services, but they are not specifically tailored to the mobility and daily needs of university students within the campus environment.",
-    rightBadge: "Solution",
-    rightHeading: "Designing an All-in-One Campus Service Experience",
+      "Platform layanan yang ada menyediakan berbagai layanan harian, tetapi belum dirancang khusus untuk memenuhi kebutuhan mobilitas dan keseharian mahasiswa di lingkungan kampus.",
+    rightBadge: "Solusi",
+    rightHeading: "Merancang Layanan Kampus Terpadu",
     goalText:
-      "NesaServe brings transportation, food delivery, daily errands, and print delivery into one student-focused platform designed around everyday campus related activities."
+      "NesaServe menggabungkan layanan transportasi, pemesanan dan pengantaran makanan, bantuan untuk keperluan harian, dan pengantaran hasil cetak dalam satu platform yang berfokus pada aktivitas mahasiswa di kampus."
   },
 
   designFlow: {
-    title: "Design Thinking Process",
+    title: "Proses Design Thinking",
     desc:
-      "NesaServe followed five core Design Thinking stages: understanding students’ campus mobility and service needs, defining the problem statement and opportunities, brainstorming core services alongside information architecture, user flows, and wireframes, building the design system and high-fidelity prototype, and summarizing project outcomes.",
+      "NesaServe mengikuti lima tahap utama Design Thinking: memahami kebutuhan mobilitas dan layanan mahasiswa di kampus, merumuskan permasalahan dan peluang, mengembangkan ide layanan utama beserta information architecture, user flow, dan wireframe, membangun Design System dan prototipe high fidelity, lalu merangkum hasil proyek.",
     steps: ["Empathize", "Define", "Ideate", "Prototype", "Result"]
   },
 
@@ -74,21 +74,21 @@ export const nesaserve = {
       blocks: [
         {
           type: "research",
-          heading: "Research Plan & Proposed Methods",
+          heading: "Eksplorasi Masalah Kampus",
           intro:
-            "Interview records, survey data, and usability results were not included in the original case study. The methods and user profiles below are proposed working hypotheses—not reported research findings—structuring early discovery into a repeatable plan:",
+            "Ide NesaServe berawal dari proyek kelompok pada mata kuliah Design Thinking and Innovation. Pada tahap Empathize, kami melakukan brainstorming bersama untuk menggali berbagai kendala yang sering dialami mahasiswa di lingkungan kampus:",
           findings: [
             {
-              title: "User interviews",
-              desc: "Explore a recent campus errand: how students chose a service, what slowed them down, and where they felt uncertain."
+              title: "Observasi & Brainstorming Masalah Kampus",
+              desc: "Menggali kebiasaan dan hambatan mahasiswa saat mengurus keperluan harian, mulai dari mobilitas antargedung, pemesanan makanan, hingga kebutuhan cetak dokumen."
             },
             {
-              title: "Competitor review",
-              desc: "Compare ride-hailing, food delivery, and print services across campus coverage, ordering steps, pricing clarity, and order tracking."
+              title: "Pemetaan Aktivitas Mahasiswa",
+              desc: "Menelusuri titik aktivitas utama di sekitar kampus, seperti ruang kelas, kantin, tempat percetakan, dan area tempat tinggal, untuk melihat lokasi yang paling membutuhkan layanan bantuan."
             },
             {
-              title: "Campus journey mapping",
-              desc: "Map a typical student day from class to canteen to print shop to home, and note where each service is needed."
+              title: "Tinjauan Layanan yang Sudah Ada",
+              desc: "Membandingkan aplikasi transportasi daring dan aplikasi pesan antar makanan berdasarkan jangkauan di area kampus, kepraktisan alur pemesanan, serta keterjangkauan tarif bagi mahasiswa."
             }
           ]
         },
@@ -96,9 +96,9 @@ export const nesaserve = {
           type: "imageSlot",
           heading: "User Persona",
           desc:
-            "Represents NesaServe’s primary target user: an undergraduate student living in a boarding house near campus who commutes between campus buildings and nearby areas while juggling classes, meals, daily errands, and printing tasks—needing one unified platform with clear pickup points, estimated times, and transparent pricing.",
+            "Mewakili target utama NesaServe: mahasiswa sarjana yang tinggal di indekos dekat kampus dan berpindah antara gedung kampus serta area sekitarnya sambil menjalani kuliah, makan, keperluan harian, dan urusan cetak, sehingga membutuhkan satu platform terpadu dengan titik penjemputan, estimasi waktu, dan harga yang jelas.",
           img: "assets/nesaserve/persona.webp",
-          placeholder: "Image Placeholder: NesaServe User Persona"
+          placeholder: "Placeholder gambar: User Persona NesaServe"
         }
       ]
     },
@@ -109,18 +109,18 @@ export const nesaserve = {
         {
           type: "problemDef",
           layout: "split",
-          heading: "Problem Statement & HMW",
+          heading: "Pernyataan Masalah & HMW",
           intro:
-            "This step brings students’ everyday campus mobility, food, errand, and printing challenges into a clear design focus. The problem statement highlights the friction of fragmented general-purpose platforms, while the HMW questions explore ways to unify the experience.",
+            "Tahap ini merumuskan tantangan mobilitas, makanan, keperluan harian, dan pencetakan yang dihadapi mahasiswa menjadi fokus desain yang jelas. Pernyataan masalah menyoroti bahwa layanan kampus tersebar di berbagai platform. Pertanyaan HMW membantu kami mengarahkan rancangan pada satu titik akses layanan, informasi pesanan yang mudah diikuti, serta harga dan merchant yang jelas sebelum pemesanan.",
           statement:
-            "University students need one dependable way to get around campus, order food, run daily errands, and send print jobs—because existing platforms are built for general users and split these needs across separate flows.",
+            "Mahasiswa membutuhkan satu cara yang andal untuk bepergian di kampus, memesan makanan, mengurus keperluan harian, dan mengirim dokumen untuk dicetak, karena platform yang tersedia ditujukan untuk pengguna umum dan memisahkan kebutuhan tersebut ke dalam alur yang berbeda.",
           hmw: [
-            "How might we help students reach any campus service from a single, familiar starting point?",
-            "How might we make pickup, delivery, and order status clear so students can plan around their class schedule?",
-            "How might we keep pricing and merchant information transparent before a student confirms an order?"
+            "Bagaimana kita dapat membantu mahasiswa mengakses berbagai layanan kampus dari satu titik awal yang familier?",
+            "Bagaimana kita dapat memperjelas pengambilan, pengantaran, dan status pesanan agar mahasiswa dapat menyesuaikannya dengan jadwal kuliah?",
+            "Bagaimana kita dapat menampilkan harga dan informasi merchant secara transparan sebelum mahasiswa mengonfirmasi pesanan?"
           ],
           conclusion:
-            "Together, these questions set three priorities: unify campus services on one starting screen, keep pickup and order status clear around class schedules, and maintain transparent pricing and merchant details before order confirmation."
+            "Daftar pertanyaan ini menetapkan tiga prioritas: menyatukan layanan kampus dalam satu layar awal, memperjelas pengambilan dan status pesanan agar selaras dengan jadwal kuliah, serta menampilkan harga dan informasi merchant secara transparan sebelum pesanan dikonfirmasi."
         }
       ]
     },
@@ -130,25 +130,25 @@ export const nesaserve = {
       blocks: [
         {
           type: "research",
-          heading: "Feature Brainstorming: Four Core Services",
+          heading: "Brainstorming Fitur: Empat Layanan Utama",
           intro:
-            "Brainstorming turned the problem into four student-focused services. Ideas were grouped by the student need they answer, then narrowed into one core flow for the prototype:",
+            "Brainstorming menerjemahkan masalah menjadi empat layanan yang berfokus pada mahasiswa. Ide dikelompokkan berdasarkan kebutuhan yang dijawab, lalu dipersempit menjadi alur utama untuk prototipe:",
           findings: [
             {
-              title: "01 · Ride-hailing",
-              desc: "Request a ride between campus buildings, boarding houses, and nearby places, with a route preview and live status."
+              title: "01 · Transportasi daring",
+              desc: "Memesan perjalanan antar gedung kampus, indekos, dan lokasi sekitar, dilengkapi pratinjau rute dan status terkini."
             },
             {
               title: "02 · Food delivery",
-              desc: "Browse nearby merchants with rating, estimated time, and delivery fee, then order without leaving the app."
+              desc: "Menelusuri merchant terdekat berdasarkan rating, estimasi waktu, dan biaya pengantaran, lalu memesan langsung melalui aplikasi."
             },
             {
               title: "03 · Daily errands",
-              desc: "Delegate small tasks such as buying or collecting items, with a clear description, drop-off point, and price estimate."
+              desc: "Meminta bantuan untuk tugas sederhana seperti membeli atau mengambil barang, dengan deskripsi, titik pengantaran, dan estimasi biaya yang jelas."
             },
             {
               title: "04 · Print delivery",
-              desc: "Send a document for printing and receive it at a chosen campus location."
+              desc: "Mengirim dokumen untuk dicetak dan menerimanya di lokasi kampus yang dipilih."
             }
           ]
         },
@@ -156,26 +156,26 @@ export const nesaserve = {
           type: "imageSlot",
           heading: "Information Architecture",
           desc:
-            "Proposed app structure organizing services, search, active orders, and account information into four core areas: Home (Service shortcuts, NesaServe News, Food picks), Search (Search merchants & places, Recommendations, Merchant detail), Orders (Active order, Order status & map, Order history), and Account (Profile, Saved locations, Login & settings).",
+            "Struktur aplikasi yang diusulkan mengelompokkan layanan, pencarian, pesanan aktif, dan informasi akun ke dalam empat area utama: Beranda (Pintasan layanan, NesaServe News, Rekomendasi makanan), Pencarian (Cari merchant & lokasi, Rekomendasi, Detail merchant), Pesanan (Pesanan aktif, Status & peta pesanan, Riwayat pesanan), dan Akun (Profil, Lokasi tersimpan, Login & pengaturan).",
           img: "assets/nesaserve/ia.webp",
-          placeholder: "Image Placeholder: NesaServe Information Architecture"
+          placeholder: "Placeholder gambar: Information Architecture NesaServe"
         },
         {
           type: "imageSlot",
           heading: "User Flow",
           desc:
-            "Maps the primary order flow (Log in → Choose service → Set location or merchant → Confirm order → Track order → Complete) along with fallback handling for unfound locations or unavailable drivers/merchants, plus a supporting journey from Search to Merchant detail and Orders.",
+            "Memetakan alur pemesanan utama (Login → Pilih layanan → Tentukan lokasi atau merchant → Konfirmasi pesanan → Lacak pesanan → Selesai), termasuk penanganan jika lokasi tidak ditemukan atau pengemudi/merchant tidak tersedia, serta alur pendukung dari Pencarian ke detail merchant dan Pesanan.",
           img: "assets/nesaserve/userflow.webp",
-          placeholder: "Image Placeholder: NesaServe Primary & Supporting User Flows"
+          placeholder: "Placeholder gambar: User Flow Utama & Pendukung NesaServe"
         },
         {
           type: "imageSlot",
-          heading: "Low-Fidelity Wireframes",
+          heading: "Wireframe Low Fidelity",
           desc:
-            "Four connected mobile layouts reconstructed from the final prototype flow—Home, Food List, Order Status, and Orders—emphasizing hierarchy, single-tap service discovery, upfront merchant/route/price clarity, and live order tracking before visual polish.",
+            "Empat layout mobile yang saling terhubung disusun berdasarkan alur prototipe akhir, yaitu Beranda, Daftar Makanan, Status Pesanan, dan Pesanan. Wireframe ini menekankan hierarki, akses layanan dalam satu ketukan, kejelasan merchant, rute, dan harga sejak awal, serta pelacakan pesanan sebelum penyempurnaan visual.",
           img: "assets/nesaserve/wireframe.webp",
-          alt: "NesaServe low-fidelity mobile wireframes",
-          placeholder: "Image Placeholder: Low-Fidelity Wireframes (Home, Food List, Order Status & Orders)"
+          alt: "Wireframe mobile low fidelity NesaServe",
+          placeholder: "Placeholder gambar: Wireframe Low Fidelity (Beranda, Daftar Makanan, Status Pesanan & Pesanan)"
         }
       ]
     },
@@ -187,40 +187,40 @@ export const nesaserve = {
           type: "research",
           heading: "Design System",
           intro:
-            "Keep NesaServe approachable and consistent across every service flow through clear typography, confident blue accents, and reusable mobile components:",
+            "Menjaga NesaServe tetap mudah digunakan dan konsisten di setiap alur layanan melalui tipografi yang jelas, aksen biru yang kuat, dan komponen mobile yang dapat digunakan kembali:",
           findings: [
             {
-              title: "Color Palette",
-              desc: "Use confident Blue (#1D4ED8) as the primary highlight paired with clean Off-White (#F5F5F5) and White (#FFFFFF) surfaces, Gray (#C1C7D0) borders, and Dark Grey (#212121) text."
+              title: "Palet Warna",
+              desc: "Gunakan Blue (#1D4ED8) sebagai warna aksen utama, dipadukan dengan bidang Off White (#F5F5F5) dan White (#FFFFFF), border Gray (#C1C7D0), serta teks Dark Grey (#212121)."
             },
             {
               title: "Typography",
-              desc: "Use Mulish across Regular, Medium, SemiBold, and Bold weights for clear section headings, scannable merchant cards, and readable service information."
+              desc: "Gunakan Mulish dengan ketebalan Regular, Medium, SemiBold, dan Bold untuk heading bagian yang jelas, kartu merchant yang mudah dipindai, serta informasi layanan yang mudah dibaca."
             },
             {
-              title: "UI Components & Elevation",
-              desc: "Apply rounded 8px corners, soft blue-tinted shadows, and consistent top bars, search inputs, service shortcuts, bottom navigation, food cards, and order cards."
+              title: "Komponen UI & Elevasi",
+              desc: "Terapkan sudut membulat 8px, bayangan bernuansa biru yang lembut, serta top bar, input pencarian, pintasan layanan, navigasi bawah, kartu makanan, dan kartu pesanan yang konsisten."
             }
           ]
         },
         {
           type: "imageSlot",
-          heading: "High-Fidelity Mobile UI",
+          heading: "UI Mobile High Fidelity",
           desc:
-            "The high-fidelity prototype was built in Figma as an interactive prototype bringing login, service shortcuts, food discovery, and live order tracking together in NesaServe’s blue-and-white interface (interface presented in Indonesian).",
+            "Prototipe high fidelity dibuat di Figma sebagai prototipe interaktif yang menggabungkan login, pintasan layanan, pencarian makanan, dan pelacakan pesanan terkini dalam antarmuka biru dan putih NesaServe (antarmuka ditampilkan dalam Bahasa Indonesia).",
           img: "assets/nesaserve/hifi.webp",
-          alt: "NesaServe high-fidelity mobile UI screens",
-          placeholder: "Image Placeholder: NesaServe High-Fidelity Mobile Screens"
+          alt: "Layar UI mobile high fidelity NesaServe",
+          placeholder: "Placeholder gambar: Layar Mobile High Fidelity NesaServe"
         },
         {
           type: "appMockup",
           appName: "NesaServe",
-          heading: "App Preview in Mockup",
+          heading: "Pratinjau Aplikasi dalam Mockup",
           desc:
-            "A mobile mockup showcase highlighting NesaServe’s login, home service shortcuts, food discovery, and live order tracking screens.",
+            "Tampilan mockup mobile yang menampilkan layar login, pintasan layanan di beranda, pencarian makanan, dan pelacakan pesanan terkini NesaServe.",
           img: "assets/nesaserve/mockup.webp",
-          alt: "NesaServe student mobility and services app presented in mobile mockups",
-          placeholder: "Image Placeholder: NesaServe App Preview Mockup"
+          alt: "Aplikasi mobilitas dan layanan mahasiswa NesaServe dalam mockup mobile",
+          placeholder: "Placeholder gambar: Mockup Pratinjau Aplikasi NesaServe"
         }
       ]
     },
@@ -230,21 +230,21 @@ export const nesaserve = {
       blocks: [
         {
           type: "research",
-          heading: "Project Outcomes",
+          heading: "Hasil Proyek",
           intro:
-            "The project brought everyday campus mobility, food delivery, errands, and printing together into a unified mobile prototype supported by proposed research hypotheses and a usability test plan:",
+            "Proyek ini menyatukan kebutuhan mobilitas kampus harian, pemesanan dan pengantaran makanan, keperluan harian, dan pencetakan ke dalam satu prototipe mobile, yang didukung oleh hipotesis riset yang diusulkan dan rencana Usability Testing:",
           findings: [
             {
-              title: "Service discovery",
-              desc: "The home screen groups ride, food, errand, and print shortcuts alongside NesaServe News and food recommendations within a single tap."
+              title: "Penemuan layanan",
+              desc: "Layar beranda mengelompokkan pintasan transportasi, makanan, keperluan harian, dan cetak, bersama NesaServe News dan rekomendasi makanan dalam satu ketukan."
             },
             {
-              title: "Order tracking",
-              desc: "A dedicated map view and order card keep the route, estimated arrival time, driver details, and order progress visible after confirmation."
+              title: "Pelacakan pesanan",
+              desc: "Tampilan peta khusus dan kartu pesanan menampilkan rute, estimasi waktu tiba, informasi pengemudi, serta progres pesanan setelah konfirmasi."
             },
             {
-              title: "Visual continuity",
-              desc: "The N logo, confident blue accents (#1D4ED8), Mulish typography, and off-white surfaces carry consistently through the login, home, and order screens."
+              title: "Konsistensi visual",
+              desc: "Logo N, aksen biru yang kuat (#1D4ED8), tipografi Mulish, dan bidang off white diterapkan secara konsisten pada layar login, beranda, dan pesanan."
             }
           ]
         }
@@ -253,9 +253,9 @@ export const nesaserve = {
   ],
 
   prototypeCta: {
-    heading: "Explore the Mobile Prototype",
-    desc: "Interact with NesaServe’s service shortcuts, food discovery, and live order tracking flow directly in Figma.",
+    heading: "Jelajahi Prototipe Mobile",
+    desc: "Coba pintasan layanan, pencarian makanan, dan alur pelacakan pesanan terkini NesaServe langsung di Figma.",
     figmaUrl: "https://www.figma.com/proto/vIhGFv45vCYBrLFQYBYEDl/-Remake--NesaServe-Prototype--Copy-?node-id=2734-1479&viewport=-960%2C12135%2C1.16&t=YyrK8r95Wzr6hqM2-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=2734%3A1479&page-id=760%3A842", // Ganti dengan link prototype Figma NesaServe
-    buttonLabel: "Open Prototype in Figma"
+    buttonLabel: "Buka Prototipe di Figma"
   }
 };

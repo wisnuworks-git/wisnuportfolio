@@ -1,6 +1,6 @@
 export const lokality = {
   id: "lokality",
-  title: "Lokality’s Website Redesign & Redevelopment",
+  title: "Redesain & Pengembangan Ulang Website Lokality",
   categories: ["uiux", "web"],
   tint: "tint-yellow",
 
@@ -9,26 +9,26 @@ export const lokality = {
   secondaryColor: "#E65100",
 
   summary:
-    "A website redesign and redevelopment for Lokality, a brand specializing in gluten-free foods. It aims to make product information easier to understand and give retail customers and B2B partners clear next steps.",
+    "Redesain dan pengembangan website Lokality, perusahaan produsen dan penjual produk mie bebas gluten. Proyek ini bertujuan agar website lebih informatif dalam mengenalkan keunggulan produk, sekaligus memperjelas alur belanja bagi pelanggan ritel dan pengajuan kemitraan bagi calon mitra B2B.",
   tags: ["UI/UX Design", "Web Development", "SEO Optimization"],
   image: "assets/lokality/lokality.webp",
-  previewLabel: "Lokality Website Redesign Cover",
+  previewLabel: "Sampul Redesain Website Lokality",
   link: "project-detail.html?id=lokality",
   liveUrl: "https://lokality.id",
 
   goal:
-    "Improve the website’s product presentation and information structure to make Lokality’s gluten-free noodle products easier to understand, establish a more consistent brand identity across the website, and provide clearer navigation and calls to action for retail customers and B2B partners.",
+    "Meningkatkan penyajian produk dan struktur informasi website agar produk mi bebas gluten Lokality lebih mudah dipahami, membangun identitas brand yang lebih konsisten di seluruh website, serta menyediakan navigasi dan ajakan bertindak yang lebih jelas bagi pelanggan ritel dan mitra B2B.",
   howIDidIt:
-    "I applied Design Thinking and SDLC Prototyping, moving from user research and requirements analysis to information architecture, wireframes, and iterative high fidelity prototypes. I then implemented the responsive website in WordPress. The evaluation after launch is summarized in the results section below.",
+    "Saya menerapkan Design Thinking dan SDLC Prototyping, mulai dari User Research dan analisis kebutuhan hingga information architecture, wireframe, serta prototipe high-fidelity secara iteratif. Setelah itu, saya mengimplementasikan website responsif menggunakan WordPress. Evaluasi setelah peluncuran dirangkum pada bagian hasil di bawah.",
 
   aboutProject:
-    "The lokality.id redesign serves two audiences: retail customers looking for product information and B2B partners exploring collaboration. The project covers product education, company information, purchase paths, and partnership inquiries.",
+    "Redesain lokality.id ditujukan bagi dua audiens: pelanggan ritel yang mencari informasi produk dan mitra B2B yang menjajaki kolaborasi. Proyek ini mencakup informasi produk, informasi perusahaan, alur pembelian, dan pertanyaan kemitraan.",
 
   details: {
-    category: "UI/UX Design, Web Development, SEO Optimization",
-    industry: "F&B, Gluten free products",
-    duration: "8 Months",
-    role: "UX Research, UX Design, UI Design, Wireframing, Prototyping",
+    category: "UI/UX Design, Pengembangan Website, SEO Optimization",
+    industry: "Makanan & Minuman, Produk Bebas Gluten",
+    duration: "8 Bulan",
+    role: "UX researcher, UI designer,Web developer",
     tools: "Figma, Photoshop, Illustrator, WordPress"
   },
 
@@ -46,12 +46,12 @@ export const lokality = {
 
   designFlow: {
     desc:
-      "The work follows a clear sequence, from understanding audience needs and organizing information and user journeys to prototyping, refining, and implementing the website in WordPress.",
+      "Proses ini memadukan SDLC Prototyping dan Design Thinking dalam enam tahap: merumuskan kebutuhan (Requirements), membuat rancangan awal (Quick Designs), membangun purwarupa (Build Prototype), melakukan evaluasi serta penyempurnaan berulang (User Evaluation dan Refining Prototype), hingga implementasi dan pemeliharaan website (Implement and Maintain).",
     diagramImg: "assets/lokality/sdlc.webp",
-    diagramLabel: "Design & Development Flow Diagram (SDLC Prototyping × Design Thinking)"
+    diagramLabel: "Diagram Alur Desain & Pengembangan (SDLC Prototyping × Design Thinking)"
   },
 
-  // Pengelompokan Langkah Eksklusif Proyek Lokality
+  // Pengelompokan tahap khusus proyek Lokality
   phases: [
     {
       step: "STAGE 01",
@@ -60,96 +60,96 @@ export const lokality = {
       blocks: [
         {
           type: "research",
-          heading: "Research",
+          heading: "Riset",
           intro:
-            "I reviewed the existing website to understand what made product information and next steps difficult to find. Interviews, a competitor review, and a short survey with retail buyers and B2B partners surfaced three recurring issues:",
+            "Saya melakukan observasi terhadap website yang sudah ada, wawancara dengan pihak internal, pembeli, sekaligus reseller (B2B), serta analisis kompetitor untuk memahami hal yang membuat informasi produk dan langkah selanjutnya sulit ditemukan. Ketiga metode tersebut mengungkap tiga kendala yang sering muncul:",
           findings: [
             {
-              title: "Products are hard to understand",
-              desc: "Visitors had to read long blocks of text to learn what makes the noodles free from gluten and how to use them."
+              title: "Produk sulit dipahami",
+              desc: "Pengunjung harus membaca paragraf panjang untuk mengetahui keunggulan mi bebas gluten dan cara menggunakannya."
             },
             {
-              title: "Brand feels unfamiliar",
-              desc: "The website visuals did not reflect Lokality’s identity, and there was little proof of credibility such as certifications."
+              title: "Brand terasa kurang dikenal",
+              desc: "Visual website belum mencerminkan identitas Lokality, dan bukti kredibilitas seperti sertifikasi masih terbatas."
             },
             {
-              title: "Next step is unclear",
-              desc: "Buyers and partners could not quickly find where to purchase or how to contact the team."
+              title: "Langkah selanjutnya tidak jelas",
+              desc: "Pembeli dan mitra kesulitan menemukan tempat untuk membeli atau cara menghubungi tim."
             }
           ]
         },
         {
           type: "problemDef",
-          heading: "Problem Definition",
+          heading: "Perumusan Masalah",
           intro:
-            "This step turns the research findings from retail buyers and B2B partners into a clear design challenge. The problem statement brings their shared need for understandable product information and credible brand details together, while the HMW questions explore ways to improve discovery, trust, and contact paths.",
+            "Tahap ini mengolah temuan riset dari pembeli ritel dan mitra B2B menjadi tantangan desain yang jelas. Pernyataan masalah menunjukkan kesulitan memahami produk, mempercayai informasi brand, dan mengetahui langkah selanjutnya. Pertanyaan HMW membantu kami menentukan informasi dan jalur yang perlu disediakan agar pembeli memahami produk serta cara membeli, sementara mitra dapat menghubungi tim dengan mudah.",
           statement:
-            "Retail buyers and B2B partners need a clear, credible way to understand Lokality’s products made without gluten and take the next step. The current website relies on dense text, lacks brand identity and proof of trust, and makes it unclear where to buy or how to get in touch.",
+            "Pembeli ritel dan mitra B2B membutuhkan cara yang jelas dan tepercaya untuk memahami produk Lokality yang dibuat tanpa gluten serta menentukan langkah selanjutnya. Website saat ini mengandalkan teks yang padat, kurang menampilkan identitas brand dan bukti kepercayaan, serta belum menjelaskan tempat membeli atau cara menghubungi tim.",
           hmw: [
-            "How might we make product information easier and more engaging to understand?",
-            "How might we build brand credibility through consistent visuals and documentation?",
-            "How might we create clear paths for customers to buy and for partners to get in touch?"
+            "Bagaimana kita dapat menyajikan informasi produk agar lebih mudah dipahami dan menarik?",
+            "Bagaimana kita dapat membangun kredibilitas brand melalui visual dan dokumentasi yang konsisten?",
+            "Bagaimana kita dapat menyediakan alur yang jelas agar pelanggan dapat membeli dan mitra dapat menghubungi tim?"
           ],
           conclusion:
-            "These questions set three priorities for the redesign: make product information easier to understand, strengthen trust in the brand, and make purchase and partnership paths easier to find."
+            "Pertanyaan ini menetapkan tiga prioritas redesain: memudahkan pemahaman informasi produk, memperkuat kepercayaan terhadap brand, dan memudahkan penemuan alur pembelian serta kemitraan."
         },
         {
           type: "imageSlot",
-          heading: "User Personas",
-          desc: "Two personas represent the target audiences: Sari Wulandari (35), a health conscious retail buyer, and Budi (35), a B2B catering owner.",
+          heading: "User Persona",
+          desc: "Dua persona mewakili target audiens: Sari Wulandari (35), pembeli ritel yang peduli kesehatan, dan Budi (35), pemilik usaha katering B2B.",
           layout: "side-by-side",
           images: [
             {
-              label: "Retail Buyer: Sari",
+              label: "Pembeli Ritel: Sari",
               img: "assets/lokality/UX%20Persona%20Sari.png",
-              placeholder: "Persona Placeholder: Sari, Health Conscious Retail Buyer"
+              placeholder: "Placeholder persona: Sari, Pembeli Ritel yang Peduli Kesehatan"
             },
             {
-              label: "B2B Partner: Budi",
+              label: "Mitra B2B: Budi",
               img: "assets/lokality/UX%20Persona%20Budi.png",
-              placeholder: "Persona Placeholder: Budi, B2B Catering Owner"
+              placeholder: "Placeholder persona: Budi, Pemilik Usaha Katering B2B"
             }
           ]
         },
         {
           type: "problemsSolutions",
-          heading: "Problems & Solutions",
+          heading: "Masalah & Solusi",
           items: [
             {
               num: "01",
-              problemTitle: "Product Information Was Hard to Understand",
+              problemTitle: "Informasi Produk Sulit Dipahami",
               problemDesc:
-                "The website relied heavily on text to explain Lokality’s products made without gluten, making product education less engaging and harder to digest.",
-              solutionTitle: "Make Product Education More Engaging",
+                "Website terlalu mengandalkan teks untuk menjelaskan produk Lokality yang dibuat tanpa gluten, sehingga informasi produk kurang menarik dan lebih sulit dipahami.",
+              solutionTitle: "Menyajikan Informasi Produk dengan Lebih Menarik",
               solutionDesc:
-                "I used a clearer information hierarchy, visual content, and dedicated educational sections to make the products easier to understand."
+                "Saya menggunakan hierarki informasi yang lebih jelas, konten visual, dan bagian informasi khusus agar produk lebih mudah dipahami."
             },
             {
               num: "02",
-              problemTitle: "The Brand Lacked Strong Digital Presence",
+              problemTitle: "Kehadiran Digital Brand Belum Kuat",
               problemDesc:
-                "The website did not consistently reflect Lokality’s visual identity and lacked authentic visual assets to build credibility.",
-              solutionTitle: "Build a Stronger Brand Experience",
+                "Website belum secara konsisten mencerminkan identitas visual Lokality dan belum memiliki aset visual autentik untuk membangun kredibilitas.",
+              solutionTitle: "Membangun Pengalaman Brand yang Lebih Kuat",
               solutionDesc:
-                "I developed a consistent design system and added company documentation, certifications, awards, and a profile video to strengthen credibility."
+                "Saya mengembangkan Design System yang konsisten serta menambahkan dokumentasi perusahaan, sertifikasi, penghargaan, dan video profil untuk memperkuat kredibilitas."
             },
             {
               num: "03",
-              problemTitle: "Information & Navigation Were Not Well Structured",
+              problemTitle: "Informasi & Navigasi Belum Tertata",
               problemDesc:
-                "Information lacked a clear hierarchy, making it harder for users to explore products, educational content, and company information.",
-              solutionTitle: "Restructure the Website Experience",
+                "Informasi belum memiliki hierarki yang jelas sehingga pengguna kesulitan menjelajahi produk, konten edukasi, dan informasi perusahaan.",
+              solutionTitle: "Menyusun Ulang Pengalaman Website",
               solutionDesc:
-                "I organized the website into six sections: Home, About, Products, Partnership, Blog, and Contact. This makes information easier to navigate."
+                "Saya mengelompokkan website ke dalam enam bagian: Beranda, Tentang, Produk, Kemitraan, Blog, dan Kontak. Susunan ini memudahkan pengguna menelusuri informasi."
             },
             {
               num: "04",
-              problemTitle: "The Conversion Journey Was Unclear",
+              problemTitle: "Alur Konversi Belum Jelas",
               problemDesc:
-                "The purchasing and partnership flow was confusing, with limited CTAs and direct access to purchasing or communication channels.",
-              solutionTitle: "Create Clearer Paths to Action",
+                "Alur pembelian dan kemitraan membingungkan, dengan CTA yang terbatas serta akses langsung ke kanal pembelian atau komunikasi yang belum memadai.",
+              solutionTitle: "Membuat Alur Aksi yang Lebih Jelas",
               solutionDesc:
-                "I added clearer calls to action, WhatsApp integration, marketplace links, and structured partnership pages."
+                "Saya menambahkan call to action yang lebih jelas, integrasi WhatsApp, tautan marketplace, dan halaman kemitraan yang terstruktur."
             }
           ]
         }
@@ -157,70 +157,70 @@ export const lokality = {
     },
     {
       step: "STAGE 02",
-      title: "Information Architecture & Wireframes",
+      title: "Information Architecture & Wireframe",
       subtitle: "Design Thinking: Ideate & Prototype",
       blocks: [
         {
           type: "imageSlot",
           heading: "Information Architecture",
-          desc: "The sitemap organizes the website into six sections: Home, About, Products, Partnership, Blog, and Contact. It also provides a dedicated path for B2B partners.",
+          desc: "Sitemap mengelompokkan website ke dalam enam bagian: Beranda, Tentang, Produk, Kemitraan, Blog, dan Kontak. Sitemap ini juga menyediakan alur khusus bagi mitra B2B.",
           img: "assets/lokality/lokality_information_architecture.webp",
-          placeholder: "Image Placeholder: Information Architecture / Sitemap"
+          placeholder: "Placeholder gambar: Information Architecture / Sitemap"
         },
         {
           type: "imageSlot",
           heading: "User Flow",
-          desc: "Four user flows map how visitors build trust, learn about Lokality products, shop as retail customers, and connect as potential B2B partners.",
+          desc: "Empat user flow memetakan cara pengunjung membangun kepercayaan, mengenal produk Lokality, berbelanja sebagai pelanggan ritel, dan terhubung sebagai calon mitra B2B.",
           images: [
             {
-              label: "Credibility Flow",
+              label: "Alur Kredibilitas",
               img: "assets/lokality/Flow%201_%20Credibility.png",
-              placeholder: "User Flow Placeholder: Building Brand Credibility"
+              placeholder: "Placeholder User Flow: Membangun Kredibilitas Brand"
             },
             {
-              label: "Product Education Flow",
+              label: "Alur Informasi Produk",
               img: "assets/lokality/Flow%202_%20Education.png",
-              placeholder: "User Flow Placeholder: Exploring Product Education"
+              placeholder: "Placeholder User Flow: Menjelajahi Informasi Produk"
             },
             {
-              label: "Customer Shopping Flow",
+              label: "Alur Belanja Pelanggan",
               img: "assets/lokality/Flow%203_%20Customer%20Shopping.png",
-              placeholder: "User Flow Placeholder: Retail Customer Shopping"
+              placeholder: "Placeholder User Flow: Belanja Pelanggan Ritel"
             },
             {
-              label: "B2B Partnership Flow",
+              label: "Alur Kemitraan B2B",
               img: "assets/lokality/Flow%204_%20Prospective%20B2B%20Partner.png",
-              placeholder: "User Flow Placeholder: B2B Partnership Inquiry"
+              placeholder: "Placeholder User Flow: Pertanyaan Kemitraan B2B"
             }
           ]
         },
         {
           type: "imageSlot",
-          heading: "Low Fidelity Wireframes",
-          desc: "I translated the user flows into low fidelity wireframes to validate page structure and content hierarchy before visual design.",
+          heading: "Wireframe Low-Fidelity",
+          desc: "Saya mengembangkan user flow menjadi wireframe low-fidelity untuk memvalidasi struktur halaman dan hierarki konten sebelum desain visual.",
           img: "assets/lokality/lokality_wireframe.webp",
-          placeholder: "Image Placeholder: Low Fidelity Wireframes"
+          placeholder: "Placeholder gambar: Wireframe Low-Fidelity"
         }
       ]
     },
     {
       step: "STAGE 03",
       title: "Visual Design & Prototyping",
-      subtitle: "Design System & High Fidelity UI",
+      subtitle: "Design System & High-Fidelity UI",
       blocks: [
         {
           type: "imageSlot",
           heading: "Design System",
-          desc: "The design system pairs Poppins and Inter typography with Lokality’s organic greens and warm earth tones.",
+          desc: "Design System memadukan tipografi Poppins dan Inter dengan warna hijau alami serta rona bumi yang khas brand Lokality.",
           img: "assets/lokality/design_system_lokality.webp",
-          placeholder: "Image Placeholder: Design System (Typography, Colors & Components)"
+          placeholder: "Placeholder gambar: Design System (Tipografi, Warna & Komponen)"
         },
         {
           type: "imageSlot",
-          heading: "High Fidelity Prototype",
-          desc: "Interactive high fidelity screens in Figma show the responsive experience across desktop and mobile.",
+          heading: "Prototipe High-Fidelity",
+          desc: "High-fidelity prototype di Figma menampilkan antarmuka yang responsif pada perangkat desktop.",
           img: "assets/lokality/hifi_lokality.webp",
-          placeholder: "Image Placeholder: High Fidelity Prototype Screens"
+          placeholder: "Placeholder gambar: Layar Prototipe High-Fidelity"
         }
       ]
     },
@@ -232,134 +232,134 @@ export const lokality = {
       blocks: [
         {
           type: "textBlock",
-          heading: "Iterative Testing & Refinement",
-          desc: "Feedback from users and stakeholders informed refinements to visual hierarchy, product education, and WhatsApp and marketplace calls to action before development."
+          heading: "Pengujian & Penyempurnaan Iteratif",
+          desc: "Feedback dari pengguna dan stakeholder menjadi dasar penyempurnaan hierarki visual, informasi produk, serta call to action WhatsApp dan marketplace sebelum pengembangan."
         },
         {
           type: "research",
-          heading: "Iteration 1: High-Fidelity Design Refinements",
+          heading: "Iterasi 1: Penyempurnaan Desain High-Fidelity",
           intro:
-            "Based on the agreed revision list from stakeholder feedback, a series of visual and structural refinements were implemented on the high-fidelity prototype and validated through follow-up interviews before development:",
+            "Berdasarkan daftar revisi yang disepakati dari feedback stakeholder, sejumlah penyempurnaan visual dan struktur diterapkan pada prototipe high-fidelity dan divalidasi melalui wawancara lanjutan sebelum pengembangan:",
           findings: [
             {
-              title: "1. Global Interface Elements",
-              desc: "Converted the documentation photo collage into a slider/carousel layout and updated footer social links by replacing X with TikTok and adding LinkedIn."
+              title: "1. Elemen Antarmuka Global",
+              desc: "Mengubah kolase foto dokumentasi menjadi layout slider/carousel dan memperbarui tautan media sosial footer dengan mengganti X menjadi TikTok serta menambahkan LinkedIn."
             },
             {
-              title: "2. Partnership",
-              desc: "Added a dedicated partnership benefits section on the HoReCa (Hotel, Restaurant, and Catering) page and updated the product showcase with Freemie culinary dish visuals."
+              title: "2. Kemitraan",
+              desc: "Menambahkan bagian khusus tentang manfaat kemitraan pada halaman HoReCa (Hotel, Restaurant, and Catering) dan memperbarui tampilan produk dengan visual hidangan Freemie."
             },
             {
-              title: "3. About Us",
-              desc: "Added narrative introducing Lokality and Freemie under the company umbrella with the Freemie logo at the start of the story section, and revised the target segment from pregnant women to vegan consumers."
+              title: "3. Tentang Kami",
+              desc: "Menambahkan narasi yang memperkenalkan Lokality dan Freemie sebagai bagian dari perusahaan, dengan logo Freemie di awal bagian cerita, serta mengubah segmen target dari ibu hamil menjadi konsumen vegan."
             }
           ]
         },
         {
           type: "imageSlot",
-          heading: "Global Refinements (Iteration 1)",
-          desc: "Visual updates applied across documentation galleries and footer social links.",
+          heading: "Penyempurnaan Global (Iterasi 1)",
+          desc: "Pembaruan visual diterapkan pada galeri dokumentasi dan tautan media sosial footer.",
           images: [
             {
-              label: "1.1 Documentation Gallery Slider/Carousel",
-              desc: "Converted the static documentation photo collage into a slider/carousel layout to keep the gallery cleaner and easier to browse.",
+              label: "1.1 Slider/Carousel Galeri Dokumentasi",
+              desc: "Mengubah kolase foto dokumentasi statis menjadi layout slider/carousel agar galeri terlihat lebih rapi dan mudah ditelusuri.",
               img: "assets/lokality/iterations/slider.webp",
-              placeholder: "Image Placeholder: Photo Collage Converted to Slider/Carousel"
+              placeholder: "Placeholder gambar: Kolase Foto Diubah Menjadi Slider/Carousel"
             },
             {
-              label: "1.2 Footer Social Media Icons (TikTok & LinkedIn)",
-              desc: "Updated the footer social links by replacing the X icon with TikTok and adding LinkedIn to reflect Lokality’s active platforms.",
+              label: "1.2 Ikon Media Sosial Footer (TikTok & LinkedIn)",
+              desc: "Memperbarui tautan media sosial footer dengan mengganti ikon X menjadi TikTok dan menambahkan LinkedIn agar mencerminkan platform aktif Lokality.",
               img: "assets/lokality/iterations/footer.webp",
-              placeholder: "Image Placeholder: Updated Footer Social Media List (TikTok & LinkedIn)"
+              placeholder: "Placeholder gambar: Daftar Media Sosial Footer Diperbarui (TikTok & LinkedIn)"
             }
           ]
         },
         {
           type: "imageSlot",
-          heading: "Partnership Refinements (Iteration 1)",
-          desc: "Added a dedicated HoReCa partnership benefits section and updated product showcase visuals with Freemie dishes.",
+          heading: "Penyempurnaan Kemitraan (Iterasi 1)",
+          desc: "Menambahkan bagian khusus tentang manfaat kemitraan HoReCa dan memperbarui visual produk dengan hidangan Freemie.",
           images: [
             {
-              label: "2.1 HoReCa Partnership Benefits Section",
-              desc: "Added a dedicated section on the HoReCa page outlining key partnership benefits for prospective business clients.",
+              label: "2.1 Bagian Manfaat Kemitraan HoReCa",
+              desc: "Menambahkan bagian khusus di halaman HoReCa yang menjelaskan manfaat utama kemitraan bagi calon klien bisnis.",
               img: "assets/lokality/iterations/horeca_benefits.webp",
-              placeholder: "Image Placeholder: Added HoReCa Partnership Benefits Section"
+              placeholder: "Placeholder gambar: Bagian Manfaat Kemitraan HoReCa Ditambahkan"
             },
             {
-              label: "2.2 Freemie Culinary Product Visuals",
-              desc: "Updated the product showcase section with culinary dish photos prepared using Freemie noodle products.",
+              label: "2.2 Visual Produk Kuliner Freemie",
+              desc: "Memperbarui bagian tampilan produk dengan foto hidangan yang dibuat menggunakan produk mi Freemie.",
               img: "assets/lokality/iterations/culinary_visuals.webp",
-              placeholder: "Image Placeholder: Updated Product Dishes Section with Freemie Visuals"
+              placeholder: "Placeholder gambar: Bagian Hidangan Produk Diperbarui dengan Visual Freemie"
             }
           ]
         },
         {
           type: "imageSlot",
-          heading: "About Us Refinements (Iteration 1)",
-          desc: "Updated brand architecture narrative with the Freemie logo and refined the target consumer segment to vegan consumers.",
+          heading: "Penyempurnaan Tentang Kami (Iterasi 1)",
+          desc: "Memperbarui narasi arsitektur brand dengan logo Freemie dan mengarahkan segmen target konsumen kepada konsumen vegan.",
           images: [
             {
-              label: "3.1 Brand Narrative & Freemie Logo",
-              desc: "Added narrative stating that the company houses two brands—Lokality and Freemie—and placed the Freemie logo at the start of the story section.",
+              label: "3.1 Narasi Brand & Logo Freemie",
+              desc: "Menambahkan narasi bahwa perusahaan menaungi dua brand—Lokality dan Freemie—serta menempatkan logo Freemie di awal bagian cerita.",
               img: "assets/lokality/iterations/brand_narratives_logo.webp",
-              placeholder: "Image Placeholder: Added Lokality & Freemie Brand Explanation Section"
+              placeholder: "Placeholder gambar: Bagian Penjelasan Brand Lokality & Freemie Ditambahkan"
             },
             {
-              label: "3.2 Revised Target Audience (Vegan Consumers)",
-              desc: "Revised the target market segment from pregnant women to vegan consumers to better align with product positioning.",
+              label: "3.2 Revisi Target Audiens (Konsumen Vegan)",
+              desc: "Mengubah segmen target pasar dari ibu hamil menjadi konsumen vegan agar lebih sesuai dengan positioning produk.",
               img: "assets/lokality/iterations/vegan.webp",
-              placeholder: "Image Placeholder: Revised Target Market to Vegan Consumers"
+              placeholder: "Placeholder gambar: Target Pasar Diubah Menjadi Konsumen Vegan"
             }
           ]
         },
         {
           type: "research",
-          heading: "Iteration 2: Extreme Prototype Visual Refinements",
+          heading: "Iterasi 2: Penyempurnaan Visual Extreme Prototype",
           intro:
-            "Following black-box testing that confirmed all system functionalities worked properly, final visual refinements were applied to the WordPress extreme prototype before public release:",
+            "Setelah black-box testing mengonfirmasi bahwa semua fungsi sistem berjalan dengan baik, penyempurnaan visual akhir diterapkan pada extreme prototype WordPress sebelum dirilis ke publik:",
           findings: [
             {
-              title: "1. Homepage",
-              desc: "Updated the Lokality logo in the brand introduction section and re-aligned the Best Seller section headline from left-aligned to center-aligned."
+              title: "1. Beranda",
+              desc: "Memperbarui logo Lokality pada bagian pengenalan brand dan mengubah alignment headline bagian Best Seller dari rata kiri menjadi rata tengah."
             },
             {
-              title: "2. About Us",
-              desc: "Updated the Lokality logo in the “Our Company” section on the “Our Story” sub-page to maintain visual consistency."
+              title: "2. Tentang Kami",
+              desc: "Memperbarui logo Lokality pada bagian “Perusahaan Kami” di subhalaman “Cerita Kami” untuk menjaga konsistensi visual."
             },
             {
-              title: "3. Partnership",
-              desc: "Added a product serving video link on the HoReCa page to showcase culinary applications."
+              title: "3. Kemitraan",
+              desc: "Menambahkan tautan video penyajian produk pada halaman HoReCa untuk menampilkan penerapan produk dalam hidangan."
             }
           ]
         },
         {
           type: "imageSlot",
-          heading: "Extreme Prototype Visual Refinements (Iteration 2)",
-          desc: "Final logo updates, headline alignment adjustment, and HoReCa video link prior to launch.",
+          heading: "Penyempurnaan Visual Extreme Prototype (Iterasi 2)",
+          desc: "Pembaruan logo akhir, penyesuaian alignment headline, dan tautan video HoReCa sebelum peluncuran.",
           images: [
             {
-              label: "1.1 Homepage Brand Introduction Logo Update",
-              desc: "Updated the Lokality logo in the brand introduction section on the homepage for visual consistency.",
+              label: "1.1 Pembaruan Logo Pengenalan Brand di Beranda",
+              desc: "Memperbarui logo Lokality pada bagian pengenalan brand di beranda untuk menjaga konsistensi visual.",
               img: "assets/lokality/iterations/brand_introduction_logo.webp",
-              placeholder: "Image Placeholder: Extreme Prototype Logo Revision on Homepage"
+              placeholder: "Placeholder gambar: Revisi Logo Extreme Prototype di Beranda"
             },
             {
-              label: "1.2 Centered Best Seller Headline",
-              desc: "Re-aligned the Best Seller section headline on the homepage from left-aligned to center-aligned for better visual balance.",
+              label: "1.2 Headline Best Seller Rata Tengah",
+              desc: "Mengubah alignment headline bagian Best Seller di beranda dari rata kiri menjadi rata tengah agar tampilan lebih seimbang.",
               img: "assets/lokality/iterations/centered_best_seller.webp",
-              placeholder: "Image Placeholder: Re-aligned Best Seller Headline to Center"
+              placeholder: "Placeholder gambar: Headline Best Seller Diubah Menjadi Rata Tengah"
             },
             {
-              label: "2.1 Our Story Sub-Page Logo Update",
-              desc: "Updated the Lokality logo in the “Our Company” section on the “Our Story” sub-page to match the latest brand assets.",
+              label: "2.1 Pembaruan Logo pada Subhalaman Cerita Kami",
+              desc: "Memperbarui logo Lokality pada bagian “Perusahaan Kami” di subhalaman “Cerita Kami” agar sesuai dengan aset brand terbaru.",
               img: "assets/lokality/iterations/our_story_logo_update.webp",
-              placeholder: "Image Placeholder: Extreme Prototype Logo Revision on Our Story Sub-Page"
+              placeholder: "Placeholder gambar: Revisi Logo Extreme Prototype di Subhalaman Cerita Kami"
             },
             {
-              label: "3.1 HoReCa Product Serving Video Link",
-              desc: "Added a video link showcasing prepared product dishes on the HoReCa page to enrich culinary presentation.",
+              label: "3.1 Tautan Video Penyajian Produk HoReCa",
+              desc: "Menambahkan tautan video yang menampilkan hidangan dari produk pada halaman HoReCa untuk memperkaya penyajian kuliner.",
               img: "assets/lokality/iterations/serving_video.webp",
-              placeholder: "Image Placeholder: Added Product Dishes Video Link on HoReCa Page"
+              placeholder: "Placeholder gambar: Tautan Video Hidangan Produk Ditambahkan di Halaman HoReCa"
             }
           ]
         }
@@ -367,41 +367,41 @@ export const lokality = {
     },
     {
       step: "STAGE 06",
-      title: "Implementation & Evaluation After Launch",
-      subtitle: "WordPress Development & Evaluation After Launch",
+      title: "Implementation & Post-Launch Evaluation",
+      subtitle: "WordPress Development & Post-Launch Evaluation",
       blocks: [
         {
           type: "imageSlot",
-          heading: "Live Website",
-          desc: "The WordPress site includes responsive layouts, bilingual support, and search engine optimization on each page.",
+          heading: "Website Aktif",
+          desc: "Website WordPress ini memiliki layout responsif, dukungan dua bahasa, dan optimasi SEO di setiap artikel.",
           img: "assets/lokality/live_lokality.webp",
-          placeholder: "Image Placeholder: Live Website (lokality.id)"
+          placeholder: "Placeholder gambar: Website Aktif (lokality.id)"
         },
         {
           type: "result",
-          heading: "Usability Testing Results",
+          heading: "Hasil Usability Testing",
           intro:
-            "After launching the redesigned website on WordPress, I evaluated it with 30 respondents across three aspects: product education, ease of use, and brand recognition.",
+            "Setelah memublikasikan redesain website di WordPress, saya mengevaluasinya bersama 30 responden berdasarkan tiga aspek: informasi produk, kemudahan penggunaan, dan pengenalan brand.",
           stats: [
-            { value: "88%", label: "“Very Good” rating" },
-            { value: "30", label: "Respondents" },
-            { value: "3", label: "Aspects evaluated" }
+            { value: "88%", label: "Penilaian “Sangat Baik”" },
+            { value: "30", label: "Responden" },
+            { value: "3", label: "Aspek yang dievaluasi" }
           ],
           outcomes: [
             {
               num: "1",
-              title: "Clearer product education",
-              desc: "Visual content and structured sections make the gluten free product range easier to understand."
+              title: "Informasi produk lebih jelas",
+              desc: "Konten visual dan bagian yang terstruktur memudahkan pemahaman ragam produk bebas gluten."
             },
             {
               num: "2",
-              title: "Easier to navigate",
-              desc: "A reorganized sitemap and clearer CTAs help visitors find products, information, and contact options faster."
+              title: "Lebih mudah dinavigasi",
+              desc: "Sitemap yang ditata ulang dan CTA yang lebih jelas membantu pengunjung menemukan produk, informasi, dan opsi kontak dengan lebih cepat."
             },
             {
               num: "3",
-              title: "Stronger brand recognition",
-              desc: "A consistent design system, documentation, and certifications build credibility for B2C and B2B audiences."
+              title: "Pengenalan brand lebih kuat",
+              desc: "Design System yang konsisten, dokumentasi, dan sertifikasi membangun kredibilitas bagi audiens B2C dan B2B."
             }
           ]
         }
@@ -409,9 +409,9 @@ export const lokality = {
     }
   ],
   prototypeCta: {
-    heading: "Explore the Desktop Prototype",
-    desc: "View the interactive desktop prototype for the Lokality website.",
+    heading: "Jelajahi Prototipe Desktop",
+    desc: "Lihat prototipe desktop interaktif untuk website Lokality.",
     figmaUrl: "https://www.figma.com/proto/Ac8PaadMbEa9BaMkdu2bku/Lokality-Web-Prototype-Design?node-id=2138-10221&viewport=-210%2C333%2C0.34&t=KpWxE7iCDv64uVdz-1&scaling=contain&content-scaling=fixed&starting-point-node-id=2138%3A10221&show-proto-sidebar=1&page-id=2138%3A10220",
-    buttonLabel: "Open Desktop Prototype in Figma ↗"
+    buttonLabel: "Buka Prototipe Desktop di Figma ↗"
   }
 };
